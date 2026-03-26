@@ -4,15 +4,8 @@
  */
 
 import { create } from 'zustand';
-import { supabase } from '@/lib/supabase';
-import type { User as SupabaseUser } from '@supabase/supabase-js';
-
-interface User {
-  id: string;
-  email: string;
-  name: string;
-  jlpt_level: string;
-}
+import { authApi } from '@/services/api';
+import type { User } from '@/types';
 
 interface AuthState {
   user: User | null;
@@ -34,7 +27,9 @@ export const useAuthStore = create<AuthState>((set) => ({
 
   logout: async () => {
     try {
-      await supabase.auth.signOut();
+      if (typeof window !== 'undefined') {
+        localStorage.removeItem('jp_token');
+      }
       set({ user: null, isAuthenticated: false, loading: false });
     } catch (error) {
       console.error('Logout error:', error);
@@ -43,35 +38,28 @@ export const useAuthStore = create<AuthState>((set) => ({
 
   hydrate: async () => {
     try {
-      const { data: { session } } = await supabase.auth.getSession();
-
-      if (session?.user) {
-        // Fetch user profile from user_profiles table
-        const { data: profile } = await supabase
-          .from('user_profiles')
-          .select('*')
-          .eq('id', session.user.id)
-          .single();
-
-        if (profile) {
-          set({
-            user: {
-              id: session.user.id,
-              email: session.user.email || '',
-              name: profile.name,
-              jlpt_level: profile.jlpt_level,
-            },
-            isAuthenticated: true,
-            loading: false,
-          });
-        } else {
-          set({ user: null, isAuthenticated: false, loading: false });
-        }
-      } else {
+      if (typeof window === 'undefined') {
         set({ user: null, isAuthenticated: false, loading: false });
+        return;
       }
+
+      const token = localStorage.getItem('jp_token');
+      if (!token) {
+        set({ user: null, isAuthenticated: false, loading: false });
+        return;
+      }
+
+      const me = await authApi.me();
+      set({
+        user: me,
+        isAuthenticated: true,
+        loading: false,
+      });
     } catch (error) {
       console.error('Hydration error:', error);
+      if (typeof window !== 'undefined') {
+        localStorage.removeItem('jp_token');
+      }
       set({ user: null, isAuthenticated: false, loading: false });
     }
   },

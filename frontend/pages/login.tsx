@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/router';
 import Link from 'next/link';
-import { supabase } from '@/lib/supabase';
+import { authApi } from '@/services/api';
 import { useAuthStore } from '@/hooks/useAuthStore';
 import toast from 'react-hot-toast';
 
@@ -16,36 +16,17 @@ export default function LoginPage() {
     e.preventDefault();
     setLoading(true);
     try {
-      // Sign in with Supabase
-      const { data: authData, error: authError } = await supabase.auth.signInWithPassword({
-        email,
-        password,
-      });
-
-      if (authError) throw authError;
-      if (!authData.user) throw new Error('Login failed');
-
-      // Fetch user profile
-      const { data: profile, error: profileError } = await supabase
-        .from('user_profiles')
-        .select('*')
-        .eq('id', authData.user.id)
-        .single();
-
-      if (profileError) throw profileError;
+      const authData = await authApi.login(email, password);
+      localStorage.setItem('jp_token', authData.access_token);
 
       // Update auth store
-      setAuth({
-        id: authData.user.id,
-        email: authData.user.email || '',
-        name: profile.name,
-        jlpt_level: profile.jlpt_level,
-      });
+      setAuth(authData.user);
 
       toast.success('ようこそ！ Welcome back!');
       router.push('/dashboard');
-    } catch (err: any) {
-      toast.error(err?.message || 'Invalid email or password');
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : 'Invalid email or password';
+      toast.error(message);
     } finally {
       setLoading(false);
     }

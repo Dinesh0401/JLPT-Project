@@ -1,0 +1,6848 @@
+[
+  {
+    "lesson": 1,
+    "word": "わたし",
+    "reading": "わたし",
+    "meaning_en": "I",
+    "source_text": "わたし I"
+  },
+  {
+    "lesson": 1,
+    "word": "あなた",
+    "reading": "あなた",
+    "meaning_en": "you",
+    "source_text": "あなた you"
+  },
+  {
+    "lesson": 1,
+    "word": "人（あの 方）",
+    "reading": "あの ひと（あの かた） あの",
+    "meaning_en": "that person, he, she （あの かた is the",
+    "source_text": "あの ひと（あの かた） あの 人（あの 方） that person, he, she （あの かた is the"
+  },
+  {
+    "lesson": 1,
+    "word": "～さん",
+    "reading": "～さん",
+    "meaning_en": "Mr., Ms. （sufﬁx added to a name for",
+    "source_text": "～さん Mr., Ms. （sufﬁx added to a name for"
+  },
+  {
+    "lesson": 1,
+    "word": "～ちゃん （",
+    "reading": "～ちゃん （",
+    "meaning_en": "sufﬁx often added to a child＇s name",
+    "source_text": "～ちゃん （sufﬁx often added to a child＇s name"
+  },
+  {
+    "lesson": 1,
+    "word": "～人 （",
+    "reading": "～じん",
+    "meaning_en": "sufﬁx meaning ＇a national of ＇;",
+    "source_text": "～じん ～人 （sufﬁx meaning ＇a national of ＇;"
+  },
+  {
+    "lesson": 1,
+    "word": "先生",
+    "reading": "せんせい",
+    "meaning_en": "teacher, instructor （not used when",
+    "source_text": "せんせい 先生 teacher, instructor （not used when"
+  },
+  {
+    "lesson": 1,
+    "word": "教師",
+    "reading": "きょうし",
+    "meaning_en": "teacher, instructor",
+    "source_text": "きょうし 教師 teacher, instructor"
+  },
+  {
+    "lesson": 1,
+    "word": "学生",
+    "reading": "がくせい",
+    "meaning_en": "student",
+    "source_text": "がくせい 学生 student"
+  },
+  {
+    "lesson": 1,
+    "word": "会社員",
+    "reading": "かいしゃいん",
+    "meaning_en": "company employee",
+    "source_text": "かいしゃいん 会社員 company employee"
+  },
+  {
+    "lesson": 1,
+    "word": "社員",
+    "reading": "しゃいん",
+    "meaning_en": "employee of ～ company （used with a",
+    "source_text": "しゃいん 社員 employee of ～ company （used with a"
+  },
+  {
+    "lesson": 1,
+    "word": "銀行員",
+    "reading": "ぎんこういん",
+    "meaning_en": "bank employee",
+    "source_text": "ぎんこういん 銀行員 bank employee"
+  },
+  {
+    "lesson": 1,
+    "word": "医者",
+    "reading": "いしゃ",
+    "meaning_en": "[medical] doctor",
+    "source_text": "いしゃ 医者 [medical] doctor"
+  },
+  {
+    "lesson": 1,
+    "word": "研究者",
+    "reading": "けんきゅうしゃ",
+    "meaning_en": "researcher, scholar",
+    "source_text": "けんきゅうしゃ 研究者 researcher, scholar"
+  },
+  {
+    "lesson": 1,
+    "word": "大学",
+    "reading": "だいがく",
+    "meaning_en": "university",
+    "source_text": "だいがく 大学 university"
+  },
+  {
+    "lesson": 1,
+    "word": "病院",
+    "reading": "びょういん",
+    "meaning_en": "hospital",
+    "source_text": "びょういん 病院 hospital"
+  },
+  {
+    "lesson": 1,
+    "word": "だれ（どなた）",
+    "reading": "だれ（どなた）",
+    "meaning_en": "who （どなた is the polite equivalent of",
+    "source_text": "だれ（どなた） who （どなた is the polite equivalent of"
+  },
+  {
+    "lesson": 1,
+    "word": "－歳 －",
+    "reading": "－さい",
+    "meaning_en": "years old",
+    "source_text": "－さい －歳 － years old"
+  },
+  {
+    "lesson": 1,
+    "word": "何歳",
+    "reading": "なんさい（おいくつ）",
+    "meaning_en": "h o w o l d （ おいくつ i s t h e p o l i t e",
+    "source_text": "なんさい（おいくつ） 何歳 h o w o l d （ おいくつ i s t h e p o l i t e"
+  },
+  {
+    "lesson": 1,
+    "word": "はい",
+    "reading": "はい",
+    "meaning_en": "yes",
+    "source_text": "はい yes"
+  },
+  {
+    "lesson": 1,
+    "word": "いいえ",
+    "reading": "いいえ",
+    "meaning_en": "no",
+    "source_text": "いいえ no"
+  },
+  {
+    "lesson": 1,
+    "word": "めまして。",
+    "reading": "めまして。",
+    "meaning_en": "How do you do? （lit. I am meeting",
+    "source_text": "めまして。 How do you do? （lit. I am meeting"
+  },
+  {
+    "lesson": 1,
+    "word": "ました。",
+    "reading": "ました。",
+    "meaning_en": "I＇m from ～ （country）.",
+    "source_text": "ました。 I＇m from ～ （country）."
+  },
+  {
+    "lesson": 1,
+    "word": "いします］。",
+    "reading": "いします］。",
+    "meaning_en": "Pleased to meet you. （lit. Please be",
+    "source_text": "いします］。 Pleased to meet you. （lit. Please be"
+  },
+  {
+    "lesson": 1,
+    "word": "ですが",
+    "reading": "ですが",
+    "meaning_en": "Excuse me, but （used when asking",
+    "source_text": "ですが Excuse me, but （used when asking"
+  },
+  {
+    "lesson": 1,
+    "word": "は？",
+    "reading": "は？",
+    "meaning_en": "May I have your name?",
+    "source_text": "は？ May I have your name?"
+  },
+  {
+    "lesson": 1,
+    "word": "こちらは ～さんです。",
+    "reading": "こちらは ～さんです。",
+    "meaning_en": "This is Mr./Ms. ～.",
+    "source_text": "こちらは ～さんです。 This is Mr./Ms. ～."
+  },
+  {
+    "lesson": 1,
+    "word": "アメリカ",
+    "reading": "アメリカ",
+    "meaning_en": "U.S.A.",
+    "source_text": "アメリカ U.S.A."
+  },
+  {
+    "lesson": 1,
+    "word": "イギリス",
+    "reading": "イギリス",
+    "meaning_en": "U.K.",
+    "source_text": "イギリス U.K."
+  },
+  {
+    "lesson": 1,
+    "word": "インド",
+    "reading": "インド",
+    "meaning_en": "India",
+    "source_text": "インド India"
+  },
+  {
+    "lesson": 1,
+    "word": "インドネシア",
+    "reading": "インドネシア",
+    "meaning_en": "Indonesia",
+    "source_text": "インドネシア Indonesia"
+  },
+  {
+    "lesson": 1,
+    "word": "タイ",
+    "reading": "タイ",
+    "meaning_en": "Thailand",
+    "source_text": "タイ Thailand"
+  },
+  {
+    "lesson": 1,
+    "word": "ドイツ",
+    "reading": "ドイツ",
+    "meaning_en": "Germany",
+    "source_text": "ドイツ Germany"
+  },
+  {
+    "lesson": 1,
+    "word": "ブラジル",
+    "reading": "ブラジル",
+    "meaning_en": "Brazil",
+    "source_text": "ブラジル Brazil"
+  },
+  {
+    "lesson": 1,
+    "word": "／ブラジルエアー ﬁ",
+    "reading": "／ブラジルエアー ﬁ",
+    "meaning_en": "ctitious companies",
+    "source_text": "／ブラジルエアー ﬁctitious companies"
+  },
+  {
+    "lesson": 1,
+    "word": "ﬁ",
+    "reading": "ﬁ",
+    "meaning_en": "ctitious universities",
+    "source_text": "ﬁctitious universities"
+  },
+  {
+    "lesson": 2,
+    "word": "これ",
+    "reading": "これ",
+    "meaning_en": "this （thing here）",
+    "source_text": "これ this （thing here）"
+  },
+  {
+    "lesson": 2,
+    "word": "それ",
+    "reading": "それ",
+    "meaning_en": "that （thing near the listener）",
+    "source_text": "それ that （thing near the listener）"
+  },
+  {
+    "lesson": 2,
+    "word": "あれ",
+    "reading": "あれ",
+    "meaning_en": "that （thing over there）",
+    "source_text": "あれ that （thing over there）"
+  },
+  {
+    "lesson": 2,
+    "word": "この ～",
+    "reading": "この ～",
+    "meaning_en": "this ～, this ～ here",
+    "source_text": "この ～ this ～, this ～ here"
+  },
+  {
+    "lesson": 2,
+    "word": "その ～*",
+    "reading": "その ～*",
+    "meaning_en": "that ～, that ～ near the listener",
+    "source_text": "その ～* that ～, that ～ near the listener"
+  },
+  {
+    "lesson": 2,
+    "word": "あの ～*",
+    "reading": "あの ～*",
+    "meaning_en": "that ～, that ～ over there",
+    "source_text": "あの ～* that ～, that ～ over there"
+  },
+  {
+    "lesson": 2,
+    "word": "本",
+    "reading": "ほん",
+    "meaning_en": "book",
+    "source_text": "ほん 本 book"
+  },
+  {
+    "lesson": 2,
+    "word": "辞書",
+    "reading": "じしょ",
+    "meaning_en": "dictionary",
+    "source_text": "じしょ 辞書 dictionary"
+  },
+  {
+    "lesson": 2,
+    "word": "雑誌",
+    "reading": "ざっし",
+    "meaning_en": "magazine",
+    "source_text": "ざっし 雑誌 magazine"
+  },
+  {
+    "lesson": 2,
+    "word": "新聞",
+    "reading": "しんぶん",
+    "meaning_en": "newspaper",
+    "source_text": "しんぶん 新聞 newspaper"
+  },
+  {
+    "lesson": 2,
+    "word": "ノート",
+    "reading": "ノート",
+    "meaning_en": "notebook",
+    "source_text": "ノート notebook"
+  },
+  {
+    "lesson": 2,
+    "word": "手帳",
+    "reading": "てちょう",
+    "meaning_en": "personal organiser",
+    "source_text": "てちょう 手帳 personal organiser"
+  },
+  {
+    "lesson": 2,
+    "word": "名刺",
+    "reading": "めいし",
+    "meaning_en": "business card",
+    "source_text": "めいし 名刺 business card"
+  },
+  {
+    "lesson": 2,
+    "word": "カード （",
+    "reading": "カード （",
+    "meaning_en": "credit） card",
+    "source_text": "カード （credit） card"
+  },
+  {
+    "lesson": 2,
+    "word": "鉛筆",
+    "reading": "えんぴつ",
+    "meaning_en": "pencil",
+    "source_text": "えんぴつ 鉛筆 pencil"
+  },
+  {
+    "lesson": 2,
+    "word": "ボールペン",
+    "reading": "ボールペン",
+    "meaning_en": "ballpoint pen",
+    "source_text": "ボールペン ballpoint pen"
+  },
+  {
+    "lesson": 2,
+    "word": "シャープペンシル",
+    "reading": "シャープペンシル",
+    "meaning_en": "mechanical pencil, propelling pencil",
+    "source_text": "シャープペンシル mechanical pencil, propelling pencil"
+  },
+  {
+    "lesson": 2,
+    "word": "かぎ",
+    "reading": "かぎ",
+    "meaning_en": "key",
+    "source_text": "かぎ key"
+  },
+  {
+    "lesson": 2,
+    "word": "時計",
+    "reading": "とけい",
+    "meaning_en": "watch, clock",
+    "source_text": "とけい 時計 watch, clock"
+  },
+  {
+    "lesson": 2,
+    "word": "傘",
+    "reading": "かさ",
+    "meaning_en": "umbrella",
+    "source_text": "かさ 傘 umbrella"
+  },
+  {
+    "lesson": 2,
+    "word": "かばん",
+    "reading": "かばん",
+    "meaning_en": "bag, briefcase",
+    "source_text": "かばん bag, briefcase"
+  },
+  {
+    "lesson": 2,
+    "word": "テレビ",
+    "reading": "テレビ",
+    "meaning_en": "television",
+    "source_text": "テレビ television"
+  },
+  {
+    "lesson": 2,
+    "word": "ラジオ",
+    "reading": "ラジオ",
+    "meaning_en": "radio",
+    "source_text": "ラジオ radio"
+  },
+  {
+    "lesson": 2,
+    "word": "カメラ",
+    "reading": "カメラ",
+    "meaning_en": "camera",
+    "source_text": "カメラ camera"
+  },
+  {
+    "lesson": 2,
+    "word": "コンピューター",
+    "reading": "コンピューター",
+    "meaning_en": "computer",
+    "source_text": "コンピューター computer"
+  },
+  {
+    "lesson": 2,
+    "word": "車",
+    "reading": "くるま",
+    "meaning_en": "car, vehicle",
+    "source_text": "くるま 車 car, vehicle"
+  },
+  {
+    "lesson": 2,
+    "word": "机",
+    "reading": "つくえ",
+    "meaning_en": "desk",
+    "source_text": "つくえ 机 desk"
+  },
+  {
+    "lesson": 2,
+    "word": "いす",
+    "reading": "いす",
+    "meaning_en": "chair",
+    "source_text": "いす chair"
+  },
+  {
+    "lesson": 2,
+    "word": "チョコレート",
+    "reading": "チョコレート",
+    "meaning_en": "chocolate",
+    "source_text": "チョコレート chocolate"
+  },
+  {
+    "lesson": 2,
+    "word": "コーヒー",
+    "reading": "コーヒー",
+    "meaning_en": "coffee",
+    "source_text": "コーヒー coffee"
+  },
+  {
+    "lesson": 2,
+    "word": "［お］土産",
+    "reading": "［お］みやげ",
+    "meaning_en": "souvenir, present",
+    "source_text": "［お］みやげ ［お］土産 souvenir, present"
+  },
+  {
+    "lesson": 2,
+    "word": "英語",
+    "reading": "えいご",
+    "meaning_en": "the English language",
+    "source_text": "えいご 英語 the English language"
+  },
+  {
+    "lesson": 2,
+    "word": "日本語",
+    "reading": "にほんご",
+    "meaning_en": "the Japanese language",
+    "source_text": "にほんご 日本語 the Japanese language"
+  },
+  {
+    "lesson": 2,
+    "word": "～語 ～",
+    "reading": "～ご",
+    "meaning_en": "language",
+    "source_text": "～ご ～語 ～ language"
+  },
+  {
+    "lesson": 2,
+    "word": "何",
+    "reading": "なん",
+    "meaning_en": "what",
+    "source_text": "なん 何 what"
+  },
+  {
+    "lesson": 2,
+    "word": "そう",
+    "reading": "そう",
+    "meaning_en": "so",
+    "source_text": "そう so"
+  },
+  {
+    "lesson": 2,
+    "word": "あのう",
+    "reading": "あのう",
+    "meaning_en": "Er... （used to show hesitation）",
+    "source_text": "あのう Er... （used to show hesitation）"
+  },
+  {
+    "lesson": 2,
+    "word": "えっ",
+    "reading": "えっ",
+    "meaning_en": "Oh? What! （used when hearing",
+    "source_text": "えっ Oh? What! （used when hearing"
+  },
+  {
+    "lesson": 2,
+    "word": "どうぞ。",
+    "reading": "どうぞ。",
+    "meaning_en": "Here you are. （used when offering",
+    "source_text": "どうぞ。 Here you are. （used when offering"
+  },
+  {
+    "lesson": 2,
+    "word": "［どうも］ありがとう ［ございます］。",
+    "reading": "［どうも］ありがとう ［ございます］。",
+    "meaning_en": "Thank you [very much].",
+    "source_text": "［どうも］ありがとう ［ございます］。 Thank you [very much]."
+  },
+  {
+    "lesson": 2,
+    "word": "そうですか。",
+    "reading": "そうですか。",
+    "meaning_en": "I see.",
+    "source_text": "そうですか。 I see."
+  },
+  {
+    "lesson": 2,
+    "word": "います。",
+    "reading": "います。",
+    "meaning_en": "No, it isn＇t./You are wrong.",
+    "source_text": "います。 No, it isn＇t./You are wrong."
+  },
+  {
+    "lesson": 2,
+    "word": "あ",
+    "reading": "あ",
+    "meaning_en": "Oh! （used when becoming aware of",
+    "source_text": "あ Oh! （used when becoming aware of"
+  },
+  {
+    "lesson": 2,
+    "word": "に なります。",
+    "reading": "に なります。",
+    "meaning_en": "Thank you in advance for your",
+    "source_text": "に なります。 Thank you in advance for your"
+  },
+  {
+    "lesson": 3,
+    "word": "ここ",
+    "reading": "ここ",
+    "meaning_en": "here, this place",
+    "source_text": "ここ here, this place"
+  },
+  {
+    "lesson": 3,
+    "word": "そこ",
+    "reading": "そこ",
+    "meaning_en": "there, that place near the listener",
+    "source_text": "そこ there, that place near the listener"
+  },
+  {
+    "lesson": 3,
+    "word": "あそこ",
+    "reading": "あそこ",
+    "meaning_en": "that place over there",
+    "source_text": "あそこ that place over there"
+  },
+  {
+    "lesson": 3,
+    "word": "どこ",
+    "reading": "どこ",
+    "meaning_en": "where, what place",
+    "source_text": "どこ where, what place"
+  },
+  {
+    "lesson": 3,
+    "word": "こちら",
+    "reading": "こちら",
+    "meaning_en": "this way,",
+    "source_text": "こちら this way,"
+  },
+  {
+    "lesson": 3,
+    "word": "そちら",
+    "reading": "そちら",
+    "meaning_en": "that way,",
+    "source_text": "そちら that way,"
+  },
+  {
+    "lesson": 3,
+    "word": "あちら",
+    "reading": "あちら",
+    "meaning_en": "that way,",
+    "source_text": "あちら that way,"
+  },
+  {
+    "lesson": 3,
+    "word": "どちら",
+    "reading": "どちら",
+    "meaning_en": "which way, where （polite equivalent",
+    "source_text": "どちら which way, where （polite equivalent"
+  },
+  {
+    "lesson": 3,
+    "word": "教室",
+    "reading": "きょうしつ",
+    "meaning_en": "classroom",
+    "source_text": "きょうしつ 教室 classroom"
+  },
+  {
+    "lesson": 3,
+    "word": "食堂",
+    "reading": "しょくどう",
+    "meaning_en": "dining hall, canteen",
+    "source_text": "しょくどう 食堂 dining hall, canteen"
+  },
+  {
+    "lesson": 3,
+    "word": "事務所",
+    "reading": "じむしょ",
+    "meaning_en": "ofﬁce",
+    "source_text": "じむしょ 事務所 ofﬁce"
+  },
+  {
+    "lesson": 3,
+    "word": "会議室",
+    "reading": "かいぎしつ",
+    "meaning_en": "conference room, meeting room",
+    "source_text": "かいぎしつ 会議室 conference room, meeting room"
+  },
+  {
+    "lesson": 3,
+    "word": "受付",
+    "reading": "うけつけ",
+    "meaning_en": "reception desk",
+    "source_text": "うけつけ 受付 reception desk"
+  },
+  {
+    "lesson": 3,
+    "word": "ロビー",
+    "reading": "ロビー",
+    "meaning_en": "lobby",
+    "source_text": "ロビー lobby"
+  },
+  {
+    "lesson": 3,
+    "word": "部屋",
+    "reading": "へや",
+    "meaning_en": "room",
+    "source_text": "へや 部屋 room"
+  },
+  {
+    "lesson": 3,
+    "word": "（お手洗い）",
+    "reading": "トイレ（おてあらい）",
+    "meaning_en": "toilet, rest room",
+    "source_text": "トイレ（おてあらい） （お手洗い） toilet, rest room"
+  },
+  {
+    "lesson": 3,
+    "word": "階段",
+    "reading": "かいだん",
+    "meaning_en": "staircase",
+    "source_text": "かいだん 階段 staircase"
+  },
+  {
+    "lesson": 3,
+    "word": "エレベーター",
+    "reading": "エレベーター",
+    "meaning_en": "lift, elevator",
+    "source_text": "エレベーター lift, elevator"
+  },
+  {
+    "lesson": 3,
+    "word": "エスカレーター",
+    "reading": "エスカレーター",
+    "meaning_en": "escalator",
+    "source_text": "エスカレーター escalator"
+  },
+  {
+    "lesson": 3,
+    "word": "自動販売機",
+    "reading": "じどうはんばいき",
+    "meaning_en": "vending machine",
+    "source_text": "じどうはんばいき 自動販売機 vending machine"
+  },
+  {
+    "lesson": 3,
+    "word": "電話",
+    "reading": "でんわ",
+    "meaning_en": "telephone handset, telephone call",
+    "source_text": "でんわ 電話 telephone handset, telephone call"
+  },
+  {
+    "lesson": 3,
+    "word": "［お］国",
+    "reading": "［お］くに",
+    "meaning_en": "country",
+    "source_text": "［お］くに ［お］国 country"
+  },
+  {
+    "lesson": 3,
+    "word": "会社",
+    "reading": "かいしゃ",
+    "meaning_en": "company",
+    "source_text": "かいしゃ 会社 company"
+  },
+  {
+    "lesson": 3,
+    "word": "うち",
+    "reading": "うち",
+    "meaning_en": "house, home",
+    "source_text": "うち house, home"
+  },
+  {
+    "lesson": 3,
+    "word": "靴",
+    "reading": "くつ",
+    "meaning_en": "shoes",
+    "source_text": "くつ 靴 shoes"
+  },
+  {
+    "lesson": 3,
+    "word": "ネクタイ",
+    "reading": "ネクタイ",
+    "meaning_en": "tie, necktie",
+    "source_text": "ネクタイ tie, necktie"
+  },
+  {
+    "lesson": 3,
+    "word": "ワイン",
+    "reading": "ワイン",
+    "meaning_en": "wine",
+    "source_text": "ワイン wine"
+  },
+  {
+    "lesson": 3,
+    "word": "売り場",
+    "reading": "うりば",
+    "meaning_en": "department, counter （in a department",
+    "source_text": "うりば 売り場 department, counter （in a department"
+  },
+  {
+    "lesson": 3,
+    "word": "地下",
+    "reading": "ちか",
+    "meaning_en": "basement",
+    "source_text": "ちか 地下 basement"
+  },
+  {
+    "lesson": 3,
+    "word": "－階 -",
+    "reading": "－かい（がい）",
+    "meaning_en": "th ﬂoor",
+    "source_text": "－かい（がい） －階 -th ﬂoor"
+  },
+  {
+    "lesson": 3,
+    "word": "何階",
+    "reading": "何階",
+    "meaning_en": "what ﬂoor",
+    "source_text": "何階 what ﬂoor"
+  },
+  {
+    "lesson": 3,
+    "word": "－円 －",
+    "reading": "－えん",
+    "meaning_en": "yen",
+    "source_text": "－えん －円 － yen"
+  },
+  {
+    "lesson": 3,
+    "word": "いくら",
+    "reading": "いくら",
+    "meaning_en": "how much",
+    "source_text": "いくら how much"
+  },
+  {
+    "lesson": 3,
+    "word": "百",
+    "reading": "ひゃく",
+    "meaning_en": "hundred",
+    "source_text": "ひゃく 百 hundred"
+  },
+  {
+    "lesson": 3,
+    "word": "千",
+    "reading": "せん",
+    "meaning_en": "thousand",
+    "source_text": "せん 千 thousand"
+  },
+  {
+    "lesson": 3,
+    "word": "万",
+    "reading": "まん",
+    "meaning_en": "ten thousand",
+    "source_text": "まん 万 ten thousand"
+  },
+  {
+    "lesson": 3,
+    "word": "すみません。",
+    "reading": "すみません。",
+    "meaning_en": "Excuse me.",
+    "source_text": "すみません。 Excuse me."
+  },
+  {
+    "lesson": 3,
+    "word": "どうも。",
+    "reading": "どうも。",
+    "meaning_en": "Thanks.",
+    "source_text": "どうも。 Thanks."
+  },
+  {
+    "lesson": 3,
+    "word": "いらっしゃいませ。",
+    "reading": "いらっしゃいませ。",
+    "meaning_en": "Welcome./May I help you? （a greeting",
+    "source_text": "いらっしゃいませ。 Welcome./May I help you? （a greeting"
+  },
+  {
+    "lesson": 3,
+    "word": "せて ください。",
+    "reading": "せて ください。",
+    "meaning_en": "Please show me [～].",
+    "source_text": "せて ください。 Please show me [～]."
+  },
+  {
+    "lesson": 3,
+    "word": "じゃ",
+    "reading": "じゃ",
+    "meaning_en": "well, then, in that case",
+    "source_text": "じゃ well, then, in that case"
+  },
+  {
+    "lesson": 3,
+    "word": "［～を］ください。",
+    "reading": "［～を］ください。",
+    "meaning_en": "Give me [～], please.",
+    "source_text": "［～を］ください。 Give me [～], please."
+  },
+  {
+    "lesson": 3,
+    "word": "イタリア",
+    "reading": "イタリア",
+    "meaning_en": "Italy",
+    "source_text": "イタリア Italy"
+  },
+  {
+    "lesson": 3,
+    "word": "スイス",
+    "reading": "スイス",
+    "meaning_en": "Switzerland",
+    "source_text": "スイス Switzerland"
+  },
+  {
+    "lesson": 3,
+    "word": "フランス",
+    "reading": "フランス",
+    "meaning_en": "France",
+    "source_text": "フランス France"
+  },
+  {
+    "lesson": 3,
+    "word": "ジャカルタ",
+    "reading": "ジャカルタ",
+    "meaning_en": "Jakarta",
+    "source_text": "ジャカルタ Jakarta"
+  },
+  {
+    "lesson": 3,
+    "word": "バンコク",
+    "reading": "バンコク",
+    "meaning_en": "Bangkok",
+    "source_text": "バンコク Bangkok"
+  },
+  {
+    "lesson": 3,
+    "word": "ベルリン",
+    "reading": "ベルリン",
+    "meaning_en": "Berlin",
+    "source_text": "ベルリン Berlin"
+  },
+  {
+    "lesson": 4,
+    "word": "起きます",
+    "reading": "おきます",
+    "meaning_en": "get up, wake up",
+    "source_text": "おきます 起きます get up, wake up"
+  },
+  {
+    "lesson": 4,
+    "word": "寝ます",
+    "reading": "ねます",
+    "meaning_en": "sleep, go to bed",
+    "source_text": "ねます 寝ます sleep, go to bed"
+  },
+  {
+    "lesson": 4,
+    "word": "働きます",
+    "reading": "はたらきます",
+    "meaning_en": "work",
+    "source_text": "はたらきます 働きます work"
+  },
+  {
+    "lesson": 4,
+    "word": "休みます",
+    "reading": "やすみます",
+    "meaning_en": "take a rest, take a holiday",
+    "source_text": "やすみます 休みます take a rest, take a holiday"
+  },
+  {
+    "lesson": 4,
+    "word": "勉強します",
+    "reading": "べんきょうします",
+    "meaning_en": "study",
+    "source_text": "べんきょうします 勉強します study"
+  },
+  {
+    "lesson": 4,
+    "word": "終わります ﬁ",
+    "reading": "おわります",
+    "meaning_en": "nish",
+    "source_text": "おわります 終わります ﬁnish"
+  },
+  {
+    "lesson": 4,
+    "word": "デパート",
+    "reading": "デパート",
+    "meaning_en": "department store",
+    "source_text": "デパート department store"
+  },
+  {
+    "lesson": 4,
+    "word": "銀行",
+    "reading": "ぎんこう",
+    "meaning_en": "bank",
+    "source_text": "ぎんこう 銀行 bank"
+  },
+  {
+    "lesson": 4,
+    "word": "郵便局",
+    "reading": "ゆうびんきょく",
+    "meaning_en": "post ofﬁce",
+    "source_text": "ゆうびんきょく 郵便局 post ofﬁce"
+  },
+  {
+    "lesson": 4,
+    "word": "図書館",
+    "reading": "としょかん",
+    "meaning_en": "library",
+    "source_text": "としょかん 図書館 library"
+  },
+  {
+    "lesson": 4,
+    "word": "美術館",
+    "reading": "びじゅつかん",
+    "meaning_en": "art museum, art gallery",
+    "source_text": "びじゅつかん 美術館 art museum, art gallery"
+  },
+  {
+    "lesson": 4,
+    "word": "今",
+    "reading": "いま",
+    "meaning_en": "now",
+    "source_text": "いま 今 now"
+  },
+  {
+    "lesson": 4,
+    "word": "－時 －",
+    "reading": "－じ",
+    "meaning_en": "o＇clock",
+    "source_text": "－じ －時 － o＇clock"
+  },
+  {
+    "lesson": 4,
+    "word": "－分 －",
+    "reading": "－ふん（－ぷん）",
+    "meaning_en": "minute",
+    "source_text": "－ふん（－ぷん） －分 － minute"
+  },
+  {
+    "lesson": 4,
+    "word": "半",
+    "reading": "はん",
+    "meaning_en": "half",
+    "source_text": "はん 半 half"
+  },
+  {
+    "lesson": 4,
+    "word": "何時",
+    "reading": "なんじ",
+    "meaning_en": "what time",
+    "source_text": "なんじ 何時 what time"
+  },
+  {
+    "lesson": 4,
+    "word": "何分",
+    "reading": "何分",
+    "meaning_en": "what minute",
+    "source_text": "何分 what minute"
+  },
+  {
+    "lesson": 4,
+    "word": "午前",
+    "reading": "ごぜん",
+    "meaning_en": "a.m., morning",
+    "source_text": "ごぜん 午前 a.m., morning"
+  },
+  {
+    "lesson": 4,
+    "word": "午後",
+    "reading": "ごご",
+    "meaning_en": "p.m., afternoon",
+    "source_text": "ごご 午後 p.m., afternoon"
+  },
+  {
+    "lesson": 4,
+    "word": "朝",
+    "reading": "あさ",
+    "meaning_en": "morning",
+    "source_text": "あさ 朝 morning"
+  },
+  {
+    "lesson": 4,
+    "word": "昼",
+    "reading": "ひる",
+    "meaning_en": "daytime, noon",
+    "source_text": "ひる 昼 daytime, noon"
+  },
+  {
+    "lesson": 4,
+    "word": "晩（夜）",
+    "reading": "ばん（よる）",
+    "meaning_en": "night, evening",
+    "source_text": "ばん（よる） 晩（夜） night, evening"
+  },
+  {
+    "lesson": 4,
+    "word": "おととい",
+    "reading": "おととい",
+    "meaning_en": "the day before yesterday",
+    "source_text": "おととい the day before yesterday"
+  },
+  {
+    "lesson": 4,
+    "word": "きのう",
+    "reading": "きのう",
+    "meaning_en": "yesterday",
+    "source_text": "きのう yesterday"
+  },
+  {
+    "lesson": 4,
+    "word": "きょう",
+    "reading": "きょう",
+    "meaning_en": "today",
+    "source_text": "きょう today"
+  },
+  {
+    "lesson": 4,
+    "word": "あした",
+    "reading": "あした",
+    "meaning_en": "tomorrow",
+    "source_text": "あした tomorrow"
+  },
+  {
+    "lesson": 4,
+    "word": "あさって",
+    "reading": "あさって",
+    "meaning_en": "the day after tomorrow",
+    "source_text": "あさって the day after tomorrow"
+  },
+  {
+    "lesson": 4,
+    "word": "けさ",
+    "reading": "けさ",
+    "meaning_en": "this morning",
+    "source_text": "けさ this morning"
+  },
+  {
+    "lesson": 4,
+    "word": "今晩",
+    "reading": "こんばん",
+    "meaning_en": "this evening, tonight",
+    "source_text": "こんばん 今晩 this evening, tonight"
+  },
+  {
+    "lesson": 4,
+    "word": "休み",
+    "reading": "やすみ",
+    "meaning_en": "rest, a holiday, a day off",
+    "source_text": "やすみ 休み rest, a holiday, a day off"
+  },
+  {
+    "lesson": 4,
+    "word": "昼休み",
+    "reading": "ひるやすみ",
+    "meaning_en": "lunchtime",
+    "source_text": "ひるやすみ 昼休み lunchtime"
+  },
+  {
+    "lesson": 4,
+    "word": "試験",
+    "reading": "しけん",
+    "meaning_en": "examination, test",
+    "source_text": "しけん 試験 examination, test"
+  },
+  {
+    "lesson": 4,
+    "word": "会議",
+    "reading": "かいぎ",
+    "meaning_en": "meeting, conference （～を します：",
+    "source_text": "かいぎ 会議 meeting, conference （～を します："
+  },
+  {
+    "lesson": 4,
+    "word": "映画 ﬁ",
+    "reading": "えいが",
+    "meaning_en": "lm, movie",
+    "source_text": "えいが 映画 ﬁlm, movie"
+  },
+  {
+    "lesson": 4,
+    "word": "毎朝",
+    "reading": "まいあさ",
+    "meaning_en": "every morning",
+    "source_text": "まいあさ 毎朝 every morning"
+  },
+  {
+    "lesson": 4,
+    "word": "毎晩",
+    "reading": "まいばん",
+    "meaning_en": "every night",
+    "source_text": "まいばん 毎晩 every night"
+  },
+  {
+    "lesson": 4,
+    "word": "毎日",
+    "reading": "まいにち",
+    "meaning_en": "every day",
+    "source_text": "まいにち 毎日 every day"
+  },
+  {
+    "lesson": 4,
+    "word": "月曜日",
+    "reading": "げつようび",
+    "meaning_en": "Monday",
+    "source_text": "げつようび 月曜日 Monday"
+  },
+  {
+    "lesson": 4,
+    "word": "火曜日",
+    "reading": "かようび",
+    "meaning_en": "Tuesday",
+    "source_text": "かようび 火曜日 Tuesday"
+  },
+  {
+    "lesson": 4,
+    "word": "水曜日",
+    "reading": "すいようび",
+    "meaning_en": "Wednesday",
+    "source_text": "すいようび 水曜日 Wednesday"
+  },
+  {
+    "lesson": 4,
+    "word": "木曜日",
+    "reading": "もくようび",
+    "meaning_en": "Thursday",
+    "source_text": "もくようび 木曜日 Thursday"
+  },
+  {
+    "lesson": 4,
+    "word": "金曜日",
+    "reading": "きんようび",
+    "meaning_en": "Friday",
+    "source_text": "きんようび 金曜日 Friday"
+  },
+  {
+    "lesson": 4,
+    "word": "土曜日",
+    "reading": "どようび",
+    "meaning_en": "Saturday",
+    "source_text": "どようび 土曜日 Saturday"
+  },
+  {
+    "lesson": 4,
+    "word": "日曜日",
+    "reading": "にちようび",
+    "meaning_en": "Sunday",
+    "source_text": "にちようび 日曜日 Sunday"
+  },
+  {
+    "lesson": 4,
+    "word": "何曜日",
+    "reading": "なんようび",
+    "meaning_en": "what day of the week",
+    "source_text": "なんようび 何曜日 what day of the week"
+  },
+  {
+    "lesson": 4,
+    "word": "～から",
+    "reading": "～から",
+    "meaning_en": "from ～",
+    "source_text": "～から from ～"
+  },
+  {
+    "lesson": 4,
+    "word": "～まで",
+    "reading": "～まで",
+    "meaning_en": "up to ～, until ～",
+    "source_text": "～まで up to ～, until ～"
+  },
+  {
+    "lesson": 4,
+    "word": "～と ～",
+    "reading": "～と ～",
+    "meaning_en": "and （used to connect nouns）",
+    "source_text": "～と ～ and （used to connect nouns）"
+  },
+  {
+    "lesson": 4,
+    "word": "ですね。",
+    "reading": "ですね。",
+    "meaning_en": "That＇s tough, isn＇t it? （used when",
+    "source_text": "ですね。 That＇s tough, isn＇t it? （used when"
+  },
+  {
+    "lesson": 4,
+    "word": "そちら",
+    "reading": "そちら",
+    "meaning_en": "your place",
+    "source_text": "そちら your place"
+  },
+  {
+    "lesson": 4,
+    "word": "ニューヨーク",
+    "reading": "ニューヨーク",
+    "meaning_en": "New York",
+    "source_text": "ニューヨーク New York"
+  },
+  {
+    "lesson": 4,
+    "word": "ペキン",
+    "reading": "ペキン",
+    "meaning_en": "Beijing（北京）",
+    "source_text": "ペキン Beijing（北京）"
+  },
+  {
+    "lesson": 4,
+    "word": "ロサンゼルス",
+    "reading": "ロサンゼルス",
+    "meaning_en": "Los Angeles",
+    "source_text": "ロサンゼルス Los Angeles"
+  },
+  {
+    "lesson": 4,
+    "word": "ロンドン",
+    "reading": "ロンドン",
+    "meaning_en": "London",
+    "source_text": "ロンドン London"
+  },
+  {
+    "lesson": 4,
+    "word": "あすか",
+    "reading": "あすか",
+    "meaning_en": "a ﬁctitious Japanese restaurant",
+    "source_text": "あすか a ﬁctitious Japanese restaurant"
+  },
+  {
+    "lesson": 5,
+    "word": "行きます",
+    "reading": "いきます",
+    "meaning_en": "go",
+    "source_text": "いきます 行きます go"
+  },
+  {
+    "lesson": 5,
+    "word": "来ます",
+    "reading": "きます",
+    "meaning_en": "come",
+    "source_text": "きます 来ます come"
+  },
+  {
+    "lesson": 5,
+    "word": "帰ります",
+    "reading": "かえります",
+    "meaning_en": "go home, return",
+    "source_text": "かえります 帰ります go home, return"
+  },
+  {
+    "lesson": 5,
+    "word": "学校",
+    "reading": "がっこう",
+    "meaning_en": "school",
+    "source_text": "がっこう 学校 school"
+  },
+  {
+    "lesson": 5,
+    "word": "スーパー",
+    "reading": "スーパー",
+    "meaning_en": "supermarket",
+    "source_text": "スーパー supermarket"
+  },
+  {
+    "lesson": 5,
+    "word": "駅",
+    "reading": "えき",
+    "meaning_en": "station",
+    "source_text": "えき 駅 station"
+  },
+  {
+    "lesson": 5,
+    "word": "飛行機",
+    "reading": "ひこうき",
+    "meaning_en": "aeroplane, airplane",
+    "source_text": "ひこうき 飛行機 aeroplane, airplane"
+  },
+  {
+    "lesson": 5,
+    "word": "船",
+    "reading": "ふね",
+    "meaning_en": "ship",
+    "source_text": "ふね 船 ship"
+  },
+  {
+    "lesson": 5,
+    "word": "電車",
+    "reading": "でんしゃ",
+    "meaning_en": "electric train",
+    "source_text": "でんしゃ 電車 electric train"
+  },
+  {
+    "lesson": 5,
+    "word": "地下鉄",
+    "reading": "ちかてつ",
+    "meaning_en": "underground, subway",
+    "source_text": "ちかてつ 地下鉄 underground, subway"
+  },
+  {
+    "lesson": 5,
+    "word": "新幹線",
+    "reading": "しんかんせん",
+    "meaning_en": "the Shinkansen, the bullet train",
+    "source_text": "しんかんせん 新幹線 the Shinkansen, the bullet train"
+  },
+  {
+    "lesson": 5,
+    "word": "バス",
+    "reading": "バス",
+    "meaning_en": "bus",
+    "source_text": "バス bus"
+  },
+  {
+    "lesson": 5,
+    "word": "タクシー",
+    "reading": "タクシー",
+    "meaning_en": "taxi",
+    "source_text": "タクシー taxi"
+  },
+  {
+    "lesson": 5,
+    "word": "自転車",
+    "reading": "じてんしゃ",
+    "meaning_en": "bicycle",
+    "source_text": "じてんしゃ 自転車 bicycle"
+  },
+  {
+    "lesson": 5,
+    "word": "歩いて",
+    "reading": "あるいて",
+    "meaning_en": "on foot",
+    "source_text": "あるいて 歩いて on foot"
+  },
+  {
+    "lesson": 5,
+    "word": "人",
+    "reading": "ひと",
+    "meaning_en": "person, people",
+    "source_text": "ひと 人 person, people"
+  },
+  {
+    "lesson": 5,
+    "word": "友達",
+    "reading": "ともだち",
+    "meaning_en": "friend",
+    "source_text": "ともだち 友達 friend"
+  },
+  {
+    "lesson": 5,
+    "word": "彼",
+    "reading": "彼",
+    "meaning_en": "he, boyfriend, lover",
+    "source_text": "彼 he, boyfriend, lover"
+  },
+  {
+    "lesson": 5,
+    "word": "彼女",
+    "reading": "かのじょ",
+    "meaning_en": "she, girlfriend, lover",
+    "source_text": "かのじょ 彼女 she, girlfriend, lover"
+  },
+  {
+    "lesson": 5,
+    "word": "家族",
+    "reading": "かぞく",
+    "meaning_en": "family",
+    "source_text": "かぞく 家族 family"
+  },
+  {
+    "lesson": 5,
+    "word": "一人で",
+    "reading": "ひとりで",
+    "meaning_en": "alone, by oneself",
+    "source_text": "ひとりで 一人で alone, by oneself"
+  },
+  {
+    "lesson": 5,
+    "word": "先週",
+    "reading": "せんしゅう",
+    "meaning_en": "last week",
+    "source_text": "せんしゅう 先週 last week"
+  },
+  {
+    "lesson": 5,
+    "word": "今週",
+    "reading": "こんしゅう",
+    "meaning_en": "this week",
+    "source_text": "こんしゅう 今週 this week"
+  },
+  {
+    "lesson": 5,
+    "word": "来週",
+    "reading": "らいしゅう",
+    "meaning_en": "next week",
+    "source_text": "らいしゅう 来週 next week"
+  },
+  {
+    "lesson": 5,
+    "word": "先月",
+    "reading": "せんげつ",
+    "meaning_en": "last month",
+    "source_text": "せんげつ 先月 last month"
+  },
+  {
+    "lesson": 5,
+    "word": "今月",
+    "reading": "今月",
+    "meaning_en": "this month",
+    "source_text": "今月 this month"
+  },
+  {
+    "lesson": 5,
+    "word": "来月",
+    "reading": "らいげつ",
+    "meaning_en": "next month",
+    "source_text": "らいげつ 来月 next month"
+  },
+  {
+    "lesson": 5,
+    "word": "去年",
+    "reading": "きょねん",
+    "meaning_en": "last year",
+    "source_text": "きょねん 去年 last year"
+  },
+  {
+    "lesson": 5,
+    "word": "来年",
+    "reading": "らいねん",
+    "meaning_en": "next year",
+    "source_text": "らいねん 来年 next year"
+  },
+  {
+    "lesson": 5,
+    "word": "－年 -",
+    "reading": "－年 -",
+    "meaning_en": "th year",
+    "source_text": "－年 -th year"
+  },
+  {
+    "lesson": 5,
+    "word": "何年",
+    "reading": "何年",
+    "meaning_en": "what year",
+    "source_text": "何年 what year"
+  },
+  {
+    "lesson": 5,
+    "word": "－月 -",
+    "reading": "－がつ",
+    "meaning_en": "th month of the year",
+    "source_text": "－がつ －月 -th month of the year"
+  },
+  {
+    "lesson": 5,
+    "word": "何月",
+    "reading": "何月",
+    "meaning_en": "what month",
+    "source_text": "何月 what month"
+  },
+  {
+    "lesson": 5,
+    "word": "日 ﬁ",
+    "reading": "ついたち 1",
+    "meaning_en": "rst day of the month",
+    "source_text": "ついたち 1 日 ﬁrst day of the month"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "2",
+    "meaning_en": "second, two days",
+    "source_text": "2 日 second, two days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "みっか 3",
+    "meaning_en": "third, three days",
+    "source_text": "みっか 3 日 third, three days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "4",
+    "meaning_en": "fourth, four days",
+    "source_text": "4 日 fourth, four days"
+  },
+  {
+    "lesson": 5,
+    "word": "日 ﬁ",
+    "reading": "5",
+    "meaning_en": "fth, ﬁve days",
+    "source_text": "5 日 ﬁfth, ﬁve days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "むいか 6",
+    "meaning_en": "sixth, six days",
+    "source_text": "むいか 6 日 sixth, six days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "7",
+    "meaning_en": "seventh, seven days",
+    "source_text": "7 日 seventh, seven days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "8",
+    "meaning_en": "eighth, eight days",
+    "source_text": "8 日 eighth, eight days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "ここのか 9",
+    "meaning_en": "ninth, nine days",
+    "source_text": "ここのか 9 日 ninth, nine days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "とおか 10",
+    "meaning_en": "tenth, ten days",
+    "source_text": "とおか 10 日 tenth, ten days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "じゅうよっか 14",
+    "meaning_en": "fourteenth, fourteen days",
+    "source_text": "じゅうよっか 14 日 fourteenth, fourteen days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "20",
+    "meaning_en": "twentieth, twenty days",
+    "source_text": "20 日 twentieth, twenty days"
+  },
+  {
+    "lesson": 5,
+    "word": "日",
+    "reading": "24",
+    "meaning_en": "twenty-fourth, twenty-four days",
+    "source_text": "24 日 twenty-fourth, twenty-four days"
+  },
+  {
+    "lesson": 5,
+    "word": "－日 -",
+    "reading": "－にち",
+    "meaning_en": "th day of the month, － day（s）",
+    "source_text": "－にち －日 -th day of the month, － day（s）"
+  },
+  {
+    "lesson": 5,
+    "word": "何日",
+    "reading": "何日",
+    "meaning_en": "which day of the month, how many",
+    "source_text": "何日 which day of the month, how many"
+  },
+  {
+    "lesson": 5,
+    "word": "いつ",
+    "reading": "いつ",
+    "meaning_en": "when",
+    "source_text": "いつ when"
+  },
+  {
+    "lesson": 5,
+    "word": "誕生日",
+    "reading": "たんじょうび",
+    "meaning_en": "birthday",
+    "source_text": "たんじょうび 誕生日 birthday"
+  },
+  {
+    "lesson": 5,
+    "word": "そうですね。",
+    "reading": "そうですね。",
+    "meaning_en": "Yes, it is.",
+    "source_text": "そうですね。 Yes, it is."
+  },
+  {
+    "lesson": 5,
+    "word": "［どうも］ ありがとう ございました。",
+    "reading": "［どうも］ ありがとう ございました。",
+    "meaning_en": "Thank you very much.",
+    "source_text": "［どうも］ ありがとう ございました。 Thank you very much."
+  },
+  {
+    "lesson": 5,
+    "word": "どう いたしまして。",
+    "reading": "どう いたしまして。",
+    "meaning_en": "You＇re welcome./Don＇t mention it.",
+    "source_text": "どう いたしまして。 You＇re welcome./Don＇t mention it."
+  },
+  {
+    "lesson": 5,
+    "word": "の",
+    "reading": "の",
+    "meaning_en": "next",
+    "source_text": "の next"
+  },
+  {
+    "lesson": 6,
+    "word": "食べます",
+    "reading": "たべます",
+    "meaning_en": "eat",
+    "source_text": "たべます 食べます eat"
+  },
+  {
+    "lesson": 6,
+    "word": "飲みます",
+    "reading": "のみます",
+    "meaning_en": "drink",
+    "source_text": "のみます 飲みます drink"
+  },
+  {
+    "lesson": 6,
+    "word": "吸います",
+    "reading": "すいます［たばこを～］",
+    "meaning_en": "smoke [a cigarette]",
+    "source_text": "すいます［たばこを～］ 吸います smoke [a cigarette]"
+  },
+  {
+    "lesson": 6,
+    "word": "見ます",
+    "reading": "みます",
+    "meaning_en": "see, look at, watch",
+    "source_text": "みます 見ます see, look at, watch"
+  },
+  {
+    "lesson": 6,
+    "word": "聞きます",
+    "reading": "ききます",
+    "meaning_en": "hear, listen",
+    "source_text": "ききます 聞きます hear, listen"
+  },
+  {
+    "lesson": 6,
+    "word": "読みます",
+    "reading": "よみます",
+    "meaning_en": "read",
+    "source_text": "よみます 読みます read"
+  },
+  {
+    "lesson": 6,
+    "word": "書きます",
+    "reading": "かきます",
+    "meaning_en": "write （かきます can also mean to draw",
+    "source_text": "かきます 書きます write （かきます can also mean to draw"
+  },
+  {
+    "lesson": 6,
+    "word": "買います",
+    "reading": "かいます",
+    "meaning_en": "buy",
+    "source_text": "かいます 買います buy"
+  },
+  {
+    "lesson": 6,
+    "word": "します",
+    "reading": "します",
+    "meaning_en": "do, play",
+    "source_text": "します do, play"
+  },
+  {
+    "lesson": 6,
+    "word": "会います［友達に～］",
+    "reading": "会います［友達に～］",
+    "meaning_en": "meet [a friend]",
+    "source_text": "会います［友達に～］ meet [a friend]"
+  },
+  {
+    "lesson": 6,
+    "word": "ごはん",
+    "reading": "ごはん",
+    "meaning_en": "a meal, cooked rice",
+    "source_text": "ごはん a meal, cooked rice"
+  },
+  {
+    "lesson": 6,
+    "word": "朝ごはん",
+    "reading": "朝ごはん",
+    "meaning_en": "breakfast",
+    "source_text": "朝ごはん breakfast"
+  },
+  {
+    "lesson": 6,
+    "word": "昼ごはん",
+    "reading": "ひるごはん",
+    "meaning_en": "lunch",
+    "source_text": "ひるごはん 昼ごはん lunch"
+  },
+  {
+    "lesson": 6,
+    "word": "晩ごはん",
+    "reading": "晩ごはん",
+    "meaning_en": "supper",
+    "source_text": "晩ごはん supper"
+  },
+  {
+    "lesson": 6,
+    "word": "パン",
+    "reading": "パン",
+    "meaning_en": "bread",
+    "source_text": "パン bread"
+  },
+  {
+    "lesson": 6,
+    "word": "卵",
+    "reading": "たまご",
+    "meaning_en": "egg",
+    "source_text": "たまご 卵 egg"
+  },
+  {
+    "lesson": 6,
+    "word": "肉",
+    "reading": "にく",
+    "meaning_en": "meat",
+    "source_text": "にく 肉 meat"
+  },
+  {
+    "lesson": 6,
+    "word": "魚 ﬁ",
+    "reading": "さかな",
+    "meaning_en": "sh",
+    "source_text": "さかな 魚 ﬁsh"
+  },
+  {
+    "lesson": 6,
+    "word": "野菜",
+    "reading": "やさい",
+    "meaning_en": "vegetable",
+    "source_text": "やさい 野菜 vegetable"
+  },
+  {
+    "lesson": 6,
+    "word": "果物",
+    "reading": "くだもの",
+    "meaning_en": "fruit",
+    "source_text": "くだもの 果物 fruit"
+  },
+  {
+    "lesson": 6,
+    "word": "水",
+    "reading": "みず",
+    "meaning_en": "water",
+    "source_text": "みず 水 water"
+  },
+  {
+    "lesson": 6,
+    "word": "お茶",
+    "reading": "おちゃ",
+    "meaning_en": "tea, green tea",
+    "source_text": "おちゃ お茶 tea, green tea"
+  },
+  {
+    "lesson": 6,
+    "word": "紅茶",
+    "reading": "こうちゃ",
+    "meaning_en": "black tea",
+    "source_text": "こうちゃ 紅茶 black tea"
+  },
+  {
+    "lesson": 6,
+    "word": "牛乳",
+    "reading": "ぎゅうにゅう（ミルク）",
+    "meaning_en": "milk",
+    "source_text": "ぎゅうにゅう（ミルク） 牛乳 milk"
+  },
+  {
+    "lesson": 6,
+    "word": "ジュース",
+    "reading": "ジュース",
+    "meaning_en": "juice",
+    "source_text": "ジュース juice"
+  },
+  {
+    "lesson": 6,
+    "word": "ビール",
+    "reading": "ビール",
+    "meaning_en": "beer",
+    "source_text": "ビール beer"
+  },
+  {
+    "lesson": 6,
+    "word": "［お］酒",
+    "reading": "［お］さけ",
+    "meaning_en": "alcohol, Japanese rice wine",
+    "source_text": "［お］さけ ［お］酒 alcohol, Japanese rice wine"
+  },
+  {
+    "lesson": 6,
+    "word": "たばこ",
+    "reading": "たばこ",
+    "meaning_en": "tobacco, cigarette",
+    "source_text": "たばこ tobacco, cigarette"
+  },
+  {
+    "lesson": 6,
+    "word": "手紙",
+    "reading": "てがみ",
+    "meaning_en": "letter",
+    "source_text": "てがみ 手紙 letter"
+  },
+  {
+    "lesson": 6,
+    "word": "レポート",
+    "reading": "レポート",
+    "meaning_en": "report",
+    "source_text": "レポート report"
+  },
+  {
+    "lesson": 6,
+    "word": "写真",
+    "reading": "しゃしん",
+    "meaning_en": "photograph",
+    "source_text": "しゃしん 写真 photograph"
+  },
+  {
+    "lesson": 6,
+    "word": "ビデオ",
+    "reading": "ビデオ",
+    "meaning_en": "video [tape], video deck",
+    "source_text": "ビデオ video [tape], video deck"
+  },
+  {
+    "lesson": 6,
+    "word": "店",
+    "reading": "みせ",
+    "meaning_en": "shop, store",
+    "source_text": "みせ 店 shop, store"
+  },
+  {
+    "lesson": 6,
+    "word": "庭",
+    "reading": "にわ",
+    "meaning_en": "garden",
+    "source_text": "にわ 庭 garden"
+  },
+  {
+    "lesson": 6,
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "meaning_en": "homework （～を します：do homework）",
+    "source_text": "しゅくだい 宿題 homework （～を します：do homework）"
+  },
+  {
+    "lesson": 6,
+    "word": "テニス",
+    "reading": "テニス",
+    "meaning_en": "tennis （～を します：play tennis）",
+    "source_text": "テニス tennis （～を します：play tennis）"
+  },
+  {
+    "lesson": 6,
+    "word": "サッカー",
+    "reading": "サッカー",
+    "meaning_en": "soccer, football （～を します：play",
+    "source_text": "サッカー soccer, football （～を します：play"
+  },
+  {
+    "lesson": 6,
+    "word": "［お］花見",
+    "reading": "［お］はなみ",
+    "meaning_en": "cherry-blossom viewing （～を しま",
+    "source_text": "［お］はなみ ［お］花見 cherry-blossom viewing （～を しま"
+  },
+  {
+    "lesson": 6,
+    "word": "す：",
+    "reading": "す：",
+    "meaning_en": "view the cherry blossoms）",
+    "source_text": "す：view the cherry blossoms）"
+  },
+  {
+    "lesson": 6,
+    "word": "何",
+    "reading": "なに",
+    "meaning_en": "what",
+    "source_text": "なに 何 what"
+  },
+  {
+    "lesson": 6,
+    "word": "いっしょに",
+    "reading": "いっしょに",
+    "meaning_en": "together",
+    "source_text": "いっしょに together"
+  },
+  {
+    "lesson": 6,
+    "word": "ちょっと",
+    "reading": "ちょっと",
+    "meaning_en": "a little while, a little bit",
+    "source_text": "ちょっと a little while, a little bit"
+  },
+  {
+    "lesson": 6,
+    "word": "いつも",
+    "reading": "いつも",
+    "meaning_en": "always, usually",
+    "source_text": "いつも always, usually"
+  },
+  {
+    "lesson": 6,
+    "word": "時々",
+    "reading": "ときどき",
+    "meaning_en": "sometimes",
+    "source_text": "ときどき 時々 sometimes"
+  },
+  {
+    "lesson": 6,
+    "word": "それから",
+    "reading": "それから",
+    "meaning_en": "after that, and then",
+    "source_text": "それから after that, and then"
+  },
+  {
+    "lesson": 6,
+    "word": "ええ",
+    "reading": "ええ",
+    "meaning_en": "yes",
+    "source_text": "ええ yes"
+  },
+  {
+    "lesson": 6,
+    "word": "いいですね。",
+    "reading": "いいですね。",
+    "meaning_en": "That＇s good.",
+    "source_text": "いいですね。 That＇s good."
+  },
+  {
+    "lesson": 6,
+    "word": "わかりました。",
+    "reading": "わかりました。",
+    "meaning_en": "I see.",
+    "source_text": "わかりました。 I see."
+  },
+  {
+    "lesson": 6,
+    "word": "ですか。",
+    "reading": "ですか。",
+    "meaning_en": "Yes? （lit: What is it?）",
+    "source_text": "ですか。 Yes? （lit: What is it?）"
+  },
+  {
+    "lesson": 6,
+    "word": "じゃ、また ［あした］。",
+    "reading": "じゃ、また ［あした］。",
+    "meaning_en": "See you [tomorrow].",
+    "source_text": "じゃ、また ［あした］。 See you [tomorrow]."
+  },
+  {
+    "lesson": 6,
+    "word": "メキシコ",
+    "reading": "メキシコ",
+    "meaning_en": "Mexico",
+    "source_text": "メキシコ Mexico"
+  },
+  {
+    "lesson": 6,
+    "word": "デパート",
+    "reading": "デパート",
+    "meaning_en": "a ﬁctitious department store",
+    "source_text": "デパート a ﬁctitious department store"
+  },
+  {
+    "lesson": 6,
+    "word": "つるや",
+    "reading": "つるや",
+    "meaning_en": "a ﬁctitious restaurant",
+    "source_text": "つるや a ﬁctitious restaurant"
+  },
+  {
+    "lesson": 7,
+    "word": "切ります",
+    "reading": "きります",
+    "meaning_en": "cut, slice",
+    "source_text": "きります 切ります cut, slice"
+  },
+  {
+    "lesson": 7,
+    "word": "送ります",
+    "reading": "おくります",
+    "meaning_en": "send",
+    "source_text": "おくります 送ります send"
+  },
+  {
+    "lesson": 7,
+    "word": "あげます",
+    "reading": "あげます",
+    "meaning_en": "give",
+    "source_text": "あげます give"
+  },
+  {
+    "lesson": 7,
+    "word": "もらいます",
+    "reading": "もらいます",
+    "meaning_en": "receive",
+    "source_text": "もらいます receive"
+  },
+  {
+    "lesson": 7,
+    "word": "貸します",
+    "reading": "かします",
+    "meaning_en": "lend",
+    "source_text": "かします 貸します lend"
+  },
+  {
+    "lesson": 7,
+    "word": "借ります",
+    "reading": "かります",
+    "meaning_en": "borrow",
+    "source_text": "かります 借ります borrow"
+  },
+  {
+    "lesson": 7,
+    "word": "教えます",
+    "reading": "おしえます",
+    "meaning_en": "teach",
+    "source_text": "おしえます 教えます teach"
+  },
+  {
+    "lesson": 7,
+    "word": "習います",
+    "reading": "ならいます",
+    "meaning_en": "learn",
+    "source_text": "ならいます 習います learn"
+  },
+  {
+    "lesson": 7,
+    "word": "［電話を～］",
+    "reading": "かけます［でんわを～］",
+    "meaning_en": "make [a telephone call]",
+    "source_text": "かけます［でんわを～］ ［電話を～］ make [a telephone call]"
+  },
+  {
+    "lesson": 7,
+    "word": "手",
+    "reading": "て",
+    "meaning_en": "hand, arm",
+    "source_text": "て 手 hand, arm"
+  },
+  {
+    "lesson": 7,
+    "word": "はし",
+    "reading": "はし",
+    "meaning_en": "chopsticks",
+    "source_text": "はし chopsticks"
+  },
+  {
+    "lesson": 7,
+    "word": "スプーン",
+    "reading": "スプーン",
+    "meaning_en": "spoon",
+    "source_text": "スプーン spoon"
+  },
+  {
+    "lesson": 7,
+    "word": "ナイフ",
+    "reading": "ナイフ",
+    "meaning_en": "knife",
+    "source_text": "ナイフ knife"
+  },
+  {
+    "lesson": 7,
+    "word": "フォーク",
+    "reading": "フォーク",
+    "meaning_en": "fork",
+    "source_text": "フォーク fork"
+  },
+  {
+    "lesson": 7,
+    "word": "はさみ",
+    "reading": "はさみ",
+    "meaning_en": "scissors",
+    "source_text": "はさみ scissors"
+  },
+  {
+    "lesson": 7,
+    "word": "パソコン",
+    "reading": "パソコン",
+    "meaning_en": "personal computer",
+    "source_text": "パソコン personal computer"
+  },
+  {
+    "lesson": 7,
+    "word": "ケータイ",
+    "reading": "ケータイ",
+    "meaning_en": "mobile phone, cell phone",
+    "source_text": "ケータイ mobile phone, cell phone"
+  },
+  {
+    "lesson": 7,
+    "word": "メール",
+    "reading": "メール",
+    "meaning_en": "e-mail",
+    "source_text": "メール e-mail"
+  },
+  {
+    "lesson": 7,
+    "word": "年賀状",
+    "reading": "ねんがじょう",
+    "meaning_en": "New Year＇s greeting card",
+    "source_text": "ねんがじょう 年賀状 New Year＇s greeting card"
+  },
+  {
+    "lesson": 7,
+    "word": "パンチ",
+    "reading": "パンチ",
+    "meaning_en": "punch",
+    "source_text": "パンチ punch"
+  },
+  {
+    "lesson": 7,
+    "word": "ホッチキス",
+    "reading": "ホッチキス",
+    "meaning_en": "stapler",
+    "source_text": "ホッチキス stapler"
+  },
+  {
+    "lesson": 7,
+    "word": "セロテープ",
+    "reading": "セロテープ",
+    "meaning_en": "Sellotape, Scotch tape, clear adhesive",
+    "source_text": "セロテープ Sellotape, Scotch tape, clear adhesive"
+  },
+  {
+    "lesson": 7,
+    "word": "消しゴム",
+    "reading": "けしゴム",
+    "meaning_en": "rubber, eraser",
+    "source_text": "けしゴム 消しゴム rubber, eraser"
+  },
+  {
+    "lesson": 7,
+    "word": "紙",
+    "reading": "かみ",
+    "meaning_en": "paper",
+    "source_text": "かみ 紙 paper"
+  },
+  {
+    "lesson": 7,
+    "word": "花 ﬂ",
+    "reading": "はな",
+    "meaning_en": "ower, blossom",
+    "source_text": "はな 花 ﬂower, blossom"
+  },
+  {
+    "lesson": 7,
+    "word": "シャツ",
+    "reading": "シャツ",
+    "meaning_en": "shirt",
+    "source_text": "シャツ shirt"
+  },
+  {
+    "lesson": 7,
+    "word": "プレゼント",
+    "reading": "プレゼント",
+    "meaning_en": "present, gift",
+    "source_text": "プレゼント present, gift"
+  },
+  {
+    "lesson": 7,
+    "word": "荷物",
+    "reading": "にもつ",
+    "meaning_en": "luggage, baggage, parcel",
+    "source_text": "にもつ 荷物 luggage, baggage, parcel"
+  },
+  {
+    "lesson": 7,
+    "word": "お金",
+    "reading": "おかね",
+    "meaning_en": "money",
+    "source_text": "おかね お金 money"
+  },
+  {
+    "lesson": 7,
+    "word": "切符",
+    "reading": "きっぷ",
+    "meaning_en": "ticket",
+    "source_text": "きっぷ 切符 ticket"
+  },
+  {
+    "lesson": 7,
+    "word": "クリスマス",
+    "reading": "クリスマス",
+    "meaning_en": "Christmas",
+    "source_text": "クリスマス Christmas"
+  },
+  {
+    "lesson": 7,
+    "word": "父 （",
+    "reading": "ちち",
+    "meaning_en": "my） father",
+    "source_text": "ちち 父 （my） father"
+  },
+  {
+    "lesson": 7,
+    "word": "母 （",
+    "reading": "はは",
+    "meaning_en": "my） mother",
+    "source_text": "はは 母 （my） mother"
+  },
+  {
+    "lesson": 7,
+    "word": "お父さん （",
+    "reading": "お父さん （",
+    "meaning_en": "someone else＇s） father（also used to",
+    "source_text": "お父さん （someone else＇s） father（also used to"
+  },
+  {
+    "lesson": 7,
+    "word": "お母さん （",
+    "reading": "おかあさん",
+    "meaning_en": "someone else＇s） mother（also used to",
+    "source_text": "おかあさん お母さん （someone else＇s） mother（also used to"
+  },
+  {
+    "lesson": 7,
+    "word": "もう",
+    "reading": "もう",
+    "meaning_en": "already",
+    "source_text": "もう already"
+  },
+  {
+    "lesson": 7,
+    "word": "まだ",
+    "reading": "まだ",
+    "meaning_en": "not yet",
+    "source_text": "まだ not yet"
+  },
+  {
+    "lesson": 7,
+    "word": "これから",
+    "reading": "これから",
+    "meaning_en": "from now on, soon",
+    "source_text": "これから from now on, soon"
+  },
+  {
+    "lesson": 7,
+    "word": "［～、］ すてきですね。",
+    "reading": "［～、］ すてきですね。",
+    "meaning_en": "What a nice [～]!",
+    "source_text": "［～、］ すてきですね。 What a nice [～]!"
+  },
+  {
+    "lesson": 7,
+    "word": "いらっしゃい。",
+    "reading": "いらっしゃい。",
+    "meaning_en": "How nice of you to come. （lit. Welcome.）",
+    "source_text": "いらっしゃい。 How nice of you to come. （lit. Welcome.）"
+  },
+  {
+    "lesson": 7,
+    "word": "がり ください。",
+    "reading": "がり ください。",
+    "meaning_en": "Do come in.",
+    "source_text": "がり ください。 Do come in."
+  },
+  {
+    "lesson": 7,
+    "word": "します。",
+    "reading": "します。",
+    "meaning_en": "May I? （lit. I commit an incivility.）",
+    "source_text": "します。 May I? （lit. I commit an incivility.）"
+  },
+  {
+    "lesson": 7,
+    "word": "［～は］いかがですか。",
+    "reading": "［～は］いかがですか。",
+    "meaning_en": "Won＇t you have [～]?/Would you like",
+    "source_text": "［～は］いかがですか。 Won＇t you have [～]?/Would you like"
+  },
+  {
+    "lesson": 7,
+    "word": "いただきます。",
+    "reading": "いただきます。",
+    "meaning_en": "Thank you./I accept. （said before",
+    "source_text": "いただきます。 Thank you./I accept. （said before"
+  },
+  {
+    "lesson": 7,
+    "word": "。",
+    "reading": "。",
+    "meaning_en": "That was delicious. （said after eating",
+    "source_text": "。 That was delicious. （said after eating"
+  },
+  {
+    "lesson": 7,
+    "word": "スペイン",
+    "reading": "スペイン",
+    "meaning_en": "Spain",
+    "source_text": "スペイン Spain"
+  },
+  {
+    "lesson": 8,
+    "word": "ハンサム［な］",
+    "reading": "ハンサム［な］",
+    "meaning_en": "handsome",
+    "source_text": "ハンサム［な］ handsome"
+  },
+  {
+    "lesson": 8,
+    "word": "きれい［な］",
+    "reading": "きれい［な］",
+    "meaning_en": "beautiful, clean",
+    "source_text": "きれい［な］ beautiful, clean"
+  },
+  {
+    "lesson": 8,
+    "word": "静か［な］",
+    "reading": "しずか［な］",
+    "meaning_en": "quiet",
+    "source_text": "しずか［な］ 静か［な］ quiet"
+  },
+  {
+    "lesson": 8,
+    "word": "にぎやか［な］",
+    "reading": "にぎやか［な］",
+    "meaning_en": "lively",
+    "source_text": "にぎやか［な］ lively"
+  },
+  {
+    "lesson": 8,
+    "word": "有名［な］",
+    "reading": "ゆうめい［な］",
+    "meaning_en": "famous",
+    "source_text": "ゆうめい［な］ 有名［な］ famous"
+  },
+  {
+    "lesson": 8,
+    "word": "親切［な］",
+    "reading": "しんせつ［な］",
+    "meaning_en": "helpful, kind, considerate （not used",
+    "source_text": "しんせつ［な］ 親切［な］ helpful, kind, considerate （not used"
+  },
+  {
+    "lesson": 8,
+    "word": "元気［な］",
+    "reading": "げんき［な］",
+    "meaning_en": "healthy, energetic, cheerful",
+    "source_text": "げんき［な］ 元気［な］ healthy, energetic, cheerful"
+  },
+  {
+    "lesson": 8,
+    "word": "暇［な］",
+    "reading": "ひま［な］",
+    "meaning_en": "free （time）",
+    "source_text": "ひま［な］ 暇［な］ free （time）"
+  },
+  {
+    "lesson": 8,
+    "word": "便利［な］",
+    "reading": "べんり［な］",
+    "meaning_en": "convenient",
+    "source_text": "べんり［な］ 便利［な］ convenient"
+  },
+  {
+    "lesson": 8,
+    "word": "すてき［な］ ﬁ",
+    "reading": "すてき［な］ ﬁ",
+    "meaning_en": "ne, nice, wonderful",
+    "source_text": "すてき［な］ ﬁne, nice, wonderful"
+  },
+  {
+    "lesson": 8,
+    "word": "大きい",
+    "reading": "おおきい",
+    "meaning_en": "big, large",
+    "source_text": "おおきい 大きい big, large"
+  },
+  {
+    "lesson": 8,
+    "word": "小さい",
+    "reading": "小さい",
+    "meaning_en": "small, little",
+    "source_text": "小さい small, little"
+  },
+  {
+    "lesson": 8,
+    "word": "新しい",
+    "reading": "あたらしい",
+    "meaning_en": "new, fresh",
+    "source_text": "あたらしい 新しい new, fresh"
+  },
+  {
+    "lesson": 8,
+    "word": "古い",
+    "reading": "ふるい",
+    "meaning_en": "old （not used to describe a person＇s age）",
+    "source_text": "ふるい 古い old （not used to describe a person＇s age）"
+  },
+  {
+    "lesson": 8,
+    "word": "いい（よい）",
+    "reading": "いい（よい）",
+    "meaning_en": "good",
+    "source_text": "いい（よい） good"
+  },
+  {
+    "lesson": 8,
+    "word": "悪い",
+    "reading": "悪い",
+    "meaning_en": "bad",
+    "source_text": "悪い bad"
+  },
+  {
+    "lesson": 8,
+    "word": "暑い、熱い",
+    "reading": "あつい",
+    "meaning_en": "hot",
+    "source_text": "あつい 暑い、熱い hot"
+  },
+  {
+    "lesson": 8,
+    "word": "寒い",
+    "reading": "さむい",
+    "meaning_en": "cold （referring to temperature）",
+    "source_text": "さむい 寒い cold （referring to temperature）"
+  },
+  {
+    "lesson": 8,
+    "word": "冷たい",
+    "reading": "つめたい",
+    "meaning_en": "cold （referring to touch）",
+    "source_text": "つめたい 冷たい cold （referring to touch）"
+  },
+  {
+    "lesson": 8,
+    "word": "難しい",
+    "reading": "むずかしい",
+    "meaning_en": "difﬁcult",
+    "source_text": "むずかしい 難しい difﬁcult"
+  },
+  {
+    "lesson": 8,
+    "word": "易しい",
+    "reading": "やさしい",
+    "meaning_en": "easy",
+    "source_text": "やさしい 易しい easy"
+  },
+  {
+    "lesson": 8,
+    "word": "高い",
+    "reading": "たかい",
+    "meaning_en": "expensive, tall, high",
+    "source_text": "たかい 高い expensive, tall, high"
+  },
+  {
+    "lesson": 8,
+    "word": "安い",
+    "reading": "やすい",
+    "meaning_en": "inexpensive, cheap",
+    "source_text": "やすい 安い inexpensive, cheap"
+  },
+  {
+    "lesson": 8,
+    "word": "低い",
+    "reading": "低い",
+    "meaning_en": "low",
+    "source_text": "低い low"
+  },
+  {
+    "lesson": 8,
+    "word": "おもしろい",
+    "reading": "おもしろい",
+    "meaning_en": "interesting",
+    "source_text": "おもしろい interesting"
+  },
+  {
+    "lesson": 8,
+    "word": "おいしい",
+    "reading": "おいしい",
+    "meaning_en": "delicious, tasty",
+    "source_text": "おいしい delicious, tasty"
+  },
+  {
+    "lesson": 8,
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "meaning_en": "busy",
+    "source_text": "いそがしい 忙しい busy"
+  },
+  {
+    "lesson": 8,
+    "word": "楽しい",
+    "reading": "たのしい",
+    "meaning_en": "enjoyable",
+    "source_text": "たのしい 楽しい enjoyable"
+  },
+  {
+    "lesson": 8,
+    "word": "白い",
+    "reading": "しろい",
+    "meaning_en": "white",
+    "source_text": "しろい 白い white"
+  },
+  {
+    "lesson": 8,
+    "word": "黒い",
+    "reading": "くろい",
+    "meaning_en": "black",
+    "source_text": "くろい 黒い black"
+  },
+  {
+    "lesson": 8,
+    "word": "赤い",
+    "reading": "あかい",
+    "meaning_en": "red",
+    "source_text": "あかい 赤い red"
+  },
+  {
+    "lesson": 8,
+    "word": "青い",
+    "reading": "あおい",
+    "meaning_en": "blue",
+    "source_text": "あおい 青い blue"
+  },
+  {
+    "lesson": 8,
+    "word": "桜",
+    "reading": "さくら",
+    "meaning_en": "cherry （blossom）",
+    "source_text": "さくら 桜 cherry （blossom）"
+  },
+  {
+    "lesson": 8,
+    "word": "山",
+    "reading": "やま",
+    "meaning_en": "mountain",
+    "source_text": "やま 山 mountain"
+  },
+  {
+    "lesson": 8,
+    "word": "町",
+    "reading": "まち",
+    "meaning_en": "town, city",
+    "source_text": "まち 町 town, city"
+  },
+  {
+    "lesson": 8,
+    "word": "食べ物",
+    "reading": "たべもの",
+    "meaning_en": "food",
+    "source_text": "たべもの 食べ物 food"
+  },
+  {
+    "lesson": 8,
+    "word": "所",
+    "reading": "ところ",
+    "meaning_en": "place",
+    "source_text": "ところ 所 place"
+  },
+  {
+    "lesson": 8,
+    "word": "寮",
+    "reading": "りょう",
+    "meaning_en": "dormitory",
+    "source_text": "りょう 寮 dormitory"
+  },
+  {
+    "lesson": 8,
+    "word": "レストラン",
+    "reading": "レストラン",
+    "meaning_en": "restaurant",
+    "source_text": "レストラン restaurant"
+  },
+  {
+    "lesson": 8,
+    "word": "生活",
+    "reading": "せいかつ",
+    "meaning_en": "life",
+    "source_text": "せいかつ 生活 life"
+  },
+  {
+    "lesson": 8,
+    "word": "［お］仕事",
+    "reading": "［お］しごと",
+    "meaning_en": "work, business （～を します：do one＇s",
+    "source_text": "［お］しごと ［お］仕事 work, business （～を します：do one＇s"
+  },
+  {
+    "lesson": 8,
+    "word": "どう",
+    "reading": "どう",
+    "meaning_en": "how",
+    "source_text": "どう how"
+  },
+  {
+    "lesson": 8,
+    "word": "どんな ～",
+    "reading": "どんな ～",
+    "meaning_en": "what kind of ～",
+    "source_text": "どんな ～ what kind of ～"
+  },
+  {
+    "lesson": 8,
+    "word": "とても",
+    "reading": "とても",
+    "meaning_en": "very",
+    "source_text": "とても very"
+  },
+  {
+    "lesson": 8,
+    "word": "あまり",
+    "reading": "あまり",
+    "meaning_en": "not so （used with negatives）",
+    "source_text": "あまり not so （used with negatives）"
+  },
+  {
+    "lesson": 8,
+    "word": "そして",
+    "reading": "そして",
+    "meaning_en": "and （used to connect sentences）",
+    "source_text": "そして and （used to connect sentences）"
+  },
+  {
+    "lesson": 8,
+    "word": "～が、～ ～,",
+    "reading": "～が、～ ～,",
+    "meaning_en": "but ～",
+    "source_text": "～が、～ ～, but ～"
+  },
+  {
+    "lesson": 8,
+    "word": "ですか。",
+    "reading": "ですか。",
+    "meaning_en": "How are you?",
+    "source_text": "ですか。 How are you?"
+  },
+  {
+    "lesson": 8,
+    "word": "そうですね。",
+    "reading": "そうですね。",
+    "meaning_en": "Well let me see. （pausing）",
+    "source_text": "そうですね。 Well let me see. （pausing）"
+  },
+  {
+    "lesson": 8,
+    "word": "いかがですか。",
+    "reading": "いかがですか。",
+    "meaning_en": "Won＇t you have another cup of [～]?",
+    "source_text": "いかがですか。 Won＇t you have another cup of [～]?"
+  },
+  {
+    "lesson": 8,
+    "word": "［いいえ、］ けっこうです。",
+    "reading": "［いいえ、］ けっこうです。",
+    "meaning_en": "No, thank you.",
+    "source_text": "［いいえ、］ けっこうです。 No, thank you."
+  },
+  {
+    "lesson": 8,
+    "word": "もう ～です［ね］。",
+    "reading": "もう ～です［ね］。",
+    "meaning_en": "It＇s already ～[, isn＇t it?]",
+    "source_text": "もう ～です［ね］。 It＇s already ～[, isn＇t it?]"
+  },
+  {
+    "lesson": 8,
+    "word": "します。",
+    "reading": "します。",
+    "meaning_en": "It＇s time I was going.",
+    "source_text": "します。 It＇s time I was going."
+  },
+  {
+    "lesson": 8,
+    "word": "いいえ。",
+    "reading": "いいえ。",
+    "meaning_en": "Not at all.",
+    "source_text": "いいえ。 Not at all."
+  },
+  {
+    "lesson": 8,
+    "word": "また いらっしゃって ください。",
+    "reading": "また いらっしゃって ください。",
+    "meaning_en": "Please come again.",
+    "source_text": "また いらっしゃって ください。 Please come again."
+  },
+  {
+    "lesson": 8,
+    "word": "シャンハイ",
+    "reading": "シャンハイ",
+    "meaning_en": "Shanghai（上海）",
+    "source_text": "シャンハイ Shanghai（上海）"
+  },
+  {
+    "lesson": 8,
+    "word": "」 ＇",
+    "reading": "」 ＇",
+    "meaning_en": "The Seven Samurai＇, a classic movie",
+    "source_text": "」 ＇The Seven Samurai＇, a classic movie"
+  },
+  {
+    "lesson": 9,
+    "word": "わかります",
+    "reading": "わかります",
+    "meaning_en": "understand",
+    "source_text": "わかります understand"
+  },
+  {
+    "lesson": 9,
+    "word": "あります",
+    "reading": "あります",
+    "meaning_en": "have",
+    "source_text": "あります have"
+  },
+  {
+    "lesson": 9,
+    "word": "好き［な］",
+    "reading": "すき［な］",
+    "meaning_en": "like",
+    "source_text": "すき［な］ 好き［な］ like"
+  },
+  {
+    "lesson": 9,
+    "word": "嫌い［な］",
+    "reading": "きらい［な］",
+    "meaning_en": "dislike",
+    "source_text": "きらい［な］ 嫌い［な］ dislike"
+  },
+  {
+    "lesson": 9,
+    "word": "上手［な］",
+    "reading": "じょうず［な］",
+    "meaning_en": "good at",
+    "source_text": "じょうず［な］ 上手［な］ good at"
+  },
+  {
+    "lesson": 9,
+    "word": "下手［な］",
+    "reading": "へた［な］",
+    "meaning_en": "poor at",
+    "source_text": "へた［な］ 下手［な］ poor at"
+  },
+  {
+    "lesson": 9,
+    "word": "飲み物",
+    "reading": "のみもの",
+    "meaning_en": "drinks",
+    "source_text": "のみもの 飲み物 drinks"
+  },
+  {
+    "lesson": 9,
+    "word": "料理",
+    "reading": "りょうり",
+    "meaning_en": "dish （cooked food）, cooking",
+    "source_text": "りょうり 料理 dish （cooked food）, cooking"
+  },
+  {
+    "lesson": 9,
+    "word": "（～を します：",
+    "reading": "（～を します：",
+    "meaning_en": "cook）",
+    "source_text": "（～を します：cook）"
+  },
+  {
+    "lesson": 9,
+    "word": "スポーツ",
+    "reading": "スポーツ",
+    "meaning_en": "sport （～を します：play sports）",
+    "source_text": "スポーツ sport （～を します：play sports）"
+  },
+  {
+    "lesson": 9,
+    "word": "野球",
+    "reading": "やきゅう",
+    "meaning_en": "baseball （～を します：play baseball）",
+    "source_text": "やきゅう 野球 baseball （～を します：play baseball）"
+  },
+  {
+    "lesson": 9,
+    "word": "ダンス",
+    "reading": "ダンス",
+    "meaning_en": "dance （～を します：dance）",
+    "source_text": "ダンス dance （～を します：dance）"
+  },
+  {
+    "lesson": 9,
+    "word": "旅行",
+    "reading": "りょこう",
+    "meaning_en": "trip, tour （～［を］ します：travel,",
+    "source_text": "りょこう 旅行 trip, tour （～［を］ します：travel,"
+  },
+  {
+    "lesson": 9,
+    "word": "音楽",
+    "reading": "おんがく",
+    "meaning_en": "music",
+    "source_text": "おんがく 音楽 music"
+  },
+  {
+    "lesson": 9,
+    "word": "歌",
+    "reading": "うた",
+    "meaning_en": "song",
+    "source_text": "うた 歌 song"
+  },
+  {
+    "lesson": 9,
+    "word": "クラシック",
+    "reading": "クラシック",
+    "meaning_en": "classical music",
+    "source_text": "クラシック classical music"
+  },
+  {
+    "lesson": 9,
+    "word": "ジャズ",
+    "reading": "ジャズ",
+    "meaning_en": "jazz",
+    "source_text": "ジャズ jazz"
+  },
+  {
+    "lesson": 9,
+    "word": "コンサート",
+    "reading": "コンサート",
+    "meaning_en": "concert",
+    "source_text": "コンサート concert"
+  },
+  {
+    "lesson": 9,
+    "word": "カラオケ",
+    "reading": "カラオケ",
+    "meaning_en": "karaoke",
+    "source_text": "カラオケ karaoke"
+  },
+  {
+    "lesson": 9,
+    "word": "歌舞伎",
+    "reading": "かぶき",
+    "meaning_en": "Kabuki （traditional Japanese musical",
+    "source_text": "かぶき 歌舞伎 Kabuki （traditional Japanese musical"
+  },
+  {
+    "lesson": 9,
+    "word": "絵",
+    "reading": "え",
+    "meaning_en": "picture, drawing",
+    "source_text": "え 絵 picture, drawing"
+  },
+  {
+    "lesson": 9,
+    "word": "字",
+    "reading": "字",
+    "meaning_en": "letter, character",
+    "source_text": "字 letter, character"
+  },
+  {
+    "lesson": 9,
+    "word": "漢字",
+    "reading": "かんじ",
+    "meaning_en": "Chinese character",
+    "source_text": "かんじ 漢字 Chinese character"
+  },
+  {
+    "lesson": 9,
+    "word": "ひらがな",
+    "reading": "ひらがな",
+    "meaning_en": "hiragana script",
+    "source_text": "ひらがな hiragana script"
+  },
+  {
+    "lesson": 9,
+    "word": "かたかな",
+    "reading": "かたかな",
+    "meaning_en": "katakana script",
+    "source_text": "かたかな katakana script"
+  },
+  {
+    "lesson": 9,
+    "word": "ローマ字",
+    "reading": "ローマ字",
+    "meaning_en": "the Roman alphabet",
+    "source_text": "ローマ字 the Roman alphabet"
+  },
+  {
+    "lesson": 9,
+    "word": "細かい お金",
+    "reading": "こまかい おかね",
+    "meaning_en": "small change",
+    "source_text": "こまかい おかね 細かい お金 small change"
+  },
+  {
+    "lesson": 9,
+    "word": "チケット",
+    "reading": "チケット",
+    "meaning_en": "ticket",
+    "source_text": "チケット ticket"
+  },
+  {
+    "lesson": 9,
+    "word": "時間",
+    "reading": "じかん",
+    "meaning_en": "time",
+    "source_text": "じかん 時間 time"
+  },
+  {
+    "lesson": 9,
+    "word": "用事",
+    "reading": "ようじ",
+    "meaning_en": "something to do, errand",
+    "source_text": "ようじ 用事 something to do, errand"
+  },
+  {
+    "lesson": 9,
+    "word": "約束",
+    "reading": "やくそく",
+    "meaning_en": "appointment, promise",
+    "source_text": "やくそく 約束 appointment, promise"
+  },
+  {
+    "lesson": 9,
+    "word": "（～［を］ します：",
+    "reading": "（～［を］ します：",
+    "meaning_en": "promise）",
+    "source_text": "（～［を］ します：promise）"
+  },
+  {
+    "lesson": 9,
+    "word": "アルバイト",
+    "reading": "アルバイト",
+    "meaning_en": "side job （～を します：work part-time）",
+    "source_text": "アルバイト side job （～を します：work part-time）"
+  },
+  {
+    "lesson": 9,
+    "word": "ご主人 （",
+    "reading": "ごしゅじん",
+    "meaning_en": "someone else＇s） husband",
+    "source_text": "ごしゅじん ご主人 （someone else＇s） husband"
+  },
+  {
+    "lesson": 9,
+    "word": "夫／主人 （",
+    "reading": "おっと／しゅじん",
+    "meaning_en": "my） husband",
+    "source_text": "おっと／しゅじん 夫／主人 （my） husband"
+  },
+  {
+    "lesson": 9,
+    "word": "奥さん （",
+    "reading": "おくさん",
+    "meaning_en": "someone else＇s） wife",
+    "source_text": "おくさん 奥さん （someone else＇s） wife"
+  },
+  {
+    "lesson": 9,
+    "word": "妻／家内 （",
+    "reading": "つま／かない",
+    "meaning_en": "my） wife",
+    "source_text": "つま／かない 妻／家内 （my） wife"
+  },
+  {
+    "lesson": 9,
+    "word": "子ども",
+    "reading": "こども",
+    "meaning_en": "child",
+    "source_text": "こども 子ども child"
+  },
+  {
+    "lesson": 9,
+    "word": "よく",
+    "reading": "よく",
+    "meaning_en": "well, much",
+    "source_text": "よく well, much"
+  },
+  {
+    "lesson": 9,
+    "word": "だいたい",
+    "reading": "だいたい",
+    "meaning_en": "mostly, roughly",
+    "source_text": "だいたい mostly, roughly"
+  },
+  {
+    "lesson": 9,
+    "word": "たくさん",
+    "reading": "たくさん",
+    "meaning_en": "many, much",
+    "source_text": "たくさん many, much"
+  },
+  {
+    "lesson": 9,
+    "word": "少し",
+    "reading": "すこし",
+    "meaning_en": "a little, a few",
+    "source_text": "すこし 少し a little, a few"
+  },
+  {
+    "lesson": 9,
+    "word": "全然",
+    "reading": "ぜんぜん",
+    "meaning_en": "not at all （used with negatives）",
+    "source_text": "ぜんぜん 全然 not at all （used with negatives）"
+  },
+  {
+    "lesson": 9,
+    "word": "早く、速く",
+    "reading": "はやく",
+    "meaning_en": "early, quickly, fast",
+    "source_text": "はやく 早く、速く early, quickly, fast"
+  },
+  {
+    "lesson": 9,
+    "word": "～から",
+    "reading": "～から",
+    "meaning_en": "because ～",
+    "source_text": "～から because ～"
+  },
+  {
+    "lesson": 9,
+    "word": "どうして",
+    "reading": "どうして",
+    "meaning_en": "why",
+    "source_text": "どうして why"
+  },
+  {
+    "lesson": 9,
+    "word": "して ください。",
+    "reading": "して ください。",
+    "meaning_en": "Please lend （it to me）.",
+    "source_text": "して ください。 Please lend （it to me）."
+  },
+  {
+    "lesson": 9,
+    "word": "いいですよ。",
+    "reading": "いいですよ。",
+    "meaning_en": "Sure./Certainly.",
+    "source_text": "いいですよ。 Sure./Certainly."
+  },
+  {
+    "lesson": 9,
+    "word": "です［が］",
+    "reading": "です［が］",
+    "meaning_en": "I＇m sorry ［, but］, unfortunately",
+    "source_text": "です［が］ I＇m sorry ［, but］, unfortunately"
+  },
+  {
+    "lesson": 9,
+    "word": "ああ",
+    "reading": "ああ",
+    "meaning_en": "oh",
+    "source_text": "ああ oh"
+  },
+  {
+    "lesson": 9,
+    "word": "いっしょに いかがですか。",
+    "reading": "いっしょに いかがですか。",
+    "meaning_en": "Won＇t you join me （us）?",
+    "source_text": "いっしょに いかがですか。 Won＇t you join me （us）?"
+  },
+  {
+    "lesson": 9,
+    "word": "［～は］ちょっと……。 ［～］",
+    "reading": "［～は］ちょっと……。 ［～］",
+    "meaning_en": "is a bit difficult. （a euphemism",
+    "source_text": "［～は］ちょっと……。 ［～］is a bit difficult. （a euphemism"
+  },
+  {
+    "lesson": 9,
+    "word": "だめですか。",
+    "reading": "だめですか。",
+    "meaning_en": "So you can＇t （come）?",
+    "source_text": "だめですか。 So you can＇t （come）?"
+  },
+  {
+    "lesson": 9,
+    "word": "いします。",
+    "reading": "いします。",
+    "meaning_en": "Please ask me again some other time.",
+    "source_text": "いします。 Please ask me again some other time."
+  },
+  {
+    "lesson": 9,
+    "word": "（",
+    "reading": "（",
+    "meaning_en": "used when refusing an invitation",
+    "source_text": "（used when refusing an invitation"
+  },
+  {
+    "lesson": 10,
+    "word": "あります",
+    "reading": "あります",
+    "meaning_en": "exist, be （referring to inanimate things）",
+    "source_text": "あります exist, be （referring to inanimate things）"
+  },
+  {
+    "lesson": 10,
+    "word": "います",
+    "reading": "います",
+    "meaning_en": "exist, be （referring to animate things）",
+    "source_text": "います exist, be （referring to animate things）"
+  },
+  {
+    "lesson": 10,
+    "word": "いろいろ［な］",
+    "reading": "いろいろ［な］",
+    "meaning_en": "various",
+    "source_text": "いろいろ［な］ various"
+  },
+  {
+    "lesson": 10,
+    "word": "男の 人",
+    "reading": "おとこの ひと",
+    "meaning_en": "man",
+    "source_text": "おとこの ひと 男の 人 man"
+  },
+  {
+    "lesson": 10,
+    "word": "女の 人",
+    "reading": "おんなの ひと",
+    "meaning_en": "woman",
+    "source_text": "おんなの ひと 女の 人 woman"
+  },
+  {
+    "lesson": 10,
+    "word": "男の 子",
+    "reading": "おとこの こ",
+    "meaning_en": "boy",
+    "source_text": "おとこの こ 男の 子 boy"
+  },
+  {
+    "lesson": 10,
+    "word": "女の 子",
+    "reading": "おんなの こ",
+    "meaning_en": "girl",
+    "source_text": "おんなの こ 女の 子 girl"
+  },
+  {
+    "lesson": 10,
+    "word": "犬",
+    "reading": "いぬ",
+    "meaning_en": "dog",
+    "source_text": "いぬ 犬 dog"
+  },
+  {
+    "lesson": 10,
+    "word": "猫",
+    "reading": "ねこ",
+    "meaning_en": "cat",
+    "source_text": "ねこ 猫 cat"
+  },
+  {
+    "lesson": 10,
+    "word": "パンダ",
+    "reading": "パンダ",
+    "meaning_en": "panda",
+    "source_text": "パンダ panda"
+  },
+  {
+    "lesson": 10,
+    "word": "象",
+    "reading": "ぞう",
+    "meaning_en": "elephant",
+    "source_text": "ぞう 象 elephant"
+  },
+  {
+    "lesson": 10,
+    "word": "木",
+    "reading": "き",
+    "meaning_en": "tree, wood",
+    "source_text": "き 木 tree, wood"
+  },
+  {
+    "lesson": 10,
+    "word": "物",
+    "reading": "もの",
+    "meaning_en": "thing",
+    "source_text": "もの 物 thing"
+  },
+  {
+    "lesson": 10,
+    "word": "電池",
+    "reading": "でんち",
+    "meaning_en": "battery",
+    "source_text": "でんち 電池 battery"
+  },
+  {
+    "lesson": 10,
+    "word": "箱",
+    "reading": "はこ",
+    "meaning_en": "box",
+    "source_text": "はこ 箱 box"
+  },
+  {
+    "lesson": 10,
+    "word": "スイッチ",
+    "reading": "スイッチ",
+    "meaning_en": "switch",
+    "source_text": "スイッチ switch"
+  },
+  {
+    "lesson": 10,
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "meaning_en": "refrigerator",
+    "source_text": "れいぞうこ 冷蔵庫 refrigerator"
+  },
+  {
+    "lesson": 10,
+    "word": "テーブル",
+    "reading": "テーブル",
+    "meaning_en": "table",
+    "source_text": "テーブル table"
+  },
+  {
+    "lesson": 10,
+    "word": "ベッド",
+    "reading": "ベッド",
+    "meaning_en": "bed",
+    "source_text": "ベッド bed"
+  },
+  {
+    "lesson": 10,
+    "word": "棚",
+    "reading": "たな",
+    "meaning_en": "shelf",
+    "source_text": "たな 棚 shelf"
+  },
+  {
+    "lesson": 10,
+    "word": "ドア",
+    "reading": "ドア",
+    "meaning_en": "door",
+    "source_text": "ドア door"
+  },
+  {
+    "lesson": 10,
+    "word": "窓",
+    "reading": "まど",
+    "meaning_en": "window",
+    "source_text": "まど 窓 window"
+  },
+  {
+    "lesson": 10,
+    "word": "ポスト",
+    "reading": "ポスト",
+    "meaning_en": "postbox, mailbox",
+    "source_text": "ポスト postbox, mailbox"
+  },
+  {
+    "lesson": 10,
+    "word": "ビル",
+    "reading": "ビル",
+    "meaning_en": "building",
+    "source_text": "ビル building"
+  },
+  {
+    "lesson": 10,
+    "word": "コンビニ",
+    "reading": "コンビニ",
+    "meaning_en": "convenience store",
+    "source_text": "コンビニ convenience store"
+  },
+  {
+    "lesson": 10,
+    "word": "公園",
+    "reading": "こうえん",
+    "meaning_en": "park",
+    "source_text": "こうえん 公園 park"
+  },
+  {
+    "lesson": 10,
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "meaning_en": "café, coffee shop",
+    "source_text": "きっさてん 喫茶店 café, coffee shop"
+  },
+  {
+    "lesson": 10,
+    "word": "～屋 ～",
+    "reading": "～や",
+    "meaning_en": "shop, ～ store",
+    "source_text": "～や ～屋 ～ shop, ～ store"
+  },
+  {
+    "lesson": 10,
+    "word": "乗り場",
+    "reading": "のりば",
+    "meaning_en": "a ﬁxed place to catch taxis, trains, etc.",
+    "source_text": "のりば 乗り場 a ﬁxed place to catch taxis, trains, etc."
+  },
+  {
+    "lesson": 10,
+    "word": "県",
+    "reading": "けん",
+    "meaning_en": "prefecture",
+    "source_text": "けん 県 prefecture"
+  },
+  {
+    "lesson": 10,
+    "word": "上",
+    "reading": "うえ",
+    "meaning_en": "on, above, over",
+    "source_text": "うえ 上 on, above, over"
+  },
+  {
+    "lesson": 10,
+    "word": "下",
+    "reading": "した",
+    "meaning_en": "under, below, beneath",
+    "source_text": "した 下 under, below, beneath"
+  },
+  {
+    "lesson": 10,
+    "word": "前",
+    "reading": "まえ",
+    "meaning_en": "front, before",
+    "source_text": "まえ 前 front, before"
+  },
+  {
+    "lesson": 10,
+    "word": "うしろ",
+    "reading": "うしろ",
+    "meaning_en": "back, behind",
+    "source_text": "うしろ back, behind"
+  },
+  {
+    "lesson": 10,
+    "word": "右",
+    "reading": "みぎ",
+    "meaning_en": "right [side]",
+    "source_text": "みぎ 右 right [side]"
+  },
+  {
+    "lesson": 10,
+    "word": "左",
+    "reading": "ひだり",
+    "meaning_en": "left [side]",
+    "source_text": "ひだり 左 left [side]"
+  },
+  {
+    "lesson": 10,
+    "word": "中",
+    "reading": "なか",
+    "meaning_en": "in, inside",
+    "source_text": "なか 中 in, inside"
+  },
+  {
+    "lesson": 10,
+    "word": "外",
+    "reading": "外",
+    "meaning_en": "outside",
+    "source_text": "外 outside"
+  },
+  {
+    "lesson": 10,
+    "word": "隣",
+    "reading": "となり",
+    "meaning_en": "next, next door",
+    "source_text": "となり 隣 next, next door"
+  },
+  {
+    "lesson": 10,
+    "word": "近く",
+    "reading": "ちかく",
+    "meaning_en": "near, vicinity",
+    "source_text": "ちかく 近く near, vicinity"
+  },
+  {
+    "lesson": 10,
+    "word": "間",
+    "reading": "あいだ",
+    "meaning_en": "between, among",
+    "source_text": "あいだ 間 between, among"
+  },
+  {
+    "lesson": 10,
+    "word": "～や ～［など］ ～, ～,",
+    "reading": "～や ～［など］ ～, ～,",
+    "meaning_en": "and so on",
+    "source_text": "～や ～［など］ ～, ～, and so on"
+  },
+  {
+    "lesson": 10,
+    "word": "［どうも］すみません。",
+    "reading": "［どうも］すみません。",
+    "meaning_en": "Thank you.",
+    "source_text": "［どうも］すみません。 Thank you."
+  },
+  {
+    "lesson": 10,
+    "word": "ナンプラー",
+    "reading": "ナンプラー",
+    "meaning_en": "nam pla",
+    "source_text": "ナンプラー nam pla"
+  },
+  {
+    "lesson": 10,
+    "word": "コーナー",
+    "reading": "コーナー",
+    "meaning_en": "corner, section",
+    "source_text": "コーナー corner, section"
+  },
+  {
+    "lesson": 10,
+    "word": "ディズニーランド",
+    "reading": "ディズニーランド",
+    "meaning_en": "Tokyo Disneyland",
+    "source_text": "ディズニーランド Tokyo Disneyland"
+  },
+  {
+    "lesson": 10,
+    "word": "アジアストア",
+    "reading": "アジアストア",
+    "meaning_en": "a ﬁctitious supermarket",
+    "source_text": "アジアストア a ﬁctitious supermarket"
+  },
+  {
+    "lesson": 11,
+    "word": "［子どもが～］",
+    "reading": "います［こどもが～］",
+    "meaning_en": "have [a child]",
+    "source_text": "います［こどもが～］ ［子どもが～］ have [a child]"
+  },
+  {
+    "lesson": 11,
+    "word": "［日本に～］",
+    "reading": "います［にほんに～］",
+    "meaning_en": "stay, be [in Japan]",
+    "source_text": "います［にほんに～］ ［日本に～］ stay, be [in Japan]"
+  },
+  {
+    "lesson": 11,
+    "word": "かかります",
+    "reading": "かかります",
+    "meaning_en": "take, cost （referring to time or money）",
+    "source_text": "かかります take, cost （referring to time or money）"
+  },
+  {
+    "lesson": 11,
+    "word": "ひとつ 1 つ",
+    "reading": "ひとつ 1 つ",
+    "meaning_en": "one （used when counting things）",
+    "source_text": "ひとつ 1 つ one （used when counting things）"
+  },
+  {
+    "lesson": 11,
+    "word": "ふたつ 2 つ",
+    "reading": "ふたつ 2 つ",
+    "meaning_en": "two",
+    "source_text": "ふたつ 2 つ two"
+  },
+  {
+    "lesson": 11,
+    "word": "みっつ 3つ",
+    "reading": "みっつ 3つ",
+    "meaning_en": "three",
+    "source_text": "みっつ 3つ three"
+  },
+  {
+    "lesson": 11,
+    "word": "よっつ 4 つ",
+    "reading": "よっつ 4 つ",
+    "meaning_en": "four",
+    "source_text": "よっつ 4 つ four"
+  },
+  {
+    "lesson": 11,
+    "word": "いつつ 5 つ ﬁ",
+    "reading": "いつつ 5 つ ﬁ",
+    "meaning_en": "ve",
+    "source_text": "いつつ 5 つ ﬁve"
+  },
+  {
+    "lesson": 11,
+    "word": "むっつ 6 つ",
+    "reading": "むっつ 6 つ",
+    "meaning_en": "six",
+    "source_text": "むっつ 6 つ six"
+  },
+  {
+    "lesson": 11,
+    "word": "ななつ 7 つ",
+    "reading": "ななつ 7 つ",
+    "meaning_en": "seven",
+    "source_text": "ななつ 7 つ seven"
+  },
+  {
+    "lesson": 11,
+    "word": "やっつ 8 つ",
+    "reading": "やっつ 8 つ",
+    "meaning_en": "eight",
+    "source_text": "やっつ 8 つ eight"
+  },
+  {
+    "lesson": 11,
+    "word": "ここのつ 9 つ",
+    "reading": "ここのつ 9 つ",
+    "meaning_en": "nine",
+    "source_text": "ここのつ 9 つ nine"
+  },
+  {
+    "lesson": 11,
+    "word": "とお 10",
+    "reading": "とお 10",
+    "meaning_en": "ten",
+    "source_text": "とお 10 ten"
+  },
+  {
+    "lesson": 11,
+    "word": "いくつ",
+    "reading": "いくつ",
+    "meaning_en": "how many",
+    "source_text": "いくつ how many"
+  },
+  {
+    "lesson": 11,
+    "word": "人",
+    "reading": "ひとり 1",
+    "meaning_en": "one person",
+    "source_text": "ひとり 1 人 one person"
+  },
+  {
+    "lesson": 11,
+    "word": "人",
+    "reading": "ふたり 2",
+    "meaning_en": "two people",
+    "source_text": "ふたり 2 人 two people"
+  },
+  {
+    "lesson": 11,
+    "word": "－人 －",
+    "reading": "－にん",
+    "meaning_en": "people",
+    "source_text": "－にん －人 － people"
+  },
+  {
+    "lesson": 11,
+    "word": "－台 （",
+    "reading": "－だい",
+    "meaning_en": "counter for machines, cars, etc.）",
+    "source_text": "－だい －台 （counter for machines, cars, etc.）"
+  },
+  {
+    "lesson": 11,
+    "word": "－枚 （",
+    "reading": "－まい",
+    "meaning_en": "counter for paper, stamps, etc.）",
+    "source_text": "－まい －枚 （counter for paper, stamps, etc.）"
+  },
+  {
+    "lesson": 11,
+    "word": "－回 －",
+    "reading": "－かい",
+    "meaning_en": "times",
+    "source_text": "－かい －回 － times"
+  },
+  {
+    "lesson": 11,
+    "word": "りんご",
+    "reading": "りんご",
+    "meaning_en": "apple",
+    "source_text": "りんご apple"
+  },
+  {
+    "lesson": 11,
+    "word": "みかん",
+    "reading": "みかん",
+    "meaning_en": "mandarin orange",
+    "source_text": "みかん mandarin orange"
+  },
+  {
+    "lesson": 11,
+    "word": "サンドイッチ",
+    "reading": "サンドイッチ",
+    "meaning_en": "sandwich",
+    "source_text": "サンドイッチ sandwich"
+  },
+  {
+    "lesson": 11,
+    "word": "カレー［ライス］",
+    "reading": "カレー［ライス］",
+    "meaning_en": "curry [with rice]",
+    "source_text": "カレー［ライス］ curry [with rice]"
+  },
+  {
+    "lesson": 11,
+    "word": "アイスクリーム",
+    "reading": "アイスクリーム",
+    "meaning_en": "ice cream",
+    "source_text": "アイスクリーム ice cream"
+  },
+  {
+    "lesson": 11,
+    "word": "切手",
+    "reading": "きって",
+    "meaning_en": "postage stamp",
+    "source_text": "きって 切手 postage stamp"
+  },
+  {
+    "lesson": 11,
+    "word": "はがき",
+    "reading": "はがき",
+    "meaning_en": "postcard",
+    "source_text": "はがき postcard"
+  },
+  {
+    "lesson": 11,
+    "word": "封筒",
+    "reading": "ふうとう",
+    "meaning_en": "envelope",
+    "source_text": "ふうとう 封筒 envelope"
+  },
+  {
+    "lesson": 11,
+    "word": "両親",
+    "reading": "りょうしん",
+    "meaning_en": "parents",
+    "source_text": "りょうしん 両親 parents"
+  },
+  {
+    "lesson": 11,
+    "word": "兄弟",
+    "reading": "きょうだい",
+    "meaning_en": "brothers and sisters",
+    "source_text": "きょうだい 兄弟 brothers and sisters"
+  },
+  {
+    "lesson": 11,
+    "word": "兄 （",
+    "reading": "あに",
+    "meaning_en": "my） elder brother",
+    "source_text": "あに 兄 （my） elder brother"
+  },
+  {
+    "lesson": 11,
+    "word": "お兄さん （",
+    "reading": "お兄さん （",
+    "meaning_en": "someone else＇s） elder brother",
+    "source_text": "お兄さん （someone else＇s） elder brother"
+  },
+  {
+    "lesson": 11,
+    "word": "姉 （",
+    "reading": "あね",
+    "meaning_en": "my） elder sister",
+    "source_text": "あね 姉 （my） elder sister"
+  },
+  {
+    "lesson": 11,
+    "word": "お姉さん （",
+    "reading": "お姉さん （",
+    "meaning_en": "someone else＇s） elder sister",
+    "source_text": "お姉さん （someone else＇s） elder sister"
+  },
+  {
+    "lesson": 11,
+    "word": "弟 （",
+    "reading": "おとうと",
+    "meaning_en": "my） younger brother",
+    "source_text": "おとうと 弟 （my） younger brother"
+  },
+  {
+    "lesson": 11,
+    "word": "弟さん （",
+    "reading": "弟さん （",
+    "meaning_en": "someone else＇s） younger brother",
+    "source_text": "弟さん （someone else＇s） younger brother"
+  },
+  {
+    "lesson": 11,
+    "word": "妹 （",
+    "reading": "いもうと",
+    "meaning_en": "my） younger sister",
+    "source_text": "いもうと 妹 （my） younger sister"
+  },
+  {
+    "lesson": 11,
+    "word": "妹さん （",
+    "reading": "妹さん （",
+    "meaning_en": "someone else＇s） younger sister",
+    "source_text": "妹さん （someone else＇s） younger sister"
+  },
+  {
+    "lesson": 11,
+    "word": "外国",
+    "reading": "がいこく",
+    "meaning_en": "foreign country",
+    "source_text": "がいこく 外国 foreign country"
+  },
+  {
+    "lesson": 11,
+    "word": "留学生",
+    "reading": "りゅうがくせい",
+    "meaning_en": "foreign student",
+    "source_text": "りゅうがくせい 留学生 foreign student"
+  },
+  {
+    "lesson": 11,
+    "word": "クラス",
+    "reading": "クラス",
+    "meaning_en": "class",
+    "source_text": "クラス class"
+  },
+  {
+    "lesson": 11,
+    "word": "－時間 －",
+    "reading": "－じかん",
+    "meaning_en": "hour（s）",
+    "source_text": "－じかん －時間 － hour（s）"
+  },
+  {
+    "lesson": 11,
+    "word": "－週間 －",
+    "reading": "－しゅうかん",
+    "meaning_en": "week（s）",
+    "source_text": "－しゅうかん －週間 － week（s）"
+  },
+  {
+    "lesson": 11,
+    "word": "－か月 －",
+    "reading": "－かげつ",
+    "meaning_en": "month（s）",
+    "source_text": "－かげつ －か月 － month（s）"
+  },
+  {
+    "lesson": 11,
+    "word": "－年 －",
+    "reading": "－ねん",
+    "meaning_en": "year（s）",
+    "source_text": "－ねん －年 － year（s）"
+  },
+  {
+    "lesson": 11,
+    "word": "～ぐらい",
+    "reading": "～ぐらい",
+    "meaning_en": "about ～",
+    "source_text": "～ぐらい about ～"
+  },
+  {
+    "lesson": 11,
+    "word": "どのくらい",
+    "reading": "どのくらい",
+    "meaning_en": "how long",
+    "source_text": "どのくらい how long"
+  },
+  {
+    "lesson": 11,
+    "word": "全部で",
+    "reading": "ぜんぶで",
+    "meaning_en": "in total",
+    "source_text": "ぜんぶで 全部で in total"
+  },
+  {
+    "lesson": 11,
+    "word": "みんな",
+    "reading": "みんな",
+    "meaning_en": "all, everything, everyone",
+    "source_text": "みんな all, everything, everyone"
+  },
+  {
+    "lesson": 11,
+    "word": "～だけ",
+    "reading": "～だけ",
+    "meaning_en": "only ～",
+    "source_text": "～だけ only ～"
+  },
+  {
+    "lesson": 11,
+    "word": "かしこまりました。",
+    "reading": "かしこまりました。",
+    "meaning_en": "Certainly, （Sir/Madam）.",
+    "source_text": "かしこまりました。 Certainly, （Sir/Madam）."
+  },
+  {
+    "lesson": 11,
+    "word": "ですね。",
+    "reading": "ですね。",
+    "meaning_en": "Nice weather, isn＇t it?",
+    "source_text": "ですね。 Nice weather, isn＇t it?"
+  },
+  {
+    "lesson": 11,
+    "word": "かけですか。",
+    "reading": "かけですか。",
+    "meaning_en": "Are you going out?",
+    "source_text": "かけですか。 Are you going out?"
+  },
+  {
+    "lesson": 11,
+    "word": "ちょっと ～まで。",
+    "reading": "ちょっと ～まで。",
+    "meaning_en": "I＇m just going to ～.",
+    "source_text": "ちょっと ～まで。 I＇m just going to ～."
+  },
+  {
+    "lesson": 11,
+    "word": "ってらっしゃい。",
+    "reading": "ってらっしゃい。",
+    "meaning_en": "See you later./So long. （lit. Go and",
+    "source_text": "ってらっしゃい。 See you later./So long. （lit. Go and"
+  },
+  {
+    "lesson": 11,
+    "word": "って きます。",
+    "reading": "って きます。",
+    "meaning_en": "See you later./So long. （lit. I＇m going",
+    "source_text": "って きます。 See you later./So long. （lit. I＇m going"
+  },
+  {
+    "lesson": 11,
+    "word": "（エアメール）",
+    "reading": "（エアメール）",
+    "meaning_en": "airmail",
+    "source_text": "（エアメール） airmail"
+  },
+  {
+    "lesson": 11,
+    "word": "いします。",
+    "reading": "いします。",
+    "meaning_en": "Please. （lit. ask for a favour）",
+    "source_text": "いします。 Please. （lit. ask for a favour）"
+  },
+  {
+    "lesson": 11,
+    "word": "オーストラリア",
+    "reading": "オーストラリア",
+    "meaning_en": "Australia",
+    "source_text": "オーストラリア Australia"
+  },
+  {
+    "lesson": 12,
+    "word": "簡単［な］",
+    "reading": "かんたん［な］",
+    "meaning_en": "easy, simple",
+    "source_text": "かんたん［な］ 簡単［な］ easy, simple"
+  },
+  {
+    "lesson": 12,
+    "word": "近い",
+    "reading": "ちかい",
+    "meaning_en": "near",
+    "source_text": "ちかい 近い near"
+  },
+  {
+    "lesson": 12,
+    "word": "遠い",
+    "reading": "とおい *",
+    "meaning_en": "far",
+    "source_text": "とおい * 遠い far"
+  },
+  {
+    "lesson": 12,
+    "word": "速い、早い",
+    "reading": "はやい",
+    "meaning_en": "fast, early",
+    "source_text": "はやい 速い、早い fast, early"
+  },
+  {
+    "lesson": 12,
+    "word": "遅い",
+    "reading": "おそい *",
+    "meaning_en": "slow, late",
+    "source_text": "おそい * 遅い slow, late"
+  },
+  {
+    "lesson": 12,
+    "word": "多い［人が～］",
+    "reading": "おおい［ひとが～］",
+    "meaning_en": "many [people], much",
+    "source_text": "おおい［ひとが～］ 多い［人が～］ many [people], much"
+  },
+  {
+    "lesson": 12,
+    "word": "暖かい、温かい",
+    "reading": "あたたかい",
+    "meaning_en": "warm",
+    "source_text": "あたたかい 暖かい、温かい warm"
+  },
+  {
+    "lesson": 12,
+    "word": "涼しい",
+    "reading": "すずしい",
+    "meaning_en": "cool",
+    "source_text": "すずしい 涼しい cool"
+  },
+  {
+    "lesson": 12,
+    "word": "甘い",
+    "reading": "あまい",
+    "meaning_en": "sweet",
+    "source_text": "あまい 甘い sweet"
+  },
+  {
+    "lesson": 12,
+    "word": "辛い",
+    "reading": "からい",
+    "meaning_en": "hot （taste）, spicy",
+    "source_text": "からい 辛い hot （taste）, spicy"
+  },
+  {
+    "lesson": 12,
+    "word": "重い",
+    "reading": "おもい",
+    "meaning_en": "heavy",
+    "source_text": "おもい 重い heavy"
+  },
+  {
+    "lesson": 12,
+    "word": "軽い",
+    "reading": "かるい *",
+    "meaning_en": "light",
+    "source_text": "かるい * 軽い light"
+  },
+  {
+    "lesson": 12,
+    "word": "いい［コーヒーが～］",
+    "reading": "いい［コーヒーが～］",
+    "meaning_en": "prefer [coffee]",
+    "source_text": "いい［コーヒーが～］ prefer [coffee]"
+  },
+  {
+    "lesson": 12,
+    "word": "季節",
+    "reading": "きせつ",
+    "meaning_en": "season",
+    "source_text": "きせつ 季節 season"
+  },
+  {
+    "lesson": 12,
+    "word": "春",
+    "reading": "はる",
+    "meaning_en": "spring",
+    "source_text": "はる 春 spring"
+  },
+  {
+    "lesson": 12,
+    "word": "夏",
+    "reading": "なつ",
+    "meaning_en": "summer",
+    "source_text": "なつ 夏 summer"
+  },
+  {
+    "lesson": 12,
+    "word": "秋",
+    "reading": "あき",
+    "meaning_en": "autumn, fall",
+    "source_text": "あき 秋 autumn, fall"
+  },
+  {
+    "lesson": 12,
+    "word": "冬",
+    "reading": "ふゆ",
+    "meaning_en": "winter",
+    "source_text": "ふゆ 冬 winter"
+  },
+  {
+    "lesson": 12,
+    "word": "天気",
+    "reading": "てんき",
+    "meaning_en": "weather",
+    "source_text": "てんき 天気 weather"
+  },
+  {
+    "lesson": 12,
+    "word": "雨",
+    "reading": "あめ",
+    "meaning_en": "rain, rainy",
+    "source_text": "あめ 雨 rain, rainy"
+  },
+  {
+    "lesson": 12,
+    "word": "雪",
+    "reading": "ゆき",
+    "meaning_en": "snow, snowy",
+    "source_text": "ゆき 雪 snow, snowy"
+  },
+  {
+    "lesson": 12,
+    "word": "曇り",
+    "reading": "くもり",
+    "meaning_en": "cloudy",
+    "source_text": "くもり 曇り cloudy"
+  },
+  {
+    "lesson": 12,
+    "word": "ホテル",
+    "reading": "ホテル",
+    "meaning_en": "hotel",
+    "source_text": "ホテル hotel"
+  },
+  {
+    "lesson": 12,
+    "word": "空港",
+    "reading": "くうこう",
+    "meaning_en": "airport",
+    "source_text": "くうこう 空港 airport"
+  },
+  {
+    "lesson": 12,
+    "word": "海",
+    "reading": "うみ",
+    "meaning_en": "sea, ocean",
+    "source_text": "うみ 海 sea, ocean"
+  },
+  {
+    "lesson": 12,
+    "word": "世界",
+    "reading": "せかい",
+    "meaning_en": "world",
+    "source_text": "せかい 世界 world"
+  },
+  {
+    "lesson": 12,
+    "word": "パーティー",
+    "reading": "パーティー",
+    "meaning_en": "party（～を します：give a party）",
+    "source_text": "パーティー party（～を します：give a party）"
+  },
+  {
+    "lesson": 12,
+    "word": "［お］祭り",
+    "reading": "［お］まつり",
+    "meaning_en": "festival",
+    "source_text": "［お］まつり ［お］祭り festival"
+  },
+  {
+    "lesson": 12,
+    "word": "すき焼き",
+    "reading": "すきやき *",
+    "meaning_en": "sukiyaki （beef and vegetable hot pot）",
+    "source_text": "すきやき * すき焼き sukiyaki （beef and vegetable hot pot）"
+  },
+  {
+    "lesson": 12,
+    "word": "刺身",
+    "reading": "さしみ *",
+    "meaning_en": "sashimi （sliced raw ﬁsh）",
+    "source_text": "さしみ * 刺身 sashimi （sliced raw ﬁsh）"
+  },
+  {
+    "lesson": 12,
+    "word": "［お］すし",
+    "reading": "［お］すし",
+    "meaning_en": "sushi （vinegared rice topped with raw",
+    "source_text": "［お］すし sushi （vinegared rice topped with raw"
+  },
+  {
+    "lesson": 12,
+    "word": "ﬁ",
+    "reading": "ﬁ",
+    "meaning_en": "sh）",
+    "source_text": "ﬁsh）"
+  },
+  {
+    "lesson": 12,
+    "word": "てんぷら",
+    "reading": "てんぷら",
+    "meaning_en": "tempura （seafood and vegetables deep",
+    "source_text": "てんぷら tempura （seafood and vegetables deep"
+  },
+  {
+    "lesson": 12,
+    "word": "豚肉",
+    "reading": "豚肉",
+    "meaning_en": "pork",
+    "source_text": "豚肉 pork"
+  },
+  {
+    "lesson": 12,
+    "word": "とり肉",
+    "reading": "とりにく",
+    "meaning_en": "chicken",
+    "source_text": "とりにく とり肉 chicken"
+  },
+  {
+    "lesson": 12,
+    "word": "牛肉",
+    "reading": "ぎゅうにく",
+    "meaning_en": "beef",
+    "source_text": "ぎゅうにく 牛肉 beef"
+  },
+  {
+    "lesson": 12,
+    "word": "レモン",
+    "reading": "レモン",
+    "meaning_en": "lemon",
+    "source_text": "レモン lemon"
+  },
+  {
+    "lesson": 12,
+    "word": "生け花",
+    "reading": "いけばな",
+    "meaning_en": "flower arrangement （～を します：",
+    "source_text": "いけばな 生け花 flower arrangement （～を します："
+  },
+  {
+    "lesson": 12,
+    "word": "紅葉",
+    "reading": "もみじ",
+    "meaning_en": "maple, red leaves of autumn",
+    "source_text": "もみじ 紅葉 maple, red leaves of autumn"
+  },
+  {
+    "lesson": 12,
+    "word": "どちら",
+    "reading": "どちら",
+    "meaning_en": "which one （of two things）",
+    "source_text": "どちら which one （of two things）"
+  },
+  {
+    "lesson": 12,
+    "word": "どちらも",
+    "reading": "どちらも",
+    "meaning_en": "both",
+    "source_text": "どちらも both"
+  },
+  {
+    "lesson": 12,
+    "word": "いちばん",
+    "reading": "いちばん",
+    "meaning_en": "the most",
+    "source_text": "いちばん the most"
+  },
+  {
+    "lesson": 12,
+    "word": "ずっと",
+    "reading": "ずっと",
+    "meaning_en": "by far",
+    "source_text": "ずっと by far"
+  },
+  {
+    "lesson": 12,
+    "word": "初めて",
+    "reading": "はじめて",
+    "meaning_en": "for the ﬁrst time",
+    "source_text": "はじめて 初めて for the ﬁrst time"
+  },
+  {
+    "lesson": 12,
+    "word": "ただいま。",
+    "reading": "ただいま。",
+    "meaning_en": "I＇m home.",
+    "source_text": "ただいま。 I＇m home."
+  },
+  {
+    "lesson": 12,
+    "word": "りなさい。",
+    "reading": "りなさい。",
+    "meaning_en": "Welcome home.",
+    "source_text": "りなさい。 Welcome home."
+  },
+  {
+    "lesson": 12,
+    "word": "ですね。",
+    "reading": "ですね。",
+    "meaning_en": "Wow! Look at all those people!",
+    "source_text": "ですね。 Wow! Look at all those people!"
+  },
+  {
+    "lesson": 12,
+    "word": "れました。",
+    "reading": "れました。",
+    "meaning_en": "I＇m tired",
+    "source_text": "れました。 I＇m tired"
+  },
+  {
+    "lesson": 12,
+    "word": "ホンコン",
+    "reading": "ホンコン",
+    "meaning_en": "Hong Kong （香港）",
+    "source_text": "ホンコン Hong Kong （香港）"
+  },
+  {
+    "lesson": 12,
+    "word": "シンガポール",
+    "reading": "シンガポール",
+    "meaning_en": "Singapore",
+    "source_text": "シンガポール Singapore"
+  },
+  {
+    "lesson": 12,
+    "word": "ジャパン",
+    "reading": "ジャパン",
+    "meaning_en": "a ﬁctitious supermarket",
+    "source_text": "ジャパン a ﬁctitious supermarket"
+  },
+  {
+    "lesson": 13,
+    "word": "遊びます",
+    "reading": "あそびます",
+    "meaning_en": "enjoy oneself, play",
+    "source_text": "あそびます 遊びます enjoy oneself, play"
+  },
+  {
+    "lesson": 13,
+    "word": "泳ぎます",
+    "reading": "およぎます",
+    "meaning_en": "swim",
+    "source_text": "およぎます 泳ぎます swim"
+  },
+  {
+    "lesson": 13,
+    "word": "迎えます",
+    "reading": "むかえます",
+    "meaning_en": "go to meet, welcome",
+    "source_text": "むかえます 迎えます go to meet, welcome"
+  },
+  {
+    "lesson": 13,
+    "word": "疲れます",
+    "reading": "つかれます",
+    "meaning_en": "get tired （when expressing the condition",
+    "source_text": "つかれます 疲れます get tired （when expressing the condition"
+  },
+  {
+    "lesson": 13,
+    "word": "結婚します",
+    "reading": "けっこんします",
+    "meaning_en": "marry, get married",
+    "source_text": "けっこんします 結婚します marry, get married"
+  },
+  {
+    "lesson": 13,
+    "word": "買い物します",
+    "reading": "かいものします",
+    "meaning_en": "do shopping",
+    "source_text": "かいものします 買い物します do shopping"
+  },
+  {
+    "lesson": 13,
+    "word": "食事します",
+    "reading": "しょくじします",
+    "meaning_en": "have a meal, dine",
+    "source_text": "しょくじします 食事します have a meal, dine"
+  },
+  {
+    "lesson": 13,
+    "word": "散歩します［公園を～］",
+    "reading": "散歩します［公園を～］",
+    "meaning_en": "take a walk [in a park]",
+    "source_text": "散歩します［公園を～］ take a walk [in a park]"
+  },
+  {
+    "lesson": 13,
+    "word": "大変［な］",
+    "reading": "たいへん［な］",
+    "meaning_en": "hard, tough, severe, awful",
+    "source_text": "たいへん［な］ 大変［な］ hard, tough, severe, awful"
+  },
+  {
+    "lesson": 13,
+    "word": "欲しい",
+    "reading": "ほしい",
+    "meaning_en": "want （something）",
+    "source_text": "ほしい 欲しい want （something）"
+  },
+  {
+    "lesson": 13,
+    "word": "広い",
+    "reading": "ひろい",
+    "meaning_en": "wide, spacious",
+    "source_text": "ひろい 広い wide, spacious"
+  },
+  {
+    "lesson": 13,
+    "word": "狭い",
+    "reading": "せまい",
+    "meaning_en": "narrow, small （room, etc.）",
+    "source_text": "せまい 狭い narrow, small （room, etc.）"
+  },
+  {
+    "lesson": 13,
+    "word": "プール",
+    "reading": "プール",
+    "meaning_en": "swimming pool",
+    "source_text": "プール swimming pool"
+  },
+  {
+    "lesson": 13,
+    "word": "川",
+    "reading": "かわ",
+    "meaning_en": "river",
+    "source_text": "かわ 川 river"
+  },
+  {
+    "lesson": 13,
+    "word": "美術 ﬁ",
+    "reading": "びじゅつ",
+    "meaning_en": "ne arts",
+    "source_text": "びじゅつ 美術 ﬁne arts"
+  },
+  {
+    "lesson": 13,
+    "word": "釣り ﬁ",
+    "reading": "つり",
+    "meaning_en": "shing （～を します：ﬁsh, angle）",
+    "source_text": "つり 釣り ﬁshing （～を します：ﬁsh, angle）"
+  },
+  {
+    "lesson": 13,
+    "word": "スキー",
+    "reading": "スキー",
+    "meaning_en": "skiing （～を します：ski）",
+    "source_text": "スキー skiing （～を します：ski）"
+  },
+  {
+    "lesson": 13,
+    "word": "週末",
+    "reading": "しゅうまつ",
+    "meaning_en": "weekend",
+    "source_text": "しゅうまつ 週末 weekend"
+  },
+  {
+    "lesson": 13,
+    "word": "［お］正月",
+    "reading": "［お］しょうがつ",
+    "meaning_en": "New Year＇s Day",
+    "source_text": "［お］しょうがつ ［お］正月 New Year＇s Day"
+  },
+  {
+    "lesson": 13,
+    "word": "～ごろ",
+    "reading": "～ごろ",
+    "meaning_en": "about ～（time）",
+    "source_text": "～ごろ about ～（time）"
+  },
+  {
+    "lesson": 13,
+    "word": "何か",
+    "reading": "なにか",
+    "meaning_en": "something",
+    "source_text": "なにか 何か something"
+  },
+  {
+    "lesson": 13,
+    "word": "どこか",
+    "reading": "どこか",
+    "meaning_en": "somewhere, some place",
+    "source_text": "どこか somewhere, some place"
+  },
+  {
+    "lesson": 13,
+    "word": "のどが かわきます",
+    "reading": "のどが かわきます",
+    "meaning_en": "get thirsty （when expressing the",
+    "source_text": "のどが かわきます get thirsty （when expressing the"
+  },
+  {
+    "lesson": 13,
+    "word": "かわきました",
+    "reading": "かわきました",
+    "meaning_en": "is used）",
+    "source_text": "かわきました is used）"
+  },
+  {
+    "lesson": 13,
+    "word": "おなかが すきます",
+    "reading": "おなかが すきます",
+    "meaning_en": "get hungry （when expressing the",
+    "source_text": "おなかが すきます get hungry （when expressing the"
+  },
+  {
+    "lesson": 13,
+    "word": "すきました",
+    "reading": "すきました",
+    "meaning_en": "is used）",
+    "source_text": "すきました is used）"
+  },
+  {
+    "lesson": 13,
+    "word": "そう しましょう。",
+    "reading": "そう しましょう。",
+    "meaning_en": "Let＇s do that. （used when agreeing",
+    "source_text": "そう しましょう。 Let＇s do that. （used when agreeing"
+  },
+  {
+    "lesson": 13,
+    "word": "は？",
+    "reading": "は？",
+    "meaning_en": "May I take your order?",
+    "source_text": "は？ May I take your order?"
+  },
+  {
+    "lesson": 13,
+    "word": "どん",
+    "reading": "どん",
+    "meaning_en": "bowl of rice topped with beef",
+    "source_text": "どん bowl of rice topped with beef"
+  },
+  {
+    "lesson": 13,
+    "word": "ち ください。",
+    "reading": "ち ください。",
+    "meaning_en": "Please wait [a moment].",
+    "source_text": "ち ください。 Please wait [a moment]."
+  },
+  {
+    "lesson": 13,
+    "word": "～で ございます。 （",
+    "reading": "～で ございます。 （",
+    "meaning_en": "polite equivalent of です）",
+    "source_text": "～で ございます。 （polite equivalent of です）"
+  },
+  {
+    "lesson": 13,
+    "word": "に",
+    "reading": "に",
+    "meaning_en": "separately",
+    "source_text": "に separately"
+  },
+  {
+    "lesson": 13,
+    "word": "アキックス",
+    "reading": "アキックス",
+    "meaning_en": "a ﬁctitious company",
+    "source_text": "アキックス a ﬁctitious company"
+  },
+  {
+    "lesson": 13,
+    "word": "おはようテレビ",
+    "reading": "おはようテレビ",
+    "meaning_en": "a ﬁctitious TV programme",
+    "source_text": "おはようテレビ a ﬁctitious TV programme"
+  },
+  {
+    "lesson": 14,
+    "word": "つけますⅡ",
+    "reading": "つけますⅡ",
+    "meaning_en": "turn on",
+    "source_text": "つけますⅡ turn on"
+  },
+  {
+    "lesson": 14,
+    "word": "消します",
+    "reading": "けしますⅠ",
+    "meaning_en": "turn off",
+    "source_text": "けしますⅠ 消します turn off"
+  },
+  {
+    "lesson": 14,
+    "word": "開けます",
+    "reading": "あけますⅡ",
+    "meaning_en": "open",
+    "source_text": "あけますⅡ 開けます open"
+  },
+  {
+    "lesson": 14,
+    "word": "閉めます",
+    "reading": "しめますⅡ",
+    "meaning_en": "close, shut",
+    "source_text": "しめますⅡ 閉めます close, shut"
+  },
+  {
+    "lesson": 14,
+    "word": "急ぎます",
+    "reading": "いそぎますⅠ",
+    "meaning_en": "hurry",
+    "source_text": "いそぎますⅠ 急ぎます hurry"
+  },
+  {
+    "lesson": 14,
+    "word": "待ちます",
+    "reading": "まちますⅠ",
+    "meaning_en": "wait",
+    "source_text": "まちますⅠ 待ちます wait"
+  },
+  {
+    "lesson": 14,
+    "word": "持ちます",
+    "reading": "もちますⅠ",
+    "meaning_en": "hold",
+    "source_text": "もちますⅠ 持ちます hold"
+  },
+  {
+    "lesson": 14,
+    "word": "取ります",
+    "reading": "とりますⅠ",
+    "meaning_en": "take, pass",
+    "source_text": "とりますⅠ 取ります take, pass"
+  },
+  {
+    "lesson": 14,
+    "word": "手伝います",
+    "reading": "てつだいますⅠ",
+    "meaning_en": "help （with a task）",
+    "source_text": "てつだいますⅠ 手伝います help （with a task）"
+  },
+  {
+    "lesson": 14,
+    "word": "呼びます",
+    "reading": "よびますⅠ",
+    "meaning_en": "call",
+    "source_text": "よびますⅠ 呼びます call"
+  },
+  {
+    "lesson": 14,
+    "word": "話します",
+    "reading": "はなしますⅠ",
+    "meaning_en": "speak, talk",
+    "source_text": "はなしますⅠ 話します speak, talk"
+  },
+  {
+    "lesson": 14,
+    "word": "使います",
+    "reading": "つかいますⅠ",
+    "meaning_en": "use",
+    "source_text": "つかいますⅠ 使います use"
+  },
+  {
+    "lesson": 14,
+    "word": "止めます",
+    "reading": "とめますⅡ",
+    "meaning_en": "stop, park",
+    "source_text": "とめますⅡ 止めます stop, park"
+  },
+  {
+    "lesson": 14,
+    "word": "見せます",
+    "reading": "みせますⅡ",
+    "meaning_en": "show",
+    "source_text": "みせますⅡ 見せます show"
+  },
+  {
+    "lesson": 14,
+    "word": "教えます［住所を～］",
+    "reading": "教えます［住所を～］",
+    "meaning_en": "tell [an address]",
+    "source_text": "教えます［住所を～］ tell [an address]"
+  },
+  {
+    "lesson": 14,
+    "word": "座ります",
+    "reading": "すわりますⅠ",
+    "meaning_en": "sit down",
+    "source_text": "すわりますⅠ 座ります sit down"
+  },
+  {
+    "lesson": 14,
+    "word": "立ちます",
+    "reading": "立ちます",
+    "meaning_en": "stand up",
+    "source_text": "立ちます stand up"
+  },
+  {
+    "lesson": 14,
+    "word": "入ります［喫茶店に～］",
+    "reading": "入ります［喫茶店に～］",
+    "meaning_en": "enter [a café]",
+    "source_text": "入ります［喫茶店に～］ enter [a café]"
+  },
+  {
+    "lesson": 14,
+    "word": "出ます［喫茶店を～］",
+    "reading": "出ます［喫茶店を～］",
+    "meaning_en": "go out [of a café]",
+    "source_text": "出ます［喫茶店を～］ go out [of a café]"
+  },
+  {
+    "lesson": 14,
+    "word": "降ります［雨が～］",
+    "reading": "降ります［雨が～］",
+    "meaning_en": "rain",
+    "source_text": "降ります［雨が～］ rain"
+  },
+  {
+    "lesson": 14,
+    "word": "コピーしますⅢ",
+    "reading": "コピーしますⅢ",
+    "meaning_en": "copy",
+    "source_text": "コピーしますⅢ copy"
+  },
+  {
+    "lesson": 14,
+    "word": "電気",
+    "reading": "でんき",
+    "meaning_en": "electricity, light",
+    "source_text": "でんき 電気 electricity, light"
+  },
+  {
+    "lesson": 14,
+    "word": "エアコン",
+    "reading": "エアコン",
+    "meaning_en": "air conditioner",
+    "source_text": "エアコン air conditioner"
+  },
+  {
+    "lesson": 14,
+    "word": "パスポート",
+    "reading": "パスポート",
+    "meaning_en": "passport",
+    "source_text": "パスポート passport"
+  },
+  {
+    "lesson": 14,
+    "word": "名前",
+    "reading": "なまえ",
+    "meaning_en": "name",
+    "source_text": "なまえ 名前 name"
+  },
+  {
+    "lesson": 14,
+    "word": "住所",
+    "reading": "じゅうしょ",
+    "meaning_en": "address",
+    "source_text": "じゅうしょ 住所 address"
+  },
+  {
+    "lesson": 14,
+    "word": "地図",
+    "reading": "ちず",
+    "meaning_en": "map",
+    "source_text": "ちず 地図 map"
+  },
+  {
+    "lesson": 14,
+    "word": "塩",
+    "reading": "しお",
+    "meaning_en": "salt",
+    "source_text": "しお 塩 salt"
+  },
+  {
+    "lesson": 14,
+    "word": "砂糖",
+    "reading": "さとう",
+    "meaning_en": "sugar",
+    "source_text": "さとう 砂糖 sugar"
+  },
+  {
+    "lesson": 14,
+    "word": "問題",
+    "reading": "もんだい",
+    "meaning_en": "question, problem, trouble",
+    "source_text": "もんだい 問題 question, problem, trouble"
+  },
+  {
+    "lesson": 14,
+    "word": "答え",
+    "reading": "こたえ",
+    "meaning_en": "answer",
+    "source_text": "こたえ 答え answer"
+  },
+  {
+    "lesson": 14,
+    "word": "読み方",
+    "reading": "よみかた",
+    "meaning_en": "how to read, way of reading",
+    "source_text": "よみかた 読み方 how to read, way of reading"
+  },
+  {
+    "lesson": 14,
+    "word": "～方",
+    "reading": "～かた",
+    "meaning_en": "how to ～, way of ～ing",
+    "source_text": "～かた ～方 how to ～, way of ～ing"
+  },
+  {
+    "lesson": 14,
+    "word": "まっすぐ",
+    "reading": "まっすぐ",
+    "meaning_en": "straight",
+    "source_text": "まっすぐ straight"
+  },
+  {
+    "lesson": 14,
+    "word": "ゆっくり",
+    "reading": "ゆっくり",
+    "meaning_en": "slowly, leisurely",
+    "source_text": "ゆっくり slowly, leisurely"
+  },
+  {
+    "lesson": 14,
+    "word": "すぐ",
+    "reading": "すぐ",
+    "meaning_en": "immediately",
+    "source_text": "すぐ immediately"
+  },
+  {
+    "lesson": 14,
+    "word": "また",
+    "reading": "また",
+    "meaning_en": "again",
+    "source_text": "また again"
+  },
+  {
+    "lesson": 14,
+    "word": "あとで",
+    "reading": "あとで",
+    "meaning_en": "later",
+    "source_text": "あとで later"
+  },
+  {
+    "lesson": 14,
+    "word": "少し",
+    "reading": "もう すこし もう",
+    "meaning_en": "a little more",
+    "source_text": "もう すこし もう 少し a little more"
+  },
+  {
+    "lesson": 14,
+    "word": "もう ～ ～",
+    "reading": "もう ～ ～",
+    "meaning_en": "more, another ～",
+    "source_text": "もう ～ ～ more, another ～"
+  },
+  {
+    "lesson": 14,
+    "word": "さあ",
+    "reading": "さあ",
+    "meaning_en": "right （used when encouraging some",
+    "source_text": "さあ right （used when encouraging some"
+  },
+  {
+    "lesson": 14,
+    "word": "あれ？",
+    "reading": "あれ？",
+    "meaning_en": "Oh! Eh? （in surprise or wonder）",
+    "source_text": "あれ？ Oh! Eh? （in surprise or wonder）"
+  },
+  {
+    "lesson": 14,
+    "word": "がって ください。",
+    "reading": "がって ください。",
+    "meaning_en": "Turn right at the trafﬁc lights.",
+    "source_text": "がって ください。 Turn right at the trafﬁc lights."
+  },
+  {
+    "lesson": 14,
+    "word": "いします。",
+    "reading": "いします。",
+    "meaning_en": "I＇d like to pay with this.",
+    "source_text": "いします。 I＇d like to pay with this."
+  },
+  {
+    "lesson": 14,
+    "word": "り",
+    "reading": "り",
+    "meaning_en": "change",
+    "source_text": "り change"
+  },
+  {
+    "lesson": 15,
+    "word": "置きます",
+    "reading": "おきますⅠ",
+    "meaning_en": "put",
+    "source_text": "おきますⅠ 置きます put"
+  },
+  {
+    "lesson": 15,
+    "word": "作ります、造ります",
+    "reading": "つくりますⅠ",
+    "meaning_en": "make, produce",
+    "source_text": "つくりますⅠ 作ります、造ります make, produce"
+  },
+  {
+    "lesson": 15,
+    "word": "売ります",
+    "reading": "うりますⅠ",
+    "meaning_en": "sell",
+    "source_text": "うりますⅠ 売ります sell"
+  },
+  {
+    "lesson": 15,
+    "word": "知ります",
+    "reading": "しりますⅠ",
+    "meaning_en": "get to know",
+    "source_text": "しりますⅠ 知ります get to know"
+  },
+  {
+    "lesson": 15,
+    "word": "住みます",
+    "reading": "すみますⅠ",
+    "meaning_en": "be going to live",
+    "source_text": "すみますⅠ 住みます be going to live"
+  },
+  {
+    "lesson": 15,
+    "word": "研究します",
+    "reading": "けんきゅうしますⅢ",
+    "meaning_en": "do research",
+    "source_text": "けんきゅうしますⅢ 研究します do research"
+  },
+  {
+    "lesson": 15,
+    "word": "資料",
+    "reading": "しりょう",
+    "meaning_en": "materials, data",
+    "source_text": "しりょう 資料 materials, data"
+  },
+  {
+    "lesson": 15,
+    "word": "カタログ",
+    "reading": "カタログ",
+    "meaning_en": "catalogue",
+    "source_text": "カタログ catalogue"
+  },
+  {
+    "lesson": 15,
+    "word": "時刻表",
+    "reading": "じこくひょう",
+    "meaning_en": "timetable",
+    "source_text": "じこくひょう 時刻表 timetable"
+  },
+  {
+    "lesson": 15,
+    "word": "服",
+    "reading": "ふく",
+    "meaning_en": "clothes",
+    "source_text": "ふく 服 clothes"
+  },
+  {
+    "lesson": 15,
+    "word": "製品",
+    "reading": "せいひん",
+    "meaning_en": "products",
+    "source_text": "せいひん 製品 products"
+  },
+  {
+    "lesson": 15,
+    "word": "ソフト",
+    "reading": "ソフト",
+    "meaning_en": "software",
+    "source_text": "ソフト software"
+  },
+  {
+    "lesson": 15,
+    "word": "電子辞書",
+    "reading": "でんしじしょ",
+    "meaning_en": "electronic dictionary",
+    "source_text": "でんしじしょ 電子辞書 electronic dictionary"
+  },
+  {
+    "lesson": 15,
+    "word": "経済",
+    "reading": "けいざい",
+    "meaning_en": "economy",
+    "source_text": "けいざい 経済 economy"
+  },
+  {
+    "lesson": 15,
+    "word": "市役所",
+    "reading": "しやくしょ",
+    "meaning_en": "municipal ofﬁce, city hall",
+    "source_text": "しやくしょ 市役所 municipal ofﬁce, city hall"
+  },
+  {
+    "lesson": 15,
+    "word": "高校",
+    "reading": "こうこう",
+    "meaning_en": "senior high school",
+    "source_text": "こうこう 高校 senior high school"
+  },
+  {
+    "lesson": 15,
+    "word": "歯医者",
+    "reading": "はいしゃ",
+    "meaning_en": "dentist, dentist＇s",
+    "source_text": "はいしゃ 歯医者 dentist, dentist＇s"
+  },
+  {
+    "lesson": 15,
+    "word": "独身",
+    "reading": "どくしん",
+    "meaning_en": "single, unmarried",
+    "source_text": "どくしん 独身 single, unmarried"
+  },
+  {
+    "lesson": 15,
+    "word": "すみません",
+    "reading": "すみません",
+    "meaning_en": "I＇m sorry.",
+    "source_text": "すみません I＇m sorry."
+  },
+  {
+    "lesson": 15,
+    "word": "さん",
+    "reading": "さん",
+    "meaning_en": "Ladies and Gentlemen, everybody",
+    "source_text": "さん Ladies and Gentlemen, everybody"
+  },
+  {
+    "lesson": 15,
+    "word": "しますⅠ",
+    "reading": "しますⅠ",
+    "meaning_en": "remember, recollect",
+    "source_text": "しますⅠ remember, recollect"
+  },
+  {
+    "lesson": 15,
+    "word": "いらっしゃいますⅠ",
+    "reading": "いらっしゃいますⅠ",
+    "meaning_en": "be （honoriﬁc equivalent of います）",
+    "source_text": "いらっしゃいますⅠ be （honoriﬁc equivalent of います）"
+  },
+  {
+    "lesson": 15,
+    "word": "みんなの インタビュー",
+    "reading": "みんなの インタビュー",
+    "meaning_en": "a ﬁctitious TV programme",
+    "source_text": "みんなの インタビュー a ﬁctitious TV programme"
+  },
+  {
+    "lesson": 16,
+    "word": "乗り換えます",
+    "reading": "のりかえますⅡ",
+    "meaning_en": "change （train, etc.）",
+    "source_text": "のりかえますⅡ 乗り換えます change （train, etc.）"
+  },
+  {
+    "lesson": 16,
+    "word": "浴びます",
+    "reading": "浴びます",
+    "meaning_en": "take [a shower]",
+    "source_text": "浴びます take [a shower]"
+  },
+  {
+    "lesson": 16,
+    "word": "入れます",
+    "reading": "いれますⅡ",
+    "meaning_en": "put in, insert",
+    "source_text": "いれますⅡ 入れます put in, insert"
+  },
+  {
+    "lesson": 16,
+    "word": "出します",
+    "reading": "だしますⅠ",
+    "meaning_en": "take out, hand in, send",
+    "source_text": "だしますⅠ 出します take out, hand in, send"
+  },
+  {
+    "lesson": 16,
+    "word": "押します",
+    "reading": "おしますⅠ",
+    "meaning_en": "push, press",
+    "source_text": "おしますⅠ 押します push, press"
+  },
+  {
+    "lesson": 16,
+    "word": "飲みます",
+    "reading": "のみますⅠ",
+    "meaning_en": "drink alcohol",
+    "source_text": "のみますⅠ 飲みます drink alcohol"
+  },
+  {
+    "lesson": 16,
+    "word": "始めます",
+    "reading": "はじめますⅡ",
+    "meaning_en": "start, begin",
+    "source_text": "はじめますⅡ 始めます start, begin"
+  },
+  {
+    "lesson": 16,
+    "word": "見学します",
+    "reading": "けんがくしますⅢ",
+    "meaning_en": "tour, visit a place to study it",
+    "source_text": "けんがくしますⅢ 見学します tour, visit a place to study it"
+  },
+  {
+    "lesson": 16,
+    "word": "電話します",
+    "reading": "でんわしますⅢ",
+    "meaning_en": "phone",
+    "source_text": "でんわしますⅢ 電話します phone"
+  },
+  {
+    "lesson": 16,
+    "word": "若い",
+    "reading": "わかい",
+    "meaning_en": "young",
+    "source_text": "わかい 若い young"
+  },
+  {
+    "lesson": 16,
+    "word": "長い",
+    "reading": "ながい",
+    "meaning_en": "long",
+    "source_text": "ながい 長い long"
+  },
+  {
+    "lesson": 16,
+    "word": "短い",
+    "reading": "みじかい",
+    "meaning_en": "short",
+    "source_text": "みじかい 短い short"
+  },
+  {
+    "lesson": 16,
+    "word": "明るい",
+    "reading": "あかるい",
+    "meaning_en": "bright, light",
+    "source_text": "あかるい 明るい bright, light"
+  },
+  {
+    "lesson": 16,
+    "word": "暗い",
+    "reading": "くらい",
+    "meaning_en": "dark",
+    "source_text": "くらい 暗い dark"
+  },
+  {
+    "lesson": 16,
+    "word": "体",
+    "reading": "体",
+    "meaning_en": "body, health",
+    "source_text": "体 body, health"
+  },
+  {
+    "lesson": 16,
+    "word": "頭",
+    "reading": "あたま",
+    "meaning_en": "head, brain",
+    "source_text": "あたま 頭 head, brain"
+  },
+  {
+    "lesson": 16,
+    "word": "髪",
+    "reading": "かみ",
+    "meaning_en": "hair",
+    "source_text": "かみ 髪 hair"
+  },
+  {
+    "lesson": 16,
+    "word": "顔",
+    "reading": "顔",
+    "meaning_en": "face",
+    "source_text": "顔 face"
+  },
+  {
+    "lesson": 16,
+    "word": "目",
+    "reading": "め",
+    "meaning_en": "eye",
+    "source_text": "め 目 eye"
+  },
+  {
+    "lesson": 16,
+    "word": "耳",
+    "reading": "耳",
+    "meaning_en": "ear",
+    "source_text": "耳 ear"
+  },
+  {
+    "lesson": 16,
+    "word": "鼻",
+    "reading": "鼻",
+    "meaning_en": "nose",
+    "source_text": "鼻 nose"
+  },
+  {
+    "lesson": 16,
+    "word": "口",
+    "reading": "口",
+    "meaning_en": "mouth",
+    "source_text": "口 mouth"
+  },
+  {
+    "lesson": 16,
+    "word": "歯",
+    "reading": "歯",
+    "meaning_en": "tooth",
+    "source_text": "歯 tooth"
+  },
+  {
+    "lesson": 16,
+    "word": "足",
+    "reading": "足",
+    "meaning_en": "leg, foot",
+    "source_text": "足 leg, foot"
+  },
+  {
+    "lesson": 16,
+    "word": "背",
+    "reading": "せ",
+    "meaning_en": "height",
+    "source_text": "せ 背 height"
+  },
+  {
+    "lesson": 16,
+    "word": "サービス",
+    "reading": "サービス",
+    "meaning_en": "service",
+    "source_text": "サービス service"
+  },
+  {
+    "lesson": 16,
+    "word": "ジョギング",
+    "reading": "ジョギング",
+    "meaning_en": "jogging （～を します：jog）",
+    "source_text": "ジョギング jogging （～を します：jog）"
+  },
+  {
+    "lesson": 16,
+    "word": "シャワー",
+    "reading": "シャワー",
+    "meaning_en": "shower",
+    "source_text": "シャワー shower"
+  },
+  {
+    "lesson": 16,
+    "word": "緑",
+    "reading": "みどり",
+    "meaning_en": "green, greenery",
+    "source_text": "みどり 緑 green, greenery"
+  },
+  {
+    "lesson": 16,
+    "word": "［お］寺",
+    "reading": "［お］てら",
+    "meaning_en": "Buddhist temple",
+    "source_text": "［お］てら ［お］寺 Buddhist temple"
+  },
+  {
+    "lesson": 16,
+    "word": "神社",
+    "reading": "じんじゃ",
+    "meaning_en": "Shinto shrine",
+    "source_text": "じんじゃ 神社 Shinto shrine"
+  },
+  {
+    "lesson": 16,
+    "word": "－番",
+    "reading": "－ばん",
+    "meaning_en": "number －",
+    "source_text": "－ばん －番 number －"
+  },
+  {
+    "lesson": 16,
+    "word": "どうやって",
+    "reading": "どうやって",
+    "meaning_en": "in what way, how",
+    "source_text": "どうやって in what way, how"
+  },
+  {
+    "lesson": 16,
+    "word": "どの ～",
+    "reading": "どの ～",
+    "meaning_en": "which ～ （used for three or more）",
+    "source_text": "どの ～ which ～ （used for three or more）"
+  },
+  {
+    "lesson": 16,
+    "word": "どれ",
+    "reading": "どれ",
+    "meaning_en": "which one （of three or more things）",
+    "source_text": "どれ which one （of three or more things）"
+  },
+  {
+    "lesson": 16,
+    "word": "すごいですね。",
+    "reading": "すごいですね。",
+    "meaning_en": "That＇s amazing!",
+    "source_text": "すごいですね。 That＇s amazing!"
+  },
+  {
+    "lesson": 16,
+    "word": "［いいえ、］まだまだです。",
+    "reading": "［いいえ、］まだまだです。",
+    "meaning_en": "[No,] I still have a long way to go.",
+    "source_text": "［いいえ、］まだまだです。 [No,] I still have a long way to go."
+  },
+  {
+    "lesson": 16,
+    "word": "しですか。",
+    "reading": "しですか。",
+    "meaning_en": "Are you making a withdrawal?",
+    "source_text": "しですか。 Are you making a withdrawal?"
+  },
+  {
+    "lesson": 16,
+    "word": "まず ﬁ",
+    "reading": "まず ﬁ",
+    "meaning_en": "rst of all",
+    "source_text": "まず ﬁrst of all"
+  },
+  {
+    "lesson": 16,
+    "word": "に",
+    "reading": "に",
+    "meaning_en": "next, as a next step",
+    "source_text": "に next, as a next step"
+  },
+  {
+    "lesson": 16,
+    "word": "キャッシュカード",
+    "reading": "キャッシュカード",
+    "meaning_en": "cash dispensing card",
+    "source_text": "キャッシュカード cash dispensing card"
+  },
+  {
+    "lesson": 16,
+    "word": "ボタン",
+    "reading": "ボタン",
+    "meaning_en": "button",
+    "source_text": "ボタン button"
+  },
+  {
+    "lesson": 16,
+    "word": "り",
+    "reading": "り",
+    "meaning_en": "Snow Festival",
+    "source_text": "り Snow Festival"
+  },
+  {
+    "lesson": 16,
+    "word": "バンドン",
+    "reading": "バンドン",
+    "meaning_en": "Bandung （in Indonesia）",
+    "source_text": "バンドン Bandung （in Indonesia）"
+  },
+  {
+    "lesson": 16,
+    "word": "フランケン",
+    "reading": "フランケン",
+    "meaning_en": "Franken （in Germany）",
+    "source_text": "フランケン Franken （in Germany）"
+  },
+  {
+    "lesson": 16,
+    "word": "ベラクルス",
+    "reading": "ベラクルス",
+    "meaning_en": "Veracruz （in Mexico）",
+    "source_text": "ベラクルス Veracruz （in Mexico）"
+  },
+  {
+    "lesson": 17,
+    "word": "覚えます",
+    "reading": "おぼえますⅡ",
+    "meaning_en": "memorise",
+    "source_text": "おぼえますⅡ 覚えます memorise"
+  },
+  {
+    "lesson": 17,
+    "word": "忘れます",
+    "reading": "わすれますⅡ",
+    "meaning_en": "forget",
+    "source_text": "わすれますⅡ 忘れます forget"
+  },
+  {
+    "lesson": 17,
+    "word": "なくしますⅠ",
+    "reading": "なくしますⅠ",
+    "meaning_en": "lose",
+    "source_text": "なくしますⅠ lose"
+  },
+  {
+    "lesson": 17,
+    "word": "払います",
+    "reading": "はらいますⅠ",
+    "meaning_en": "pay",
+    "source_text": "はらいますⅠ 払います pay"
+  },
+  {
+    "lesson": 17,
+    "word": "返します",
+    "reading": "かえしますⅠ",
+    "meaning_en": "give back, return",
+    "source_text": "かえしますⅠ 返します give back, return"
+  },
+  {
+    "lesson": 17,
+    "word": "出かけます",
+    "reading": "でかけますⅡ",
+    "meaning_en": "go out",
+    "source_text": "でかけますⅡ 出かけます go out"
+  },
+  {
+    "lesson": 17,
+    "word": "脱ぎます",
+    "reading": "ぬぎますⅠ",
+    "meaning_en": "take off （clothes, shoes, etc.）",
+    "source_text": "ぬぎますⅠ 脱ぎます take off （clothes, shoes, etc.）"
+  },
+  {
+    "lesson": 17,
+    "word": "持って 行きます",
+    "reading": "もって いきますⅠ",
+    "meaning_en": "take （something）",
+    "source_text": "もって いきますⅠ 持って 行きます take （something）"
+  },
+  {
+    "lesson": 17,
+    "word": "持って 来ます",
+    "reading": "もって きますⅢ",
+    "meaning_en": "bring （something）",
+    "source_text": "もって きますⅢ 持って 来ます bring （something）"
+  },
+  {
+    "lesson": 17,
+    "word": "心配します",
+    "reading": "しんぱいしますⅢ",
+    "meaning_en": "worry",
+    "source_text": "しんぱいしますⅢ 心配します worry"
+  },
+  {
+    "lesson": 17,
+    "word": "残業します",
+    "reading": "ざんぎょうしますⅢ",
+    "meaning_en": "work overtime",
+    "source_text": "ざんぎょうしますⅢ 残業します work overtime"
+  },
+  {
+    "lesson": 17,
+    "word": "出張します",
+    "reading": "しゅっちょうしますⅢ",
+    "meaning_en": "go on a business trip",
+    "source_text": "しゅっちょうしますⅢ 出張します go on a business trip"
+  },
+  {
+    "lesson": 17,
+    "word": "入ります",
+    "reading": "入ります",
+    "meaning_en": "take [a bath]",
+    "source_text": "入ります take [a bath]"
+  },
+  {
+    "lesson": 17,
+    "word": "大切［な］",
+    "reading": "たいせつ［な」",
+    "meaning_en": "important, precious",
+    "source_text": "たいせつ［な」 大切［な］ important, precious"
+  },
+  {
+    "lesson": 17,
+    "word": "大丈夫［な］",
+    "reading": "だいじょうぶ［な］",
+    "meaning_en": "all right",
+    "source_text": "だいじょうぶ［な］ 大丈夫［な］ all right"
+  },
+  {
+    "lesson": 17,
+    "word": "危ない",
+    "reading": "あぶない",
+    "meaning_en": "dangerous",
+    "source_text": "あぶない 危ない dangerous"
+  },
+  {
+    "lesson": 17,
+    "word": "禁煙",
+    "reading": "きんえん",
+    "meaning_en": "no smoking",
+    "source_text": "きんえん 禁煙 no smoking"
+  },
+  {
+    "lesson": 17,
+    "word": "［健康］保険証",
+    "reading": "［健康］保険証",
+    "meaning_en": "[health] insurance card",
+    "source_text": "［健康］保険証 [health] insurance card"
+  },
+  {
+    "lesson": 17,
+    "word": "熱",
+    "reading": "ねつ",
+    "meaning_en": "temperature, fever",
+    "source_text": "ねつ 熱 temperature, fever"
+  },
+  {
+    "lesson": 17,
+    "word": "病気",
+    "reading": "びょうき",
+    "meaning_en": "illness, disease",
+    "source_text": "びょうき 病気 illness, disease"
+  },
+  {
+    "lesson": 17,
+    "word": "薬",
+    "reading": "くすり",
+    "meaning_en": "medicine",
+    "source_text": "くすり 薬 medicine"
+  },
+  {
+    "lesson": 17,
+    "word": "［お］ふろ",
+    "reading": "［お］ふろ",
+    "meaning_en": "bath",
+    "source_text": "［お］ふろ bath"
+  },
+  {
+    "lesson": 17,
+    "word": "上着",
+    "reading": "うわぎ",
+    "meaning_en": "jacket, outerwear",
+    "source_text": "うわぎ 上着 jacket, outerwear"
+  },
+  {
+    "lesson": 17,
+    "word": "下着",
+    "reading": "したぎ",
+    "meaning_en": "underwear",
+    "source_text": "したぎ 下着 underwear"
+  },
+  {
+    "lesson": 17,
+    "word": "日",
+    "reading": "2、3 にち 2、3",
+    "meaning_en": "two or three days",
+    "source_text": "2、3 にち 2、3 日 two or three days"
+  },
+  {
+    "lesson": 17,
+    "word": "2、3～",
+    "reading": "2、3～",
+    "meaning_en": "two or three ～ （where ～ is a counter",
+    "source_text": "2、3～ two or three ～ （where ～ is a counter"
+  },
+  {
+    "lesson": 17,
+    "word": "～までに",
+    "reading": "～までに",
+    "meaning_en": "before ～, by ～ （indicating time limit）",
+    "source_text": "～までに before ～, by ～ （indicating time limit）"
+  },
+  {
+    "lesson": 17,
+    "word": "ですから",
+    "reading": "ですから",
+    "meaning_en": "therefore, so",
+    "source_text": "ですから therefore, so"
+  },
+  {
+    "lesson": 17,
+    "word": "どう しましたか。",
+    "reading": "どう しましたか。",
+    "meaning_en": "What＇s the matter?",
+    "source_text": "どう しましたか。 What＇s the matter?"
+  },
+  {
+    "lesson": 17,
+    "word": "のど",
+    "reading": "のど",
+    "meaning_en": "throat",
+    "source_text": "のど throat"
+  },
+  {
+    "lesson": 17,
+    "word": "いです。 （",
+    "reading": "いです。 （",
+    "meaning_en": "I） have a pain [in my ～].",
+    "source_text": "いです。 （I） have a pain [in my ～]."
+  },
+  {
+    "lesson": 17,
+    "word": "かぜ",
+    "reading": "かぜ",
+    "meaning_en": "cold, ﬂu",
+    "source_text": "かぜ cold, ﬂu"
+  },
+  {
+    "lesson": 17,
+    "word": "それから",
+    "reading": "それから",
+    "meaning_en": "and, furthermore",
+    "source_text": "それから and, furthermore"
+  },
+  {
+    "lesson": 17,
+    "word": "に。",
+    "reading": "に。",
+    "meaning_en": "Take care of yourself. （said to people",
+    "source_text": "に。 Take care of yourself. （said to people"
+  },
+  {
+    "lesson": 18,
+    "word": "できますⅡ",
+    "reading": "できますⅡ",
+    "meaning_en": "be able to, can",
+    "source_text": "できますⅡ be able to, can"
+  },
+  {
+    "lesson": 18,
+    "word": "洗います",
+    "reading": "あらいますⅠ",
+    "meaning_en": "wash",
+    "source_text": "あらいますⅠ 洗います wash"
+  },
+  {
+    "lesson": 18,
+    "word": "弾きます",
+    "reading": "ひきますⅠ",
+    "meaning_en": "play （stringed instrument, piano, etc.）",
+    "source_text": "ひきますⅠ 弾きます play （stringed instrument, piano, etc.）"
+  },
+  {
+    "lesson": 18,
+    "word": "歌います",
+    "reading": "うたいますⅠ",
+    "meaning_en": "sing",
+    "source_text": "うたいますⅠ 歌います sing"
+  },
+  {
+    "lesson": 18,
+    "word": "集めます",
+    "reading": "あつめますⅡ",
+    "meaning_en": "collect, gather",
+    "source_text": "あつめますⅡ 集めます collect, gather"
+  },
+  {
+    "lesson": 18,
+    "word": "捨てます",
+    "reading": "すてますⅡ",
+    "meaning_en": "throw away",
+    "source_text": "すてますⅡ 捨てます throw away"
+  },
+  {
+    "lesson": 18,
+    "word": "換えます",
+    "reading": "かえますⅡ",
+    "meaning_en": "exchange, change",
+    "source_text": "かえますⅡ 換えます exchange, change"
+  },
+  {
+    "lesson": 18,
+    "word": "運転します",
+    "reading": "うんてんしますⅢ",
+    "meaning_en": "drive",
+    "source_text": "うんてんしますⅢ 運転します drive"
+  },
+  {
+    "lesson": 18,
+    "word": "予約します",
+    "reading": "よやくしますⅢ",
+    "meaning_en": "reserve, book",
+    "source_text": "よやくしますⅢ 予約します reserve, book"
+  },
+  {
+    "lesson": 18,
+    "word": "ピアノ",
+    "reading": "ピアノ",
+    "meaning_en": "piano",
+    "source_text": "ピアノ piano"
+  },
+  {
+    "lesson": 18,
+    "word": "－メートル －",
+    "reading": "－メートル －",
+    "meaning_en": "meter",
+    "source_text": "－メートル － meter"
+  },
+  {
+    "lesson": 18,
+    "word": "現金",
+    "reading": "げんきん",
+    "meaning_en": "cash",
+    "source_text": "げんきん 現金 cash"
+  },
+  {
+    "lesson": 18,
+    "word": "趣味",
+    "reading": "しゅみ",
+    "meaning_en": "hobby",
+    "source_text": "しゅみ 趣味 hobby"
+  },
+  {
+    "lesson": 18,
+    "word": "日記",
+    "reading": "にっき",
+    "meaning_en": "diary",
+    "source_text": "にっき 日記 diary"
+  },
+  {
+    "lesson": 18,
+    "word": "お祈り",
+    "reading": "おいのり",
+    "meaning_en": "prayer （～を します：pray）",
+    "source_text": "おいのり お祈り prayer （～を します：pray）"
+  },
+  {
+    "lesson": 18,
+    "word": "課長",
+    "reading": "かちょう",
+    "meaning_en": "section head",
+    "source_text": "かちょう 課長 section head"
+  },
+  {
+    "lesson": 18,
+    "word": "部長",
+    "reading": "ぶちょう",
+    "meaning_en": "department head",
+    "source_text": "ぶちょう 部長 department head"
+  },
+  {
+    "lesson": 18,
+    "word": "社長",
+    "reading": "社長",
+    "meaning_en": "company president",
+    "source_text": "社長 company president"
+  },
+  {
+    "lesson": 18,
+    "word": "動物",
+    "reading": "どうぶつ",
+    "meaning_en": "animal",
+    "source_text": "どうぶつ 動物 animal"
+  },
+  {
+    "lesson": 18,
+    "word": "馬",
+    "reading": "うま",
+    "meaning_en": "horse",
+    "source_text": "うま 馬 horse"
+  },
+  {
+    "lesson": 18,
+    "word": "インターネット",
+    "reading": "インターネット",
+    "meaning_en": "the Internet",
+    "source_text": "インターネット the Internet"
+  },
+  {
+    "lesson": 18,
+    "word": "に",
+    "reading": "に",
+    "meaning_en": "especially",
+    "source_text": "に especially"
+  },
+  {
+    "lesson": 18,
+    "word": "へえ",
+    "reading": "へえ",
+    "meaning_en": "What! Really! （used when expressing",
+    "source_text": "へえ What! Really! （used when expressing"
+  },
+  {
+    "lesson": 18,
+    "word": "それは おもしろいですね。",
+    "reading": "それは おもしろいですね。",
+    "meaning_en": "That＇s interesting, isn＇t it?",
+    "source_text": "それは おもしろいですね。 That＇s interesting, isn＇t it?"
+  },
+  {
+    "lesson": 18,
+    "word": "なかなか",
+    "reading": "なかなか",
+    "meaning_en": "not easily （used with negatives）",
+    "source_text": "なかなか not easily （used with negatives）"
+  },
+  {
+    "lesson": 18,
+    "word": "ほんとうですか。",
+    "reading": "ほんとうですか。",
+    "meaning_en": "Really?",
+    "source_text": "ほんとうですか。 Really?"
+  },
+  {
+    "lesson": 18,
+    "word": "ぜひ",
+    "reading": "ぜひ",
+    "meaning_en": "by all means, really",
+    "source_text": "ぜひ by all means, really"
+  },
+  {
+    "lesson": 18,
+    "word": "ビートルズ",
+    "reading": "ビートルズ",
+    "meaning_en": "the Beatles （a famous British pop",
+    "source_text": "ビートルズ the Beatles （a famous British pop"
+  },
+  {
+    "lesson": 19,
+    "word": "登ります、上ります",
+    "reading": "のぼりますⅠ",
+    "meaning_en": "climb, go up",
+    "source_text": "のぼりますⅠ 登ります、上ります climb, go up"
+  },
+  {
+    "lesson": 19,
+    "word": "泊まります",
+    "reading": "泊まります",
+    "meaning_en": "stay [at a hotel]",
+    "source_text": "泊まります stay [at a hotel]"
+  },
+  {
+    "lesson": 19,
+    "word": "掃除します",
+    "reading": "そうじしますⅢ",
+    "meaning_en": "clean （a room）",
+    "source_text": "そうじしますⅢ 掃除します clean （a room）"
+  },
+  {
+    "lesson": 19,
+    "word": "洗濯します",
+    "reading": "せんたくしますⅢ",
+    "meaning_en": "wash （clothes）",
+    "source_text": "せんたくしますⅢ 洗濯します wash （clothes）"
+  },
+  {
+    "lesson": 19,
+    "word": "なりますⅠ",
+    "reading": "なりますⅠ",
+    "meaning_en": "become",
+    "source_text": "なりますⅠ become"
+  },
+  {
+    "lesson": 19,
+    "word": "眠い",
+    "reading": "ねむい",
+    "meaning_en": "sleepy",
+    "source_text": "ねむい 眠い sleepy"
+  },
+  {
+    "lesson": 19,
+    "word": "強い",
+    "reading": "つよい",
+    "meaning_en": "strong",
+    "source_text": "つよい 強い strong"
+  },
+  {
+    "lesson": 19,
+    "word": "弱い",
+    "reading": "弱い",
+    "meaning_en": "weak",
+    "source_text": "弱い weak"
+  },
+  {
+    "lesson": 19,
+    "word": "練習",
+    "reading": "れんしゅう",
+    "meaning_en": "practice （～［を］ します：practise）",
+    "source_text": "れんしゅう 練習 practice （～［を］ します：practise）"
+  },
+  {
+    "lesson": 19,
+    "word": "ゴルフ",
+    "reading": "ゴルフ",
+    "meaning_en": "golf （～を します：play golf）",
+    "source_text": "ゴルフ golf （～を します：play golf）"
+  },
+  {
+    "lesson": 19,
+    "word": "相撲",
+    "reading": "すもう",
+    "meaning_en": "sumo wrestling （～を します：wrestle）",
+    "source_text": "すもう 相撲 sumo wrestling （～を します：wrestle）"
+  },
+  {
+    "lesson": 19,
+    "word": "お茶",
+    "reading": "おちゃ",
+    "meaning_en": "tea ceremony",
+    "source_text": "おちゃ お茶 tea ceremony"
+  },
+  {
+    "lesson": 19,
+    "word": "日",
+    "reading": "ひ",
+    "meaning_en": "day, date",
+    "source_text": "ひ 日 day, date"
+  },
+  {
+    "lesson": 19,
+    "word": "調子",
+    "reading": "ちょうし",
+    "meaning_en": "condition",
+    "source_text": "ちょうし 調子 condition"
+  },
+  {
+    "lesson": 19,
+    "word": "一度",
+    "reading": "いちど",
+    "meaning_en": "once",
+    "source_text": "いちど 一度 once"
+  },
+  {
+    "lesson": 19,
+    "word": "一度も",
+    "reading": "いちども",
+    "meaning_en": "not once, never （used with negatives）",
+    "source_text": "いちども 一度も not once, never （used with negatives）"
+  },
+  {
+    "lesson": 19,
+    "word": "だんだん",
+    "reading": "だんだん",
+    "meaning_en": "gradually",
+    "source_text": "だんだん gradually"
+  },
+  {
+    "lesson": 19,
+    "word": "もうすぐ",
+    "reading": "もうすぐ",
+    "meaning_en": "soon",
+    "source_text": "もうすぐ soon"
+  },
+  {
+    "lesson": 19,
+    "word": "おかげさまで",
+    "reading": "おかげさまで",
+    "meaning_en": "Thank you. （used when expressing",
+    "source_text": "おかげさまで Thank you. （used when expressing"
+  },
+  {
+    "lesson": 19,
+    "word": "でも",
+    "reading": "でも",
+    "meaning_en": "but",
+    "source_text": "でも but"
+  },
+  {
+    "lesson": 19,
+    "word": "ダイエット",
+    "reading": "ダイエット",
+    "meaning_en": "diet （～を します：go on a diet）",
+    "source_text": "ダイエット diet （～を します：go on a diet）"
+  },
+  {
+    "lesson": 19,
+    "word": "［な］",
+    "reading": "［な］",
+    "meaning_en": "excessive, impossible",
+    "source_text": "［な］ excessive, impossible"
+  },
+  {
+    "lesson": 19,
+    "word": "に いい",
+    "reading": "に いい",
+    "meaning_en": "good for one＇s health",
+    "source_text": "に いい good for one＇s health"
+  },
+  {
+    "lesson": 19,
+    "word": "スカイツリー",
+    "reading": "スカイツリー",
+    "meaning_en": "Tokyo Sky Tree（broadcasting tower",
+    "source_text": "スカイツリー Tokyo Sky Tree（broadcasting tower"
+  },
+  {
+    "lesson": 20,
+    "word": "要ります",
+    "reading": "要ります",
+    "meaning_en": "need, require [a visa]",
+    "source_text": "要ります need, require [a visa]"
+  },
+  {
+    "lesson": 20,
+    "word": "調べます",
+    "reading": "しらべますⅡ",
+    "meaning_en": "check, investigate",
+    "source_text": "しらべますⅡ 調べます check, investigate"
+  },
+  {
+    "lesson": 20,
+    "word": "修理します",
+    "reading": "しゅうりしますⅢ",
+    "meaning_en": "repair",
+    "source_text": "しゅうりしますⅢ 修理します repair"
+  },
+  {
+    "lesson": 20,
+    "word": "僕",
+    "reading": "ぼく",
+    "meaning_en": "I （an informal equivalent of わたし",
+    "source_text": "ぼく 僕 I （an informal equivalent of わたし"
+  },
+  {
+    "lesson": 20,
+    "word": "君",
+    "reading": "君",
+    "meaning_en": "you （an informal equivalent of あなた",
+    "source_text": "君 you （an informal equivalent of あなた"
+  },
+  {
+    "lesson": 20,
+    "word": "～君",
+    "reading": "～くん",
+    "meaning_en": "Mr. （an informal equivalent of ～さん",
+    "source_text": "～くん ～君 Mr. （an informal equivalent of ～さん"
+  },
+  {
+    "lesson": 20,
+    "word": "うん",
+    "reading": "うん",
+    "meaning_en": "yes （an informal equivalent of はい）",
+    "source_text": "うん yes （an informal equivalent of はい）"
+  },
+  {
+    "lesson": 20,
+    "word": "ううん",
+    "reading": "ううん",
+    "meaning_en": "no （an informal equivalent of いいえ）",
+    "source_text": "ううん no （an informal equivalent of いいえ）"
+  },
+  {
+    "lesson": 20,
+    "word": "ことば",
+    "reading": "ことば",
+    "meaning_en": "word, language",
+    "source_text": "ことば word, language"
+  },
+  {
+    "lesson": 20,
+    "word": "着物",
+    "reading": "きもの",
+    "meaning_en": "kimono （traditional Japanese attire）",
+    "source_text": "きもの 着物 kimono （traditional Japanese attire）"
+  },
+  {
+    "lesson": 20,
+    "word": "ビザ",
+    "reading": "ビザ",
+    "meaning_en": "visa",
+    "source_text": "ビザ visa"
+  },
+  {
+    "lesson": 20,
+    "word": "初め",
+    "reading": "はじめ",
+    "meaning_en": "the beginning",
+    "source_text": "はじめ 初め the beginning"
+  },
+  {
+    "lesson": 20,
+    "word": "終わり",
+    "reading": "おわり",
+    "meaning_en": "the end of ～, The End",
+    "source_text": "おわり 終わり the end of ～, The End"
+  },
+  {
+    "lesson": 20,
+    "word": "そっち",
+    "reading": "そっち",
+    "meaning_en": "that way, that place near the listener",
+    "source_text": "そっち that way, that place near the listener"
+  },
+  {
+    "lesson": 20,
+    "word": "（",
+    "reading": "（",
+    "meaning_en": "an informal equivalent of そちら）",
+    "source_text": "（an informal equivalent of そちら）"
+  },
+  {
+    "lesson": 20,
+    "word": "どっち",
+    "reading": "どっち",
+    "meaning_en": "which one （of two things）, which way,",
+    "source_text": "どっち which one （of two things）, which way,"
+  },
+  {
+    "lesson": 20,
+    "word": "みんなで",
+    "reading": "みんなで",
+    "meaning_en": "all together",
+    "source_text": "みんなで all together"
+  },
+  {
+    "lesson": 20,
+    "word": "～けど ～,",
+    "reading": "～けど ～,",
+    "meaning_en": "but （an informal equivalent of が）",
+    "source_text": "～けど ～, but （an informal equivalent of が）"
+  },
+  {
+    "lesson": 20,
+    "word": "おなかが いっぱいです （",
+    "reading": "おなかが いっぱいです （",
+    "meaning_en": "I＇m） full",
+    "source_text": "おなかが いっぱいです （I＇m） full"
+  },
+  {
+    "lesson": 20,
+    "word": "よかったら",
+    "reading": "よかったら",
+    "meaning_en": "if you like",
+    "source_text": "よかったら if you like"
+  },
+  {
+    "lesson": 20,
+    "word": "いろいろ",
+    "reading": "いろいろ",
+    "meaning_en": "various",
+    "source_text": "いろいろ various"
+  },
+  {
+    "lesson": 21,
+    "word": "思います",
+    "reading": "おもいますⅠ",
+    "meaning_en": "think",
+    "source_text": "おもいますⅠ 思います think"
+  },
+  {
+    "lesson": 21,
+    "word": "言います",
+    "reading": "いいますⅠ",
+    "meaning_en": "say",
+    "source_text": "いいますⅠ 言います say"
+  },
+  {
+    "lesson": 21,
+    "word": "勝ちます",
+    "reading": "かちますⅠ",
+    "meaning_en": "win",
+    "source_text": "かちますⅠ 勝ちます win"
+  },
+  {
+    "lesson": 21,
+    "word": "負けます",
+    "reading": "負けます",
+    "meaning_en": "lose, be beaten",
+    "source_text": "負けます lose, be beaten"
+  },
+  {
+    "lesson": 21,
+    "word": "役に 立ちます",
+    "reading": "やくに たちますⅠ",
+    "meaning_en": "be useful",
+    "source_text": "やくに たちますⅠ 役に 立ちます be useful"
+  },
+  {
+    "lesson": 21,
+    "word": "動きます",
+    "reading": "うごきますⅠ",
+    "meaning_en": "move, work",
+    "source_text": "うごきますⅠ 動きます move, work"
+  },
+  {
+    "lesson": 21,
+    "word": "気を つけます",
+    "reading": "きを つけますⅡ",
+    "meaning_en": "pay attention, take care",
+    "source_text": "きを つけますⅡ 気を つけます pay attention, take care"
+  },
+  {
+    "lesson": 21,
+    "word": "留学します",
+    "reading": "りゅうがくしますⅢ",
+    "meaning_en": "study abroad",
+    "source_text": "りゅうがくしますⅢ 留学します study abroad"
+  },
+  {
+    "lesson": 21,
+    "word": "むだ［な］",
+    "reading": "むだ［な］",
+    "meaning_en": "wasteful",
+    "source_text": "むだ［な］ wasteful"
+  },
+  {
+    "lesson": 21,
+    "word": "不便［な］",
+    "reading": "ふべん［な］",
+    "meaning_en": "inconvenient",
+    "source_text": "ふべん［な］ 不便［な］ inconvenient"
+  },
+  {
+    "lesson": 21,
+    "word": "すごい",
+    "reading": "すごい",
+    "meaning_en": "awful, great （expresses astonishment",
+    "source_text": "すごい awful, great （expresses astonishment"
+  },
+  {
+    "lesson": 21,
+    "word": "ほんとう",
+    "reading": "ほんとう",
+    "meaning_en": "true",
+    "source_text": "ほんとう true"
+  },
+  {
+    "lesson": 21,
+    "word": "自動車",
+    "reading": "じどうしゃ",
+    "meaning_en": "car, automobile",
+    "source_text": "じどうしゃ 自動車 car, automobile"
+  },
+  {
+    "lesson": 21,
+    "word": "交通",
+    "reading": "こうつう",
+    "meaning_en": "transport, trafﬁc",
+    "source_text": "こうつう 交通 transport, trafﬁc"
+  },
+  {
+    "lesson": 21,
+    "word": "物価",
+    "reading": "ぶっか",
+    "meaning_en": "[commodity] prices",
+    "source_text": "ぶっか 物価 [commodity] prices"
+  },
+  {
+    "lesson": 21,
+    "word": "放送",
+    "reading": "ほうそう",
+    "meaning_en": "announcement, broadcast",
+    "source_text": "ほうそう 放送 announcement, broadcast"
+  },
+  {
+    "lesson": 21,
+    "word": "ニュース",
+    "reading": "ニュース",
+    "meaning_en": "news",
+    "source_text": "ニュース news"
+  },
+  {
+    "lesson": 21,
+    "word": "アニメ",
+    "reading": "アニメ",
+    "meaning_en": "anime (Japanese animated ﬁlm)",
+    "source_text": "アニメ anime (Japanese animated ﬁlm)"
+  },
+  {
+    "lesson": 21,
+    "word": "マンガ",
+    "reading": "マンガ",
+    "meaning_en": "comic book",
+    "source_text": "マンガ comic book"
+  },
+  {
+    "lesson": 21,
+    "word": "デザイン",
+    "reading": "デザイン",
+    "meaning_en": "design, artwork",
+    "source_text": "デザイン design, artwork"
+  },
+  {
+    "lesson": 21,
+    "word": "夢",
+    "reading": "ゆめ",
+    "meaning_en": "dream",
+    "source_text": "ゆめ 夢 dream"
+  },
+  {
+    "lesson": 21,
+    "word": "天才",
+    "reading": "てんさい",
+    "meaning_en": "genius",
+    "source_text": "てんさい 天才 genius"
+  },
+  {
+    "lesson": 21,
+    "word": "試合",
+    "reading": "しあい",
+    "meaning_en": "game, match （～を します：play a",
+    "source_text": "しあい 試合 game, match （～を します：play a"
+  },
+  {
+    "lesson": 21,
+    "word": "意見",
+    "reading": "21いけん",
+    "meaning_en": "opinion",
+    "source_text": "21いけん 意見 opinion"
+  },
+  {
+    "lesson": 21,
+    "word": "話",
+    "reading": "はなし",
+    "meaning_en": "talk, speech, what one says, story （～",
+    "source_text": "はなし 話 talk, speech, what one says, story （～"
+  },
+  {
+    "lesson": 21,
+    "word": "を します：",
+    "reading": "を します：",
+    "meaning_en": "talk, tell a story）",
+    "source_text": "を します：talk, tell a story）"
+  },
+  {
+    "lesson": 21,
+    "word": "地球",
+    "reading": "ちきゅう",
+    "meaning_en": "earth",
+    "source_text": "ちきゅう 地球 earth"
+  },
+  {
+    "lesson": 21,
+    "word": "月",
+    "reading": "つき",
+    "meaning_en": "moon",
+    "source_text": "つき 月 moon"
+  },
+  {
+    "lesson": 21,
+    "word": "最近",
+    "reading": "さいきん",
+    "meaning_en": "recently, these days",
+    "source_text": "さいきん 最近 recently, these days"
+  },
+  {
+    "lesson": 21,
+    "word": "たぶん",
+    "reading": "たぶん",
+    "meaning_en": "probably, perhaps, maybe",
+    "source_text": "たぶん probably, perhaps, maybe"
+  },
+  {
+    "lesson": 21,
+    "word": "きっと",
+    "reading": "きっと",
+    "meaning_en": "surely, deﬁnitely",
+    "source_text": "きっと surely, deﬁnitely"
+  },
+  {
+    "lesson": 21,
+    "word": "ほんとうに",
+    "reading": "ほんとうに",
+    "meaning_en": "really",
+    "source_text": "ほんとうに really"
+  },
+  {
+    "lesson": 21,
+    "word": "そんなに",
+    "reading": "そんなに",
+    "meaning_en": "not so （used with negatives）",
+    "source_text": "そんなに not so （used with negatives）"
+  },
+  {
+    "lesson": 21,
+    "word": "～に ついて",
+    "reading": "～に ついて",
+    "meaning_en": "about ～, concerning ～",
+    "source_text": "～に ついて about ～, concerning ～"
+  },
+  {
+    "lesson": 21,
+    "word": "しぶりですね。",
+    "reading": "しぶりですね。",
+    "meaning_en": "It＇s been a long time [since we last",
+    "source_text": "しぶりですね。 It＇s been a long time [since we last"
+  },
+  {
+    "lesson": 21,
+    "word": "みませんか。",
+    "reading": "みませんか。",
+    "meaning_en": "How about drinking ～ or something?",
+    "source_text": "みませんか。 How about drinking ～ or something?"
+  },
+  {
+    "lesson": 21,
+    "word": "もちろん",
+    "reading": "もちろん",
+    "meaning_en": "of course",
+    "source_text": "もちろん of course"
+  },
+  {
+    "lesson": 21,
+    "word": "らないと……。",
+    "reading": "らないと……。",
+    "meaning_en": "I have to get home now......",
+    "source_text": "らないと……。 I have to get home now......"
+  },
+  {
+    "lesson": 21,
+    "word": "アインシュタイン",
+    "reading": "アインシュタイン",
+    "meaning_en": "Albert Einstein （1879-1955）",
+    "source_text": "アインシュタイン Albert Einstein （1879-1955）"
+  },
+  {
+    "lesson": 21,
+    "word": "ガガーリン",
+    "reading": "ガガーリン",
+    "meaning_en": "Yuri Alekseyevich Gagarin （1934-",
+    "source_text": "ガガーリン Yuri Alekseyevich Gagarin （1934-"
+  },
+  {
+    "lesson": 21,
+    "word": "ガリレオ",
+    "reading": "ガリレオ",
+    "meaning_en": "Galileo Galilei （1564-1642）",
+    "source_text": "ガリレオ Galileo Galilei （1564-1642）"
+  },
+  {
+    "lesson": 21,
+    "word": "フランクリン",
+    "reading": "フランクリン",
+    "meaning_en": "Benjamin Franklin （1706-1790）",
+    "source_text": "フランクリン Benjamin Franklin （1706-1790）"
+  },
+  {
+    "lesson": 21,
+    "word": "カンガルー",
+    "reading": "カンガルー",
+    "meaning_en": "kangaroo",
+    "source_text": "カンガルー kangaroo"
+  },
+  {
+    "lesson": 21,
+    "word": "キャプテン・クック",
+    "reading": "キャプテン・クック",
+    "meaning_en": "Captain James Cook （1728-1779）",
+    "source_text": "キャプテン・クック Captain James Cook （1728-1779）"
+  },
+  {
+    "lesson": 21,
+    "word": "ヨーネン",
+    "reading": "ヨーネン",
+    "meaning_en": "a ﬁctitious company",
+    "source_text": "ヨーネン a ﬁctitious company"
+  },
+  {
+    "lesson": 22,
+    "word": "着ます",
+    "reading": "きますⅡ",
+    "meaning_en": "put on （a shirt, etc.）",
+    "source_text": "きますⅡ 着ます put on （a shirt, etc.）"
+  },
+  {
+    "lesson": 22,
+    "word": "はきますⅠ",
+    "reading": "はきますⅠ",
+    "meaning_en": "put on （shoes, trousers, etc.）",
+    "source_text": "はきますⅠ put on （shoes, trousers, etc.）"
+  },
+  {
+    "lesson": 22,
+    "word": "かぶりますⅠ",
+    "reading": "かぶりますⅠ",
+    "meaning_en": "put on （a hat, etc.）",
+    "source_text": "かぶりますⅠ put on （a hat, etc.）"
+  },
+  {
+    "lesson": 22,
+    "word": "生まれます",
+    "reading": "うまれますⅡ",
+    "meaning_en": "be born",
+    "source_text": "うまれますⅡ 生まれます be born"
+  },
+  {
+    "lesson": 22,
+    "word": "わたしたち",
+    "reading": "わたしたち",
+    "meaning_en": "we",
+    "source_text": "わたしたち we"
+  },
+  {
+    "lesson": 22,
+    "word": "コート",
+    "reading": "コート",
+    "meaning_en": "coat",
+    "source_text": "コート coat"
+  },
+  {
+    "lesson": 22,
+    "word": "セーター",
+    "reading": "セーター",
+    "meaning_en": "sweater",
+    "source_text": "セーター sweater"
+  },
+  {
+    "lesson": 22,
+    "word": "スーツ *",
+    "reading": "スーツ *",
+    "meaning_en": "suit",
+    "source_text": "スーツ * suit"
+  },
+  {
+    "lesson": 22,
+    "word": "帽子",
+    "reading": "ぼうし",
+    "meaning_en": "hat, cap",
+    "source_text": "ぼうし 帽子 hat, cap"
+  },
+  {
+    "lesson": 22,
+    "word": "眼鏡",
+    "reading": "めがね",
+    "meaning_en": "glasses",
+    "source_text": "めがね 眼鏡 glasses"
+  },
+  {
+    "lesson": 22,
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "meaning_en": "cake",
+    "source_text": "ケーキ cake"
+  },
+  {
+    "lesson": 22,
+    "word": "［お］弁当",
+    "reading": "［お］べんとう",
+    "meaning_en": "box lunch",
+    "source_text": "［お］べんとう ［お］弁当 box lunch"
+  },
+  {
+    "lesson": 22,
+    "word": "ロボット",
+    "reading": "ロボット",
+    "meaning_en": "robot",
+    "source_text": "ロボット robot"
+  },
+  {
+    "lesson": 22,
+    "word": "ユーモア",
+    "reading": "ユーモア",
+    "meaning_en": "humor",
+    "source_text": "ユーモア humor"
+  },
+  {
+    "lesson": 22,
+    "word": "都合",
+    "reading": "つごう",
+    "meaning_en": "convenience",
+    "source_text": "つごう 都合 convenience"
+  },
+  {
+    "lesson": 22,
+    "word": "よく",
+    "reading": "よく",
+    "meaning_en": "often",
+    "source_text": "よく often"
+  },
+  {
+    "lesson": 22,
+    "word": "えーと",
+    "reading": "えーと",
+    "meaning_en": "well, let me see",
+    "source_text": "えーと well, let me see"
+  },
+  {
+    "lesson": 22,
+    "word": "おめでとう ［ございます］。",
+    "reading": "おめでとう ［ございます］。",
+    "meaning_en": "Congratulations. （used on birthdays, at",
+    "source_text": "おめでとう ［ございます］。 Congratulations. （used on birthdays, at"
+  },
+  {
+    "lesson": 22,
+    "word": "しですか。",
+    "reading": "しですか。",
+    "meaning_en": "Are you looking for ～?",
+    "source_text": "しですか。 Are you looking for ～?"
+  },
+  {
+    "lesson": 22,
+    "word": "では",
+    "reading": "では",
+    "meaning_en": "Well then,",
+    "source_text": "では Well then,"
+  },
+  {
+    "lesson": 22,
+    "word": "こちら",
+    "reading": "こちら",
+    "meaning_en": "this （polite equivalent of これ）",
+    "source_text": "こちら this （polite equivalent of これ）"
+  },
+  {
+    "lesson": 22,
+    "word": "ダイニングキッチン",
+    "reading": "ダイニングキッチン",
+    "meaning_en": "kitchen with a dining area",
+    "source_text": "ダイニングキッチン kitchen with a dining area"
+  },
+  {
+    "lesson": 22,
+    "word": "れ",
+    "reading": "れ",
+    "meaning_en": "Japanese-style closet",
+    "source_text": "れ Japanese-style closet"
+  },
+  {
+    "lesson": 22,
+    "word": "パリ",
+    "reading": "パリ",
+    "meaning_en": "Paris",
+    "source_text": "パリ Paris"
+  },
+  {
+    "lesson": 22,
+    "word": "みんなの アンケート",
+    "reading": "みんなの アンケート",
+    "meaning_en": "title of a ﬁctitious questionnaire",
+    "source_text": "みんなの アンケート title of a ﬁctitious questionnaire"
+  },
+  {
+    "lesson": 23,
+    "word": "回します",
+    "reading": "まわしますⅠ",
+    "meaning_en": "turn",
+    "source_text": "まわしますⅠ 回します turn"
+  },
+  {
+    "lesson": 23,
+    "word": "引きます",
+    "reading": "ひきますⅠ",
+    "meaning_en": "pull",
+    "source_text": "ひきますⅠ 引きます pull"
+  },
+  {
+    "lesson": 23,
+    "word": "変えます",
+    "reading": "かえますⅡ",
+    "meaning_en": "change",
+    "source_text": "かえますⅡ 変えます change"
+  },
+  {
+    "lesson": 23,
+    "word": "触ります",
+    "reading": "触ります",
+    "meaning_en": "touch [a door]",
+    "source_text": "触ります touch [a door]"
+  },
+  {
+    "lesson": 23,
+    "word": "出ます［お釣りが～］",
+    "reading": "でますⅡ［おつりが～］",
+    "meaning_en": "[change] come out",
+    "source_text": "でますⅡ［おつりが～］ 出ます［お釣りが～］ [change] come out"
+  },
+  {
+    "lesson": 23,
+    "word": "歩きます",
+    "reading": "あるきますⅠ",
+    "meaning_en": "walk",
+    "source_text": "あるきますⅠ 歩きます walk"
+  },
+  {
+    "lesson": 23,
+    "word": "寂しい",
+    "reading": "さびしい",
+    "meaning_en": "lonely",
+    "source_text": "さびしい 寂しい lonely"
+  },
+  {
+    "lesson": 23,
+    "word": "［お］湯",
+    "reading": "［お］ゆ",
+    "meaning_en": "hot water",
+    "source_text": "［お］ゆ ［お］湯 hot water"
+  },
+  {
+    "lesson": 23,
+    "word": "音",
+    "reading": "おと",
+    "meaning_en": "sound",
+    "source_text": "おと 音 sound"
+  },
+  {
+    "lesson": 23,
+    "word": "サイズ",
+    "reading": "サイズ",
+    "meaning_en": "size",
+    "source_text": "サイズ size"
+  },
+  {
+    "lesson": 23,
+    "word": "故障",
+    "reading": "こしょう",
+    "meaning_en": "breakdown （～します：break down）",
+    "source_text": "こしょう 故障 breakdown （～します：break down）"
+  },
+  {
+    "lesson": 23,
+    "word": "道",
+    "reading": "みち",
+    "meaning_en": "road, way",
+    "source_text": "みち 道 road, way"
+  },
+  {
+    "lesson": 23,
+    "word": "交差点",
+    "reading": "こうさてん",
+    "meaning_en": "crossroads",
+    "source_text": "こうさてん 交差点 crossroads"
+  },
+  {
+    "lesson": 23,
+    "word": "信号",
+    "reading": "しんごう",
+    "meaning_en": "trafﬁc lights",
+    "source_text": "しんごう 信号 trafﬁc lights"
+  },
+  {
+    "lesson": 23,
+    "word": "角",
+    "reading": "かど",
+    "meaning_en": "corner",
+    "source_text": "かど 角 corner"
+  },
+  {
+    "lesson": 23,
+    "word": "橋",
+    "reading": "はし",
+    "meaning_en": "bridge",
+    "source_text": "はし 橋 bridge"
+  },
+  {
+    "lesson": 23,
+    "word": "駐車場",
+    "reading": "ちゅうしゃじょう",
+    "meaning_en": "car park, parking lot",
+    "source_text": "ちゅうしゃじょう 駐車場 car park, parking lot"
+  },
+  {
+    "lesson": 23,
+    "word": "建物",
+    "reading": "たてもの",
+    "meaning_en": "building",
+    "source_text": "たてもの 建物 building"
+  },
+  {
+    "lesson": 23,
+    "word": "何回も",
+    "reading": "なんかいも",
+    "meaning_en": "many times",
+    "source_text": "なんかいも 何回も many times"
+  },
+  {
+    "lesson": 23,
+    "word": "－目",
+    "reading": "－め",
+    "meaning_en": "the -th （indicating order）",
+    "source_text": "－め －目 the -th （indicating order）"
+  },
+  {
+    "lesson": 24,
+    "word": "くれますⅡ",
+    "reading": "くれますⅡ",
+    "meaning_en": "give （me）",
+    "source_text": "くれますⅡ give （me）"
+  },
+  {
+    "lesson": 24,
+    "word": "直します",
+    "reading": "なおしますⅠ",
+    "meaning_en": "repair, correct",
+    "source_text": "なおしますⅠ 直します repair, correct"
+  },
+  {
+    "lesson": 24,
+    "word": "連れて 行きます",
+    "reading": "つれて いきますⅠ",
+    "meaning_en": "take （someone）",
+    "source_text": "つれて いきますⅠ 連れて 行きます take （someone）"
+  },
+  {
+    "lesson": 24,
+    "word": "連れて 来ます",
+    "reading": "つれて きますⅢ *",
+    "meaning_en": "bring （someone）",
+    "source_text": "つれて きますⅢ * 連れて 来ます bring （someone）"
+  },
+  {
+    "lesson": 24,
+    "word": "紹介します",
+    "reading": "しょうかいしますⅢ",
+    "meaning_en": "introduce",
+    "source_text": "しょうかいしますⅢ 紹介します introduce"
+  },
+  {
+    "lesson": 24,
+    "word": "案内します",
+    "reading": "あんないしますⅢ",
+    "meaning_en": "show around, show the way",
+    "source_text": "あんないしますⅢ 案内します show around, show the way"
+  },
+  {
+    "lesson": 24,
+    "word": "説明します",
+    "reading": "せつめいしますⅢ",
+    "meaning_en": "explain",
+    "source_text": "せつめいしますⅢ 説明します explain"
+  },
+  {
+    "lesson": 24,
+    "word": "準備",
+    "reading": "じゅんび",
+    "meaning_en": "preparation（～［を］ します：prepare）",
+    "source_text": "じゅんび 準備 preparation（～［を］ します：prepare）"
+  },
+  {
+    "lesson": 24,
+    "word": "引っ越し",
+    "reading": "ひっこし",
+    "meaning_en": "moving out（～［を］ します：move out）",
+    "source_text": "ひっこし 引っ越し moving out（～［を］ します：move out）"
+  },
+  {
+    "lesson": 24,
+    "word": "［お］菓子",
+    "reading": "［お］かし",
+    "meaning_en": "sweets, snacks",
+    "source_text": "［お］かし ［お］菓子 sweets, snacks"
+  },
+  {
+    "lesson": 24,
+    "word": "ホームステイ",
+    "reading": "ホームステイ",
+    "meaning_en": "homestay",
+    "source_text": "ホームステイ homestay"
+  },
+  {
+    "lesson": 24,
+    "word": "全部",
+    "reading": "ぜんぶ",
+    "meaning_en": "all",
+    "source_text": "ぜんぶ 全部 all"
+  },
+  {
+    "lesson": 24,
+    "word": "自分で",
+    "reading": "じぶんで",
+    "meaning_en": "by oneself",
+    "source_text": "じぶんで 自分で by oneself"
+  },
+  {
+    "lesson": 24,
+    "word": "ほかに",
+    "reading": "ほかに",
+    "meaning_en": "besides",
+    "source_text": "ほかに besides"
+  },
+  {
+    "lesson": 25,
+    "word": "考えます",
+    "reading": "かんがえますⅡ",
+    "meaning_en": "think, consider",
+    "source_text": "かんがえますⅡ 考えます think, consider"
+  },
+  {
+    "lesson": 25,
+    "word": "着きます",
+    "reading": "つきますⅠ",
+    "meaning_en": "arrive",
+    "source_text": "つきますⅠ 着きます arrive"
+  },
+  {
+    "lesson": 25,
+    "word": "足ります",
+    "reading": "たりますⅡ",
+    "meaning_en": "be enough, be sufﬁcient",
+    "source_text": "たりますⅡ 足ります be enough, be sufﬁcient"
+  },
+  {
+    "lesson": 25,
+    "word": "田舎",
+    "reading": "いなか",
+    "meaning_en": "countryside, hometown",
+    "source_text": "いなか 田舎 countryside, hometown"
+  },
+  {
+    "lesson": 25,
+    "word": "チャンス",
+    "reading": "チャンス",
+    "meaning_en": "chance",
+    "source_text": "チャンス chance"
+  },
+  {
+    "lesson": 25,
+    "word": "億",
+    "reading": "おく",
+    "meaning_en": "hundred million",
+    "source_text": "おく 億 hundred million"
+  },
+  {
+    "lesson": 25,
+    "word": "もし［～たら］",
+    "reading": "もし［～たら］",
+    "meaning_en": "if",
+    "source_text": "もし［～たら］ if"
+  },
+  {
+    "lesson": 25,
+    "word": "意味",
+    "reading": "いみ",
+    "meaning_en": "meaning",
+    "source_text": "いみ 意味 meaning"
+  },
+  {
+    "lesson": 25,
+    "word": "もしもし",
+    "reading": "もしもし",
+    "meaning_en": "hello （used on the phone）",
+    "source_text": "もしもし hello （used on the phone）"
+  },
+  {
+    "lesson": 25,
+    "word": "こと",
+    "reading": "こと",
+    "meaning_en": "thing, matter （～の こと：thing about",
+    "source_text": "こと thing, matter （～の こと：thing about"
+  },
+  {
+    "lesson": 25,
+    "word": "に なりました。",
+    "reading": "に なりました。",
+    "meaning_en": "Thank you for everything you＇ve done",
+    "source_text": "に なりました。 Thank you for everything you＇ve done"
+  },
+  {
+    "lesson": 25,
+    "word": "りますⅠ",
+    "reading": "りますⅠ",
+    "meaning_en": "do one＇s best",
+    "source_text": "りますⅠ do one＇s best"
+  },
+  {
+    "lesson": 25,
+    "word": "で。",
+    "reading": "で。",
+    "meaning_en": "Please take care of youreslf. （said",
+    "source_text": "で。 Please take care of youreslf. （said"
+  },
+  {
+    "lesson": 25,
+    "word": "ベトナム",
+    "reading": "ベトナム",
+    "meaning_en": "Vietnam",
+    "source_text": "ベトナム Vietnam"
+  }
+]

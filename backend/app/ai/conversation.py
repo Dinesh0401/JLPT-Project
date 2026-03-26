@@ -3,6 +3,7 @@ AI Conversation Service — uses local Ollama (Llama) by default.
 Falls back to Anthropic or OpenAI if API keys are configured.
 """
 
+import asyncio
 import json
 import re
 import httpx
@@ -12,15 +13,18 @@ from app.config import get_settings
 
 settings = get_settings()
 
-OLLAMA_URL = "http://host.docker.internal:11434/api/generate"
-OLLAMA_MODEL = "llama3.2"
+OLLAMA_URL = "http://localhost:11434/api/generate"
+OLLAMA_MODEL = "qwen2.5:7b"
 
 
 def _clean_json(raw: str) -> dict:
     raw = re.sub(r"^```json\s*|\s*```$", "", raw.strip(), flags=re.MULTILINE).strip()
     match = re.search(r'\{.*\}', raw, re.DOTALL)
     if match:
-        return json.loads(match.group())
+        try:
+            return json.loads(match.group())
+        except json.JSONDecodeError as e:
+            raise ValueError(f"Invalid JSON in response: {e}")
     raise ValueError("No JSON found in response")
 
 
@@ -31,34 +35,61 @@ async def _call_ollama(prompt: str) -> dict:
             "prompt": prompt,
             "stream": False,
         })
+        response.raise_for_status()
         raw = response.json().get("response", "")
         return _clean_json(raw)
 
 
 async def _call_anthropic(system: str, user_message: str) -> dict:
     import anthropic
-    client = anthropic.Anthropic(api_key=settings.anthropic_api_key)
-    response = client.messages.create(
-        model="claude-sonnet-4-20250514",
-        max_tokens=1000,
-        system=system,
-        messages=[{"role": "user", "content": user_message}],
-    )
-    return _clean_json(response.content[0].text)
+    def _sync_call():
+        client = anthropic.Anthropic(api_key=settings.anthropic_api_key)
+        response = client.messages.create(
+            model="claude-sonnet-4-20250514",
+            max_tokens=1000,
+            system=system,
+            messages=[{"role": "user", "content": user_message}],
+        )
+        return response.content[0].text
+    raw = await asyncio.to_thread(_sync_call)
+    return _clean_json(raw)
 
 
 async def _call_openai(system: str, user_message: str) -> dict:
     from openai import OpenAI
-    client = OpenAI(api_key=settings.openai_api_key)
-    response = client.chat.completions.create(
-        model="gpt-4o",
-        messages=[
-            {"role": "system", "content": system},
-            {"role": "user", "content": user_message},
-        ],
-        response_format={"type": "json_object"},
-    )
-    return json.loads(response.choices[0].message.content)
+    def _sync_call():
+        client = OpenAI(api_key=settings.openai_api_key)
+        response = client.chat.completions.create(
+            model="gpt-4o",
+            messages=[
+                {"role": "system", "content": system},
+                {"role": "user", "content": user_message},
+            ],
+            response_format={"type": "json_object"},
+        )
+        return response.choices[0].message.content
+    raw = await asyncio.to_thread(_sync_call)
+    return json.loads(raw)
+
+
+async def _call_groq(system: str, user_message: str) -> dict:
+    from openai import OpenAI
+    def _sync_call():
+        client = OpenAI(
+            api_key=settings.groq_api_key,
+            base_url="https://api.groq.com/openai/v1"
+        )
+        response = client.chat.completions.create(
+            model="llama-3.3-70b-versatile",
+            messages=[
+                {"role": "system", "content": system},
+                {"role": "user", "content": user_message},
+            ],
+            response_format={"type": "json_object"},
+        )
+        return response.choices[0].message.content
+    raw = await asyncio.to_thread(_sync_call)
+    return json.loads(raw)
 
 
 def _ollama_prompt(user_input: str, level: str, topic: Optional[str], history: Optional[List]) -> str:
@@ -95,7 +126,10 @@ async def generate_conversation_reply(
         "grammar_notes": [],
     }
     try:
-        if settings.anthropic_api_key:
+        if settings.groq_api_key:
+            history_ctx = "\n".join(f"{m['role']}: {m['content']}" for m in (history or [])[-6:])
+            return await _call_groq(_cloud_system(level, topic), f"{history_ctx}\nUser: {user_input}")
+        elif settings.anthropic_api_key:
             history_ctx = "\n".join(f"{m['role']}: {m['content']}" for m in (history or [])[-6:])
             return await _call_anthropic(_cloud_system(level, topic), f"{history_ctx}\nUser: {user_input}")
         elif settings.openai_api_key:
@@ -118,7 +152,9 @@ async def generate_keyword_dialogue(
 Respond ONLY with valid JSON:
 {{"jp": "Japanese dialogue with romaji hints", "en": "English translation", "tanglish": "Tamil+English fun explanation", "vocab_highlights": [{{"word": "w", "reading": "r", "meaning": "m"}}], "grammar_notes": ["note"]}}"""
     try:
-        if settings.anthropic_api_key:
+        if settings.groq_api_key:
+            return await _call_groq(f"You are a Japanese tutor. Level: {level}. Respond only in JSON.", prompt)
+        elif settings.anthropic_api_key:
             return await _call_anthropic(f"You are a Japanese tutor. Level: {level}. Respond only in JSON.", prompt)
         elif settings.openai_api_key:
             return await _call_openai(f"You are a Japanese tutor. Level: {level}. Respond only in JSON.", prompt)

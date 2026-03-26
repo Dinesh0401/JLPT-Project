@@ -10,6 +10,24 @@ import type {
 } from '@/types';
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+const PUBLIC_API_PATHS = ['/pronunciation/check', '/pronunciation/native-audio'];
+
+const getRequestPath = (url?: string) => {
+  if (!url) return '';
+  if (/^https?:\/\//i.test(url)) {
+    try {
+      return new URL(url).pathname;
+    } catch {
+      return url;
+    }
+  }
+  return url;
+};
+
+const isPublicApiPath = (url?: string) => {
+  const path = getRequestPath(url);
+  return PUBLIC_API_PATHS.some((publicPath) => path.startsWith(publicPath));
+};
 
 // ─────────────────────────────────────────────────────────────
 // Axios instance with auth interceptor
@@ -22,6 +40,12 @@ const api: AxiosInstance = axios.create({
 
 api.interceptors.request.use((config: InternalAxiosRequestConfig) => {
   if (typeof window !== 'undefined') {
+    if (isPublicApiPath(config.url)) {
+      if (config.headers?.Authorization) {
+        delete config.headers.Authorization;
+      }
+      return config;
+    }
     const token = localStorage.getItem('jp_token');
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
@@ -33,7 +57,11 @@ api.interceptors.request.use((config: InternalAxiosRequestConfig) => {
 api.interceptors.response.use(
   (res) => res,
   (err) => {
-    if (err.response?.status === 401 && typeof window !== 'undefined') {
+    if (
+      err.response?.status === 401 &&
+      typeof window !== 'undefined' &&
+      !isPublicApiPath(err.config?.url)
+    ) {
       localStorage.removeItem('jp_token');
       window.location.href = '/login';
     }

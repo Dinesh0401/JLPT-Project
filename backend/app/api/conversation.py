@@ -1,16 +1,16 @@
 """Conversation API — text/keyword/speech conversation endpoints."""
 
-from typing import Optional
+from typing import Optional, List
 from fastapi import APIRouter, Depends, UploadFile, File, Form, HTTPException
 from sqlalchemy.orm import Session
-from datetime import datetime
+from datetime import datetime, timezone
 
 from app.database.session import get_db
 from app.models import User, LearningProgress, ConversationSession
 from app.schemas import (
     SpeechConversationRequest, ConversationResponse, KeywordConversationRequest
 )
-from app.services.dependencies import get_current_user
+from app.services.dependencies import get_current_user_optional
 from app.ai.conversation import generate_conversation_reply, generate_keyword_dialogue
 from app.ai.speech_recognition import transcribe_audio
 from app.ai.tts_pronunciation import synthesize_japanese_tts
@@ -18,11 +18,24 @@ from app.ai.tts_pronunciation import synthesize_japanese_tts
 router = APIRouter()
 
 
+def _normalize_vocab_highlights(highlights) -> List[dict]:
+    """Normalize vocab_highlights to ensure correct format."""
+    if not highlights:
+        return []
+    result = []
+    for item in highlights:
+        if isinstance(item, dict):
+            result.append(item)
+        elif isinstance(item, str):
+            result.append({"word": item, "reading": "", "meaning": ""})
+    return result
+
+
 @router.post("/text", response_model=ConversationResponse)
 async def text_conversation(
     payload: SpeechConversationRequest,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
+    current_user: Optional[User] = Depends(get_current_user_optional),
 ):
     """
     Text-based conversation with the AI tutor.
@@ -42,18 +55,17 @@ async def text_conversation(
     # Generate TTS audio for the Japanese reply
     audio_url = await synthesize_japanese_tts(result.get("jp", ""))
 
-    # Update conversation count in progress
-    _update_conversation_progress(db, current_user.id)
-
-    # Persist session message
-    _save_conversation_message(db, current_user.id, payload.text, result, payload.level, payload.topic)
+    # Update conversation count in progress (only if authenticated)
+    if current_user:
+        _update_conversation_progress(db, current_user.id)
+        _save_conversation_message(db, current_user.id, payload.text, result, payload.level, payload.topic)
 
     return ConversationResponse(
         jp=result.get("jp", ""),
         en=result.get("en", ""),
         tanglish=result.get("tanglish", ""),
         audio_url=audio_url,
-        vocab_highlights=result.get("vocab_highlights", []),
+        vocab_highlights=_normalize_vocab_highlights(result.get("vocab_highlights", [])),
         grammar_notes=result.get("grammar_notes", []),
     )
 
@@ -62,7 +74,7 @@ async def text_conversation(
 async def keyword_conversation(
     payload: KeywordConversationRequest,
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
+    current_user: Optional[User] = Depends(get_current_user_optional),
 ):
     """
     Generate a Japanese dialogue from keywords.
@@ -75,14 +87,15 @@ async def keyword_conversation(
     )
 
     audio_url = await synthesize_japanese_tts(result.get("jp", ""))
-    _update_conversation_progress(db, current_user.id)
+    if current_user:
+        _update_conversation_progress(db, current_user.id)
 
     return ConversationResponse(
         jp=result.get("jp", ""),
         en=result.get("en", ""),
         tanglish=result.get("tanglish", ""),
         audio_url=audio_url,
-        vocab_highlights=result.get("vocab_highlights", []),
+        vocab_highlights=_normalize_vocab_highlights(result.get("vocab_highlights", [])),
         grammar_notes=result.get("grammar_notes", []),
     )
 
@@ -93,7 +106,7 @@ async def speech_conversation(
     topic: Optional[str] = Form(default=None),
     audio: UploadFile = File(..., description="Audio file (webm, wav, mp3)"),
     db: Session = Depends(get_db),
-    current_user: User = Depends(get_current_user),
+    current_user: Optional[User] = Depends(get_current_user_optional),
 ):
     """
     Full speech-to-speech pipeline:
@@ -124,14 +137,15 @@ async def speech_conversation(
 
     # Step 3: TTS
     audio_url = await synthesize_japanese_tts(result.get("jp", ""))
-    _update_conversation_progress(db, current_user.id)
+    if current_user:
+        _update_conversation_progress(db, current_user.id)
 
     return ConversationResponse(
         jp=result.get("jp", ""),
         en=result.get("en", ""),
         tanglish=result.get("tanglish", ""),
         audio_url=audio_url,
-        vocab_highlights=result.get("vocab_highlights", []),
+        vocab_highlights=_normalize_vocab_highlights(result.get("vocab_highlights", [])),
         grammar_notes=result.get("grammar_notes", []),
     )
 
@@ -146,7 +160,7 @@ def _update_conversation_progress(db: Session, user_id: int):
     ).first()
     if progress:
         progress.conversation_count = (progress.conversation_count or 0) + 1
-        progress.last_activity = datetime.utcnow()
+        progress.last_activity = datetime.now(timezone.utc)
         db.commit()
 
 
@@ -158,18 +172,19 @@ def _save_conversation_message(
     level: str,
     topic: Optional[str],
 ):
+    now = datetime.now(timezone.utc)
     session = ConversationSession(
         user_id=user_id,
         topic=topic,
         level=level,
         messages=[
-            {"role": "user", "content": user_text, "timestamp": datetime.utcnow().isoformat()},
+            {"role": "user", "content": user_text, "timestamp": now.isoformat()},
             {
                 "role": "assistant",
                 "jp": ai_result.get("jp"),
                 "en": ai_result.get("en"),
                 "tanglish": ai_result.get("tanglish"),
-                "timestamp": datetime.utcnow().isoformat(),
+                "timestamp": now.isoformat(),
             },
         ],
     )

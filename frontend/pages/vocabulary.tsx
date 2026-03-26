@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import AppLayout from '@/components/layout/AppLayout';
 import VocabCard from '@/components/vocabulary/VocabCard';
-import { supabase } from '@/lib/supabase';
+import { vocabApi } from '@/services/api';
 import type { VocabularyItem } from '@/types';
 import toast from 'react-hot-toast';
 
@@ -20,22 +20,14 @@ export default function VocabularyPage() {
     const fetchVocab = async () => {
       setLoading(true);
       try {
-        let query = supabase
-          .from('vocabulary')
-          .select('*', { count: 'exact' })
-          .eq('level', level)
-          .order('id', { ascending: true })
-          .range((page - 1) * 12, page * 12 - 1);
-
-        if (search) {
-          query = query.or(`word.ilike.%${search}%,meaning_en.ilike.%${search}%`);
-        }
-
-        const { data, error, count } = await query;
-
-        if (error) throw error;
-        setItems(data || []);
-        setTotal(count || 0);
+        const response = await vocabApi.list({
+          level,
+          page,
+          page_size: 12,
+          search: search || undefined,
+        });
+        setItems(response.items || []);
+        setTotal(response.total || 0);
       } catch (err) {
         toast.error('Failed to load vocabulary');
         console.error(err);

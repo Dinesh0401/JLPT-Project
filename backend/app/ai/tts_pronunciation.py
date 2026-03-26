@@ -1,5 +1,6 @@
 """TTS using gTTS and pronunciation scoring."""
-import os, uuid, re
+import os
+import uuid
 from typing import Optional
 from app.config import get_settings
 settings = get_settings()
@@ -7,6 +8,9 @@ AUDIO_DIR = "audio_storage"
 
 
 async def synthesize_japanese_tts(text: str, slow: bool = False) -> Optional[str]:
+    if not text or not text.strip():
+        print("TTS error: No text to speak")
+        return None
     try:
         from gtts import gTTS
         os.makedirs(AUDIO_DIR, exist_ok=True)

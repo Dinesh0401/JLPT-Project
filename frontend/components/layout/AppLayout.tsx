@@ -1,65 +1,77 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { useRouter, usePathname } from 'next/navigation';
+import { useRouter } from 'next/router';
+
 import { useAuthStore } from '@/hooks/useAuthStore';
-import clsx from 'clsx';
 
 const NAV_ITEMS = [
-  { href: '/dashboard',     label: 'Dashboard',     icon: '⊞' },
-  { href: '/vocabulary',    label: 'Vocabulary',    icon: '漢' },
-  { href: '/grammar',       label: 'Grammar',       icon: '文' },
-  { href: '/exam',          label: 'JLPT Exam',     icon: '📝' },
-  { href: '/conversation',  label: 'Conversation',  icon: '🎙' },
+  { href: '/dashboard', label: 'Dashboard', icon: '◫' },
+  { href: '/learning-path', label: 'Learning Path', icon: '🗺' },
+  { href: '/learn/hiragana', label: 'Hiragana', icon: 'あ' },
+  { href: '/learn/katakana', label: 'Katakana', icon: 'ア' },
+  { href: '/learn/kanji', label: 'Kanji', icon: '日' },
+  { href: '/vocabulary', label: 'Vocabulary', icon: '語' },
+  { href: '/jlpt/n5/grammar', label: 'N5 Grammar', icon: '文' },
+  { href: '/exam/previous-papers', label: 'Previous Papers', icon: '📝' },
+  { href: '/practice-tests', label: 'Practice Tests', icon: '⏱' },
+  { href: '/conversation', label: 'Conversation', icon: '🎙' },
   { href: '/pronunciation', label: 'Pronunciation', icon: '🔊' },
+  { href: '/admin', label: 'Admin', icon: '🛠' },
 ];
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
   const router = useRouter();
-  const { user, isAuthenticated, hydrate, logout } = useAuthStore();
+  const pathname = router.pathname;
+  const { user, isAuthenticated, loading, hydrate, logout } = useAuthStore();
+  const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
     hydrate();
   }, [hydrate]);
 
   useEffect(() => {
-    if (!isAuthenticated) {
+    if (!loading && !isAuthenticated) {
       router.push('/login');
     }
-  }, [isAuthenticated, router]);
+  }, [isAuthenticated, loading, router]);
 
-  if (!isAuthenticated) return null;
+  if (loading || !isAuthenticated) return null;
 
   return (
     <div className="flex min-h-screen" style={{ position: 'relative', zIndex: 1 }}>
-      {/* SIDEBAR */}
+      <button
+        onClick={() => setMobileOpen((value) => !value)}
+        style={{ position: 'fixed', top: 16, left: 16, zIndex: 120, display: 'none', background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--text)', borderRadius: 12, padding: '10px 12px' }}
+        className="mobile-nav-toggle"
+      >
+        ☰
+      </button>
+
       <aside
         style={{
-          width: 220,
+          width: 240,
           background: 'var(--surface)',
           borderRight: '1px solid var(--border)',
           display: 'flex',
           flexDirection: 'column',
           position: 'fixed',
           top: 0,
-          left: 0,
+          left: mobileOpen ? 0 : 0,
           bottom: 0,
           zIndex: 100,
+          overflowY: 'auto',
         }}
+        className={mobileOpen ? 'mobile-open' : 'mobile-closed'}
       >
-        {/* Logo */}
         <div style={{ padding: '24px 20px', borderBottom: '1px solid var(--border)' }}>
-          <div style={{ fontFamily: 'Noto Serif JP, serif', fontSize: 28, color: 'var(--accent)', lineHeight: 1 }}>
-            日本語
-          </div>
+          <div style={{ fontFamily: 'Noto Serif JP, serif', fontSize: 28, color: 'var(--accent)', lineHeight: 1 }}>日本語</div>
           <div style={{ fontFamily: 'Space Mono, monospace', fontSize: 8, color: 'var(--muted)', letterSpacing: 3, textTransform: 'uppercase', marginTop: 4 }}>
-            AI Learning Platform
+            Student LMS
           </div>
         </div>
 
-        {/* Nav */}
         <nav style={{ flex: 1, padding: '16px 0' }}>
           {NAV_ITEMS.map((item) => {
             const active = pathname === item.href || pathname.startsWith(item.href + '/');
@@ -67,6 +79,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
               <Link
                 key={item.href}
                 href={item.href}
+                onClick={() => setMobileOpen(false)}
                 style={{
                   display: 'flex',
                   alignItems: 'center',
@@ -88,44 +101,36 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           })}
         </nav>
 
-        {/* User footer */}
         <div style={{ padding: '16px 20px', borderTop: '1px solid var(--border)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 12 }}>
-            <div
-              style={{
-                width: 32, height: 32, borderRadius: '50%',
-                background: 'linear-gradient(135deg, var(--accent), var(--accent2))',
-                display: 'flex', alignItems: 'center', justifyContent: 'center',
-                fontSize: 13, fontWeight: 700,
-              }}
-            >
+            <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'linear-gradient(135deg, var(--accent), var(--accent2))', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 13, fontWeight: 700 }}>
               {user?.name?.[0]?.toUpperCase() || '田'}
             </div>
             <div>
-              <div style={{ fontSize: 12, fontWeight: 600 }}>{user?.name || 'User'}</div>
-              <div style={{ fontSize: 10, color: 'var(--accent2)', fontFamily: 'Space Mono, monospace' }}>
-                JLPT {user?.jlpt_level || 'N5'}
-              </div>
+              <div style={{ fontSize: 12, fontWeight: 600 }}>{user?.name || 'Student'}</div>
+              <div style={{ fontSize: 10, color: 'var(--accent2)', fontFamily: 'Space Mono, monospace' }}>JLPT {user?.jlpt_level || 'N5'}</div>
             </div>
           </div>
           <button
             onClick={() => { logout(); router.push('/login'); }}
-            style={{
-              width: '100%', padding: '7px', borderRadius: 7,
-              border: '1px solid var(--border)', background: 'transparent',
-              color: 'var(--muted)', fontSize: 11, fontFamily: 'Syne, sans-serif',
-              fontWeight: 600, cursor: 'pointer', transition: 'all 0.2s',
-            }}
+            style={{ width: '100%', padding: '8px', borderRadius: 8, border: '1px solid var(--border)', background: 'transparent', color: 'var(--muted)', fontSize: 11, fontFamily: 'Syne, sans-serif', fontWeight: 600, cursor: 'pointer' }}
           >
             Logout
           </button>
         </div>
       </aside>
 
-      {/* MAIN */}
-      <main style={{ marginLeft: 220, flex: 1, minHeight: '100vh' }}>
+      <main style={{ marginLeft: 240, flex: 1, minHeight: '100vh' }} className="app-main">
         {children}
       </main>
+      <style jsx global>{`
+        @media (max-width: 960px) {
+          .mobile-nav-toggle { display: block !important; }
+          .mobile-closed { transform: translateX(-100%); transition: transform 0.2s ease; }
+          .mobile-open { transform: translateX(0); transition: transform 0.2s ease; }
+          .app-main { margin-left: 0 !important; padding-top: 64px; }
+        }
+      `}</style>
     </div>
   );
 }

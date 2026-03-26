@@ -172,3 +172,109 @@ export interface UserProgress {
   streak_days: number;
   last_activity?: string;
 }
+
+export interface LearningPathModule {
+  slug: string;
+  name: string;
+  description: string;
+  estimated_minutes: number;
+  status: 'not_started' | 'in_progress' | 'completed';
+  progress_percent: number;
+  score: number;
+}
+
+export interface LearningPathOverview {
+  modules: LearningPathModule[];
+  completed_modules: number;
+  progress_percent: number;
+  next_lesson_slug?: string;
+  next_lesson_title?: string;
+}
+
+export interface StudentProgressRow {
+  id: number;
+  user_id: number;
+  module_name: string;
+  lesson_id: string;
+  status: 'not_started' | 'in_progress' | 'completed';
+  score: number;
+  last_accessed: string;
+}
+
+export interface CharacterLessonItem {
+  character?: string;
+  kanji?: string;
+  romaji?: string;
+  meaning: string;
+  example?: string;
+  mnemonic?: string;
+  onyomi?: string;
+  kunyomi?: string;
+  examples?: Array<{ word: string; meaning: string }>;
+  image?: string;
+  title?: string;
+  memory_hint?: string;
+  animation_caption?: string;
+  youtube_id?: string;
+}
+
+export interface CharacterModuleData {
+  title: string;
+  subtitle: string;
+  items: CharacterLessonItem[];
+  quiz_modes: string[];
+}
+
+export interface GrammarLesson {
+  id: number;
+  lesson_number: number;
+  pattern: string;
+  meaning: string;
+  example: string;
+  explanation: string;
+  exercises: Array<{ prompt: string; answer: string }>;
+}
+
+export interface DashboardSummary {
+  progress_percent: number;
+  completed_lessons: string[];
+  vocabulary_mastery: number;
+  practice_scores: Array<{ type?: string; score: number; date: string }>;
+  recommended_next_lesson?: string;
+  weekly_study_minutes: number;
+  accuracy_history: Array<{ date: string; score: number }>;
+  points: number;
+  badges: string[];
+  streak_days: number;
+  leaderboard: Array<{ name: string; points: number }>;
+}
+
+export interface ExamPaperItem {
+  id: number;
+  year: number;
+  jlpt_level: string;
+  section: string;
+  question: string;
+  options: Record<string, string>;
+  correct_answer: string;
+  explanation?: string;
+}
+
+export interface PracticeTest {
+  attempt_id: number;
+  jlpt_level: string;
+  section: string;
+  questions: Array<{
+    id: number;
+    question: string;
+    options: Record<string, string>;
+    type: string;
+  }>;
+}
+
+export interface AdminOverview {
+  materials_count: number;
+  students_count: number;
+  exam_papers_count: number;
+  recent_progress: StudentProgressRow[];
+}

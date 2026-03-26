@@ -1,92 +1,110 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
+
 import AppLayout from '@/components/layout/AppLayout';
 import { useAuthStore } from '@/hooks/useAuthStore';
+import { lmsApi } from '@/services/lms';
+import type { DashboardSummary } from '@/types';
 
 export default function DashboardPage() {
   const { user, isAuthenticated, loading } = useAuthStore();
   const router = useRouter();
+  const [summary, setSummary] = useState<DashboardSummary | null>(null);
 
   useEffect(() => {
-    // Redirect to login if not authenticated
     if (!loading && !isAuthenticated) {
       router.push('/login');
+      return;
+    }
+    if (isAuthenticated) {
+      lmsApi.getDashboardSummary().then(setSummary).catch(() => undefined);
     }
   }, [isAuthenticated, loading, router]);
 
-  if (loading) {
-    return (
-      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-        <div style={{ textAlign: 'center' }}>
-          <div style={{ fontSize: 40, marginBottom: 16 }}>日本語</div>
-          <div style={{ color: 'var(--muted)' }}>Loading...</div>
-        </div>
-      </div>
-    );
-  }
-
+  if (loading) return null;
   if (!user) return null;
-
-  const hour = new Date().getHours();
-  const greeting = hour < 12 ? 'おはようございます！Good Morning' : hour < 18 ? 'こんにちは！Good Afternoon' : 'こんばんは！Good Evening';
 
   return (
     <AppLayout>
-      {/* Topbar */}
-      <div style={{ padding: '20px 32px', borderBottom: '1px solid var(--border)', background: 'var(--surface)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <div style={{ fontSize: 20, fontWeight: 800 }}>{greeting} 👋</div>
-        <div style={{ fontSize: 13, color: 'var(--muted)', fontFamily: 'Space Mono, monospace' }}>
-          Level: <span style={{ color: 'var(--accent)', fontWeight: 700 }}>{user?.jlpt_level}</span>
-        </div>
+      <div style={{ padding: '24px 28px', borderBottom: '1px solid var(--border)', background: 'var(--surface)' }}>
+        <div style={{ fontSize: 24, fontWeight: 800 }}>Student Dashboard</div>
+        <div style={{ color: 'var(--muted)', marginTop: 6 }}>Structured Japanese learning path with practice, AI support, and progress analytics.</div>
       </div>
 
-      <div style={{ padding: 32 }}>
-        {/* Welcome Card */}
-        <div style={{ background: 'linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%)', borderRadius: 16, padding: 40, marginBottom: 32, textAlign: 'center' }}>
-          <div style={{ fontSize: 48, fontFamily: 'Noto Serif JP, serif', marginBottom: 16 }}>日本語</div>
-          <h1 style={{ fontSize: 32, fontWeight: 800, marginBottom: 8 }}>Welcome, {user.name}!</h1>
-          <p style={{ fontSize: 16, opacity: 0.9 }}>Your Japanese learning journey starts here 🎌</p>
+      <div style={{ padding: 28, display: 'grid', gap: 24 }}>
+        <div style={{ background: 'linear-gradient(135deg, rgba(232,64,64,0.18), rgba(245,166,35,0.16))', border: '1px solid rgba(245,166,35,0.15)', borderRadius: 24, padding: 28 }}>
+          <div style={{ fontFamily: 'Noto Serif JP, serif', fontSize: 44, marginBottom: 8 }}>日本語 LMS</div>
+          <div style={{ fontSize: 28, fontWeight: 800, marginBottom: 8 }}>Welcome back, {user.name}</div>
+          <div style={{ color: 'var(--muted)', maxWidth: 760 }}>
+            Continue the guided path from basics to JLPT N5 practice. Your existing vocabulary, grammar, conversation, and pronunciation tools now sit inside a student-first LMS flow.
+          </div>
         </div>
 
-        {/* User Info */}
-        <div style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 16, padding: 32, marginBottom: 24 }}>
-          <h2 style={{ fontSize: 20, fontWeight: 800, marginBottom: 20, display: 'flex', alignItems: 'center', gap: 12 }}>
-            <span>👤</span> Your Profile
-          </h2>
-          <div style={{ display: 'grid', gap: 16 }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', padding: '12px 0', borderBottom: '1px solid var(--border)' }}>
-              <span style={{ color: 'var(--muted)', fontSize: 14 }}>Name:</span>
-              <span style={{ fontSize: 14, fontWeight: 600 }}>{user.name}</span>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 16 }}>
+          {[
+            { label: 'Overall Progress', value: `${summary?.progress_percent ?? 0}%`, tone: 'var(--accent)' },
+            { label: 'Points', value: String(summary?.points ?? 0), tone: 'var(--accent2)' },
+            { label: 'Streak', value: `${summary?.streak_days ?? 0} days`, tone: 'var(--success)' },
+            { label: 'Vocab Mastery', value: `${summary?.vocabulary_mastery ?? 0}%`, tone: 'var(--accent3)' },
+          ].map((card) => (
+            <div key={card.label} style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 18, padding: 20 }}>
+              <div style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: 2, color: 'var(--muted)', marginBottom: 10 }}>{card.label}</div>
+              <div style={{ fontSize: 28, fontWeight: 800, color: card.tone }}>{card.value}</div>
             </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', padding: '12px 0', borderBottom: '1px solid var(--border)' }}>
-              <span style={{ color: 'var(--muted)', fontSize: 14 }}>Email:</span>
-              <span style={{ fontSize: 14, fontWeight: 600 }}>{user.email}</span>
-            </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', padding: '12px 0' }}>
-              <span style={{ color: 'var(--muted)', fontSize: 14 }}>JLPT Level:</span>
-              <span style={{ fontSize: 16, fontWeight: 700, color: 'var(--accent)', fontFamily: 'Space Mono, monospace' }}>{user.jlpt_level}</span>
+          ))}
+        </div>
+
+        <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 0.8fr', gap: 20 }}>
+          <div style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 20, padding: 22 }}>
+            <div style={{ fontSize: 18, fontWeight: 800, marginBottom: 10 }}>Recommended Next Lesson</div>
+            <div style={{ fontSize: 28, fontFamily: 'Noto Serif JP, serif', marginBottom: 8 }}>{summary?.recommended_next_lesson || 'Start the learning path'}</div>
+            <div style={{ color: 'var(--muted)', marginBottom: 16 }}>Use the guided curriculum to complete scripts, N5 grammar, listening, and speaking in order.</div>
+            <button onClick={() => router.push('/learning-path')} style={{ padding: '12px 18px', borderRadius: 12, border: 'none', background: 'var(--accent)', color: 'white', fontWeight: 700, cursor: 'pointer' }}>Open Learning Path</button>
+          </div>
+
+          <div style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 20, padding: 22 }}>
+            <div style={{ fontSize: 18, fontWeight: 800, marginBottom: 14 }}>Badges</div>
+            <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+              {(summary?.badges?.length ? summary.badges : ['First Login', 'Practice Starter']).map((badge) => (
+                <div key={badge} style={{ padding: '10px 14px', borderRadius: 999, border: '1px solid rgba(245,166,35,0.25)', background: 'rgba(245,166,35,0.08)' }}>
+                  {badge}
+                </div>
+              ))}
             </div>
           </div>
         </div>
 
-        {/* Quick nav */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: 16 }}>
-          {[
-            { href: '/vocabulary', icon: '漢', title: 'Vocabulary', desc: 'Study JLPT words', color: 'var(--accent)' },
-            { href: '/grammar', icon: '文', title: 'Grammar', desc: 'Learn grammar rules', color: 'var(--accent2)' },
-            { href: '/exam', icon: '📝', title: 'JLPT Exam', desc: 'Practice test mode', color: 'var(--accent3)' },
-            { href: '/pronunciation', icon: '🔊', title: 'Pronunciation', desc: 'Perfect your accent', color: '#2ecc71' },
-          ].map(c => (
-            <button key={c.href} onClick={() => router.push(c.href)}
-              style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 12, padding: '24px 20px', cursor: 'pointer', textAlign: 'left', transition: 'all 0.2s' }}
-              onMouseEnter={e => { (e.currentTarget as HTMLButtonElement).style.borderColor = c.color; (e.currentTarget as HTMLButtonElement).style.transform = 'translateY(-2px)'; }}
-              onMouseLeave={e => { (e.currentTarget as HTMLButtonElement).style.borderColor = 'var(--border)'; (e.currentTarget as HTMLButtonElement).style.transform = 'none'; }}
-            >
-              <div style={{ fontSize: 28, marginBottom: 12 }}>{c.icon}</div>
-              <div style={{ fontSize: 15, fontWeight: 800, color: 'var(--text)', marginBottom: 4 }}>{c.title}</div>
-              <div style={{ fontSize: 12, color: 'var(--muted)' }}>{c.desc}</div>
-            </button>
-          ))}
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 20 }}>
+          <div style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 20, padding: 22 }}>
+            <div style={{ fontSize: 18, fontWeight: 800, marginBottom: 14 }}>Weekly Study Time</div>
+            <div style={{ display: 'grid', gap: 12 }}>
+              {['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((day, index) => {
+                const value = Math.max(20, (summary?.weekly_study_minutes ?? 140) / 7 + index * 6);
+                return (
+                  <div key={day} style={{ display: 'grid', gridTemplateColumns: '48px 1fr 44px', gap: 10, alignItems: 'center' }}>
+                    <div style={{ color: 'var(--muted)' }}>{day}</div>
+                    <div style={{ height: 10, borderRadius: 999, background: 'var(--surface2)', overflow: 'hidden' }}>
+                      <div style={{ width: `${Math.min(100, value)}%`, height: '100%', background: 'linear-gradient(90deg, var(--accent), var(--accent2))' }} />
+                    </div>
+                    <div style={{ fontFamily: 'Space Mono, monospace', color: 'var(--muted)' }}>{Math.round(value)}m</div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 20, padding: 22 }}>
+            <div style={{ fontSize: 18, fontWeight: 800, marginBottom: 14 }}>Leaderboard</div>
+            <div style={{ display: 'grid', gap: 10 }}>
+              {(summary?.leaderboard || []).map((row, index) => (
+                <div key={`${row.name}-${index}`} style={{ display: 'grid', gridTemplateColumns: '28px 1fr 80px', gap: 10, alignItems: 'center', padding: '10px 12px', borderRadius: 14, background: 'var(--surface2)' }}>
+                  <div style={{ color: 'var(--accent2)', fontWeight: 800 }}>#{index + 1}</div>
+                  <div>{row.name}</div>
+                  <div style={{ textAlign: 'right', fontFamily: 'Space Mono, monospace' }}>{row.points}</div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </AppLayout>

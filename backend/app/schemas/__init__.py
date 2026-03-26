@@ -205,3 +205,120 @@ class ProgressOut(BaseModel):
     last_activity: Optional[datetime]
 
     model_config = {"from_attributes": True}
+
+
+class LearningPathModuleOut(BaseModel):
+    slug: str
+    name: str
+    description: str
+    estimated_minutes: int
+    status: str
+    progress_percent: float
+    score: float
+
+
+class LearningPathOverviewResponse(BaseModel):
+    modules: List[LearningPathModuleOut]
+    completed_modules: int
+    progress_percent: float
+    next_lesson_slug: Optional[str]
+    next_lesson_title: Optional[str]
+
+
+class StudentProgressOut(BaseModel):
+    id: int
+    user_id: int
+    module_name: str
+    lesson_id: str
+    status: str
+    score: float
+    last_accessed: datetime
+
+    model_config = {"from_attributes": True}
+
+
+class StudentProgressUpdate(BaseModel):
+    module_name: str
+    lesson_id: str
+    status: str
+    score: float = 0.0
+
+
+class CharacterModuleResponse(BaseModel):
+    title: str
+    subtitle: str
+    items: List[dict]
+    quiz_modes: List[str]
+
+
+class VisualMemoryResponse(BaseModel):
+    items: List[dict]
+
+
+class GrammarLessonResponse(BaseModel):
+    id: int
+    lesson_number: int
+    pattern: str
+    meaning: str
+    example: str
+    explanation: str
+    exercises: List[dict]
+
+
+class ExamPaperResponse(BaseModel):
+    id: int
+    year: int
+    jlpt_level: str
+    section: str
+    question: str
+    options: dict
+    correct_answer: str
+    explanation: Optional[str]
+
+
+class ExamPaperAttemptRequest(BaseModel):
+    paper_ids: List[int]
+    answers: List[dict]
+
+
+class PracticeTestGenerateRequest(BaseModel):
+    jlpt_level: str = "N5"
+    number_of_questions: int = 10
+    section: str = "mixed"
+
+
+class PracticeAnswerIn(BaseModel):
+    question_id: int
+    selected_answer: str
+
+
+class PracticeTestSubmitRequest(BaseModel):
+    answers: List[PracticeAnswerIn]
+
+
+class PracticeTestOut(BaseModel):
+    attempt_id: int
+    jlpt_level: str
+    section: str
+    questions: List[dict]
+
+
+class DashboardSummaryResponse(BaseModel):
+    progress_percent: float
+    completed_lessons: List[str]
+    vocabulary_mastery: float
+    practice_scores: List[Any]
+    recommended_next_lesson: Optional[str]
+    weekly_study_minutes: int
+    accuracy_history: List[Any]
+    points: int
+    badges: List[str]
+    streak_days: int
+    leaderboard: List[dict]
+
+
+class AdminOverviewResponse(BaseModel):
+    materials_count: int
+    students_count: int
+    exam_papers_count: int
+    recent_progress: List[StudentProgressOut]

@@ -1,48 +1,145 @@
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect, useCallback } from 'react';
 import AppLayout from '@/components/layout/AppLayout';
 import { conversationApi } from '@/services/api';
 import { useAuthStore } from '@/hooks/useAuthStore';
 import { useRecorder } from '@/hooks/useRecorder';
-import type { ChatMessage, JLPTLevel } from '@/types';
+import type { ChatMessage } from '@/types';
 import toast from 'react-hot-toast';
+import axios from 'axios';
 
 const TOPICS = [
   { id: 'restaurant', label: '🍜 Restaurant', keywords: 'restaurant order food' },
-  { id: 'shopping',   label: '🛒 Shopping',   keywords: 'shopping buy clothes price' },
-  { id: 'travel',     label: '✈️ Travel',      keywords: 'travel Tokyo station map' },
-  { id: 'work',       label: '💼 Work',        keywords: 'work office meeting boss' },
+  { id: 'shopping', label: '🛒 Shopping', keywords: 'shopping buy clothes price' },
+  { id: 'travel', label: '✈️ Travel', keywords: 'travel Tokyo station map' },
+  { id: 'work', label: '💼 Work', keywords: 'work office meeting boss' },
 ];
 
 let msgIdCounter = 0;
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
 
 export default function ConversationPage() {
   const { user } = useAuthStore();
   const [messages, setMessages] = useState<ChatMessage[]>([{
-    id: 'init', type: 'ai',
-    jp: 'こんにちは！今日は何を練習しますか？(Konnichiwa! Kyō wa nani wo renshū shimasu ka?)',
+    id: 'init',
+    type: 'ai',
+    jp: 'こんにちは！今日は何を練習しますか？(Konnichiwa! Kyo wa nani wo renshu shimasu ka?)',
     en: 'Hello! What would you like to practice today?',
     tanglish: 'Vanakkam! Indha naal enna practice pannalaam?',
-    text: '', timestamp: new Date(),
+    text: '',
+    timestamp: new Date(),
   }]);
   const [input, setInput] = useState('');
   const [mode, setMode] = useState<'text' | 'speech' | 'keyword'>('text');
   const [loading, setLoading] = useState(false);
-  const { isRecording, audioBlob, startRecording, stopRecording, reset: resetRec } = useRecorder();
+  const {
+    isRecording,
+    audioBlob,
+    error: recorderError,
+    startRecording,
+    stopRecording,
+    reset: resetRec,
+  } = useRecorder();
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const history = useRef<{ role: string; content: string }[]>([]);
-
-  useEffect(() => { messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [messages]);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => {
-    if (audioBlob && !isRecording) {
-      handleSpeechSend();
+    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+  }, [messages]);
+
+  useEffect(() => () => {
+    audioRef.current?.pause();
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
     }
-  }, [audioBlob, isRecording]);
+  }, []);
+
+  useEffect(() => {
+    if (recorderError) {
+      toast.error(recorderError);
+    }
+  }, [recorderError]);
 
   const addMsg = (msg: Omit<ChatMessage, 'id'>) => {
     const id = String(++msgIdCounter);
-    setMessages(prev => [...prev, { ...msg, id }]);
+    setMessages((prev) => [...prev, { ...msg, id }]);
   };
+
+  const resolveAudioUrl = (audioUrl?: string) => {
+    if (!audioUrl) return null;
+    if (/^https?:\/\//i.test(audioUrl)) return audioUrl;
+    return `${API_URL}${audioUrl.startsWith('/') ? audioUrl : `/${audioUrl}`}`;
+  };
+
+  const speakFallback = (text: string) => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window) || !text.trim()) return false;
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'ja-JP';
+    utterance.rate = 0.95;
+    window.speechSynthesis.speak(utterance);
+    return true;
+  };
+
+  const playResponseAudio = async (audioUrl: string | undefined, text: string) => {
+    const resolvedUrl = resolveAudioUrl(audioUrl);
+
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current = null;
+    }
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+    }
+
+    if (resolvedUrl) {
+      try {
+        const audio = new Audio(resolvedUrl);
+        audioRef.current = audio;
+        await audio.play();
+        return;
+      } catch (err) {
+        console.error('Audio playback error:', err);
+      }
+    }
+
+    if (!speakFallback(text)) {
+      toast.error('Voice playback is unavailable right now');
+    }
+  };
+
+  const handleSpeechSend = useCallback(async () => {
+    if (!audioBlob) return;
+    setLoading(true);
+    try {
+      const res = await conversationApi.speech(audioBlob, user?.jlpt_level || 'N4');
+      addMsg({
+        type: 'ai',
+        text: '',
+        jp: res.jp,
+        en: res.en,
+        tanglish: res.tanglish,
+        audio_url: res.audio_url,
+        timestamp: new Date(),
+      });
+      await playResponseAudio(res.audio_url, res.jp);
+    } catch (error) {
+      console.error('Speech processing error:', error);
+      const detail = axios.isAxiosError(error)
+        ? error.response?.data?.detail || error.message
+        : 'Speech processing failed.';
+      toast.error(typeof detail === 'string' ? detail : 'Speech processing failed.');
+    } finally {
+      setLoading(false);
+      resetRec();
+    }
+  }, [audioBlob, user?.jlpt_level, resetRec]);
+
+  useEffect(() => {
+    if (audioBlob && !isRecording) {
+      void handleSpeechSend();
+    }
+  }, [audioBlob, isRecording, handleSpeechSend]);
 
   const sendMessage = async (text?: string) => {
     const userText = text || input.trim();
@@ -56,42 +153,40 @@ export default function ConversationPage() {
     try {
       let res;
       if (mode === 'keyword') {
-        // Backend not available - use placeholder
-        res = {
-          jp: 'バックエンドが必要です。(Backend ga hitsuyō desu.)',
-          en: 'This feature requires the AI backend to be running.',
-          tanglish: 'Indha feature-ku AI backend odaranum.',
-        };
+        res = await conversationApi.keyword({ keywords: userText, level: user?.jlpt_level || 'N4' });
       } else {
-        // Backend not available - use placeholder
-        res = {
-          jp: 'AIバックエンドが必要です。(AI backend ga hitsuyō desu.)',
-          en: 'AI conversation requires the backend server to be running.',
-          tanglish: 'AI conversation-ku backend server run aaganum.',
-        };
+        res = await conversationApi.text({
+          text: userText,
+          level: user?.jlpt_level || 'N4',
+          history: history.current,
+        });
       }
-      addMsg({ type: 'ai', text: '', jp: res.jp, en: res.en, tanglish: res.tanglish, audio_url: res.audio_url, vocab_highlights: res.vocab_highlights, timestamp: new Date() });
+      addMsg({
+        type: 'ai',
+        text: '',
+        jp: res.jp,
+        en: res.en,
+        tanglish: res.tanglish,
+        audio_url: res.audio_url,
+        vocab_highlights: res.vocab_highlights,
+        timestamp: new Date(),
+      });
       history.current.push({ role: 'assistant', content: res.jp });
-      if (res.audio_url) new Audio(res.audio_url).play().catch(() => {});
-    } catch (e: any) {
+      await playResponseAudio(res.audio_url, res.jp);
+    } catch (err) {
+      console.error('Conversation error:', err);
       toast.error('AI is thinking... try again in a moment');
     } finally {
       setLoading(false);
     }
   };
 
-  const handleSpeechSend = async () => {
-    if (!audioBlob) return;
-    setLoading(true);
-    try {
-      const res = await conversationApi.speech(audioBlob, user?.jlpt_level || 'N4');
-      addMsg({ type: 'ai', text: '', jp: res.jp, en: res.en, tanglish: res.tanglish, audio_url: res.audio_url, timestamp: new Date() });
-      if (res.audio_url) new Audio(res.audio_url).play().catch(() => {});
-    } catch { toast.error('Speech processing failed — check your mic and OpenAI key'); }
-    finally { setLoading(false); resetRec(); }
-  };
-
   const handleMic = async () => {
+    if (mode !== 'speech') {
+      toast.error('Switch to Speech mode to use the microphone.');
+      return;
+    }
+
     if (isRecording) stopRecording();
     else await startRecording();
   };
@@ -107,14 +202,13 @@ export default function ConversationPage() {
       </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 340px', gap: 20, padding: 20, height: 'calc(100vh - 73px)' }}>
-        {/* Chat panel */}
         <div style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 16, display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
-          {/* Messages */}
           <div style={{ flex: 1, overflowY: 'auto', padding: 20, display: 'flex', flexDirection: 'column', gap: 16 }}>
-            {messages.map(msg => (
+            {messages.map((msg) => (
               <div key={msg.id} style={{ maxWidth: '80%', alignSelf: msg.type === 'user' ? 'flex-end' : 'flex-start' }}>
                 <div style={{
-                  padding: '12px 16px', borderRadius: 14,
+                  padding: '12px 16px',
+                  borderRadius: 14,
                   background: msg.type === 'user' ? 'var(--accent)' : 'var(--surface2)',
                   border: msg.type === 'ai' ? '1px solid var(--border)' : 'none',
                   borderBottomRightRadius: msg.type === 'user' ? 4 : 14,
@@ -128,8 +222,10 @@ export default function ConversationPage() {
                       {msg.en && <div style={{ fontSize: 13, color: 'var(--muted)', marginBottom: 3 }}>{msg.en}</div>}
                       {msg.tanglish && <div style={{ fontSize: 11, color: 'var(--accent3)', fontFamily: 'Space Mono, monospace' }}>🇮🇳 {msg.tanglish}</div>}
                       {msg.audio_url && (
-                        <button onClick={() => new Audio(msg.audio_url!).play().catch(() => {})}
-                          style={{ marginTop: 8, fontSize: 11, color: 'var(--muted)', background: 'none', border: '1px solid var(--border)', borderRadius: 6, padding: '4px 10px', cursor: 'pointer', fontFamily: 'Syne, sans-serif' }}>
+                        <button
+                          onClick={() => { void playResponseAudio(msg.audio_url, msg.jp || msg.text); }}
+                          style={{ marginTop: 8, fontSize: 11, color: 'var(--muted)', background: 'none', border: '1px solid var(--border)', borderRadius: 6, padding: '4px 10px', cursor: 'pointer', fontFamily: 'Syne, sans-serif' }}
+                        >
                           🔊 Play
                         </button>
                       )}
@@ -148,12 +244,14 @@ export default function ConversationPage() {
             <div ref={messagesEndRef} />
           </div>
 
-          {/* Input */}
           <div style={{ padding: '14px 16px', borderTop: '1px solid var(--border)' }}>
             <div style={{ display: 'flex', gap: 8, marginBottom: 10 }}>
-              {(['text', 'speech', 'keyword'] as const).map(m => (
-                <button key={m} onClick={() => setMode(m)}
-                  style={{ padding: '5px 12px', borderRadius: 100, fontSize: 11, fontWeight: 700, cursor: 'pointer', border: '1px solid', borderColor: mode === m ? 'var(--accent)' : 'var(--border)', background: mode === m ? 'var(--accent)' : 'transparent', color: mode === m ? 'white' : 'var(--muted)', fontFamily: 'Syne, sans-serif', transition: 'all 0.2s' }}>
+              {(['text', 'speech', 'keyword'] as const).map((m) => (
+                <button
+                  key={m}
+                  onClick={() => setMode(m)}
+                  style={{ padding: '5px 12px', borderRadius: 100, fontSize: 11, fontWeight: 700, cursor: 'pointer', border: '1px solid', borderColor: mode === m ? 'var(--accent)' : 'var(--border)', background: mode === m ? 'var(--accent)' : 'transparent', color: mode === m ? 'white' : 'var(--muted)', fontFamily: 'Syne, sans-serif', transition: 'all 0.2s' }}
+                >
                   {m === 'text' ? '✏️ Text' : m === 'speech' ? '🎙 Speech' : '🏷 Keywords'}
                 </button>
               ))}
@@ -161,34 +259,54 @@ export default function ConversationPage() {
             <div style={{ display: 'flex', gap: 10 }}>
               <input
                 value={input}
-                onChange={e => setInput(e.target.value)}
-                onKeyDown={e => e.key === 'Enter' && sendMessage()}
+                onChange={(e) => setInput(e.target.value)}
+                onKeyDown={(e) => e.key === 'Enter' && sendMessage()}
                 placeholder={mode === 'keyword' ? 'Type keywords: restaurant food order...' : mode === 'speech' ? 'Press mic to speak...' : 'Type in English or Japanese...'}
                 style={{ flex: 1, background: 'var(--surface2)', border: '1px solid var(--border)', borderRadius: 9, padding: '11px 14px', color: 'var(--text)', fontFamily: 'Syne, sans-serif', fontSize: 14, outline: 'none' }}
               />
-              <button onClick={handleMic}
-                style={{ width: 44, height: 44, borderRadius: '50%', border: isRecording ? 'none' : '1px solid var(--border)', background: isRecording ? 'var(--accent)' : 'var(--surface2)', color: 'var(--text)', fontSize: 18, cursor: 'pointer', transition: 'all 0.2s', animation: isRecording ? 'pulse 1s infinite' : 'none' }}>
+              <button
+                onClick={handleMic}
+                disabled={loading}
+                title={mode === 'speech' ? 'Record speech' : 'Switch to Speech mode first'}
+                style={{ width: 44, height: 44, borderRadius: '50%', border: isRecording ? 'none' : '1px solid var(--border)', background: isRecording ? 'var(--accent)' : mode === 'speech' ? 'var(--surface2)' : 'rgba(255,255,255,0.05)', color: 'var(--text)', fontSize: 18, cursor: mode === 'speech' ? 'pointer' : 'not-allowed', transition: 'all 0.2s', animation: isRecording ? 'pulse 1s infinite' : 'none', opacity: mode === 'speech' ? 1 : 0.45 }}
+              >
                 {isRecording ? '⏹' : '🎙'}
               </button>
-              <button onClick={() => sendMessage()}
-                style={{ padding: '11px 20px', borderRadius: 9, border: 'none', background: 'var(--accent)', color: 'white', fontWeight: 700, fontFamily: 'Syne, sans-serif', cursor: 'pointer' }}>
+              <button
+                onClick={() => sendMessage()}
+                style={{ padding: '11px 20px', borderRadius: 9, border: 'none', background: 'var(--accent)', color: 'white', fontWeight: 700, fontFamily: 'Syne, sans-serif', cursor: 'pointer' }}
+              >
                 送る
               </button>
             </div>
+            {mode === 'speech' && (
+              <div style={{ marginTop: 8, fontSize: 12, color: recorderError ? 'var(--accent)' : 'var(--muted)' }}>
+                {recorderError || (isRecording ? 'Recording from your microphone now.' : 'Speech mode sends your recording to the local API on port 8000.')}
+              </div>
+            )}
           </div>
         </div>
 
-        {/* Info panel */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 16, overflowY: 'auto' }}>
           <div style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 12, padding: 20 }}>
             <div style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: 2, color: 'var(--muted)', marginBottom: 12, fontFamily: 'Space Mono, monospace' }}>Suggested Topics</div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-              {TOPICS.map(t => (
-                <button key={t.id} onClick={() => sendMessage(t.keywords)}
+              {TOPICS.map((t) => (
+                <button
+                  key={t.id}
+                  onClick={() => sendMessage(t.keywords)}
                   style={{ padding: '6px 12px', borderRadius: 8, border: '1px solid var(--border)', background: 'transparent', color: 'var(--muted)', fontSize: 11, fontFamily: 'Syne, sans-serif', cursor: 'pointer', transition: 'all 0.2s' }}
-                  onMouseEnter={e => { (e.currentTarget as HTMLButtonElement).style.borderColor = 'var(--accent)'; (e.currentTarget as HTMLButtonElement).style.color = 'var(--accent)'; }}
-                  onMouseLeave={e => { (e.currentTarget as HTMLButtonElement).style.borderColor = 'var(--border)'; (e.currentTarget as HTMLButtonElement).style.color = 'var(--muted)'; }}
-                >{t.label}</button>
+                  onMouseEnter={(e) => {
+                    (e.currentTarget as HTMLButtonElement).style.borderColor = 'var(--accent)';
+                    (e.currentTarget as HTMLButtonElement).style.color = 'var(--accent)';
+                  }}
+                  onMouseLeave={(e) => {
+                    (e.currentTarget as HTMLButtonElement).style.borderColor = 'var(--border)';
+                    (e.currentTarget as HTMLButtonElement).style.color = 'var(--muted)';
+                  }}
+                >
+                  {t.label}
+                </button>
               ))}
             </div>
           </div>

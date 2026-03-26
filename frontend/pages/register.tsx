@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/router';
 import Link from 'next/link';
-import { supabase } from '@/lib/supabase';
+import { authApi } from '@/services/api';
 import { useAuthStore } from '@/hooks/useAuthStore';
 import toast from 'react-hot-toast';
 
@@ -21,67 +21,22 @@ export default function RegisterPage() {
     }
     setLoading(true);
     try {
-      // Sign up with Supabase
-      const { data: authData, error: authError } = await supabase.auth.signUp({
+      const authData = await authApi.register({
+        name: form.name,
         email: form.email,
         password: form.password,
-        options: {
-          data: {
-            name: form.name,
-            jlpt_level: form.jlpt_level,
-          },
-        },
+        jlpt_level: form.jlpt_level,
       });
 
-      if (authError) throw authError;
-      if (!authData.user) throw new Error('Registration failed');
+      localStorage.setItem('jp_token', authData.access_token);
 
-      // The user_profiles table will be auto-created by the database trigger
-      // Wait a moment for the trigger to complete
-      await new Promise(resolve => setTimeout(resolve, 500));
-
-      // Fetch user profile
-      const { data: profile, error: profileError } = await supabase
-        .from('user_profiles')
-        .select('*')
-        .eq('id', authData.user.id)
-        .single();
-
-      if (profileError) {
-        // If profile doesn't exist yet (trigger might be slow), create it manually
-        const { data: newProfile, error: createError } = await supabase
-          .from('user_profiles')
-          .insert({
-            id: authData.user.id,
-            name: form.name,
-            jlpt_level: form.jlpt_level,
-          })
-          .select()
-          .single();
-
-        if (createError) throw createError;
-
-        // Update auth store with new profile
-        setAuth({
-          id: authData.user.id,
-          email: authData.user.email || '',
-          name: newProfile.name,
-          jlpt_level: newProfile.jlpt_level,
-        });
-      } else {
-        // Update auth store with fetched profile
-        setAuth({
-          id: authData.user.id,
-          email: authData.user.email || '',
-          name: profile.name,
-          jlpt_level: profile.jlpt_level,
-        });
-      }
+      setAuth(authData.user);
 
       toast.success('アカウント作成完了！ Account created!');
       router.push('/dashboard');
-    } catch (err: any) {
-      toast.error(err?.message || 'Registration failed');
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : 'Registration failed';
+      toast.error(message);
     } finally {
       setLoading(false);
     }
@@ -110,7 +65,7 @@ export default function RegisterPage() {
             <div key={f.key} style={{ marginBottom: 16 }}>
               <label style={{ fontSize: 11, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase', letterSpacing: 1, display: 'block', marginBottom: 6, fontFamily: 'Space Mono, monospace' }}>{f.label}</label>
               <input
-                type={f.type} value={(form as any)[f.key]} required
+                type={f.type} value={form[f.key as keyof typeof form]} required
                 onChange={e => setForm(prev => ({ ...prev, [f.key]: e.target.value }))}
                 placeholder={f.placeholder}
                 style={{

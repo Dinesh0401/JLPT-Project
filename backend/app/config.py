@@ -5,8 +5,8 @@ from functools import lru_cache
 
 
 class Settings(BaseSettings):
-    # Database
-    database_url: str = "postgresql://jpuser:jppassword@localhost:5432/japanese_learning"
+    # Database (SQLite for local development)
+    database_url: str = "sqlite:///data/japanese_learning.db"
 
     # Security
     secret_key: str = "change-me-in-production"
@@ -16,6 +16,7 @@ class Settings(BaseSettings):
     # AI APIs
     openai_api_key: str = ""
     anthropic_api_key: str = ""
+    groq_api_key: str = ""
 
     # Audio storage
     audio_storage: str = "local"  # "local" or "s3"
