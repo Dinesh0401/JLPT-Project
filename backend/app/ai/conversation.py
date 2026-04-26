@@ -13,8 +13,8 @@ from app.config import get_settings
 
 settings = get_settings()
 
-OLLAMA_URL = "http://localhost:11434/api/generate"
-OLLAMA_MODEL = "qwen2.5:7b"
+OLLAMA_URL = f"{settings.ollama_url.rstrip('/')}/api/generate"
+OLLAMA_MODEL = settings.ollama_model_large
 
 
 def _clean_json(raw: str) -> dict:
@@ -29,11 +29,12 @@ def _clean_json(raw: str) -> dict:
 
 
 async def _call_ollama(prompt: str) -> dict:
-    async with httpx.AsyncClient(timeout=120) as client:
+    async with httpx.AsyncClient(timeout=180) as client:
         response = await client.post(OLLAMA_URL, json={
             "model": OLLAMA_MODEL,
             "prompt": prompt,
             "stream": False,
+            "options": {"num_gpu": 0},  # force CPU — see CLAUDE.md "Known rough edges"
         })
         response.raise_for_status()
         raw = response.json().get("response", "")
@@ -125,20 +126,103 @@ async def generate_conversation_reply(
         "vocab_highlights": [],
         "grammar_notes": [],
     }
+    history_ctx = "\n".join(f"{m['role']}: {m['content']}" for m in (history or [])[-6:])
+    cloud_user = f"{history_ctx}\nUser: {user_input}"
+    cloud_sys = _cloud_system(level, topic)
     try:
-        if settings.groq_api_key:
-            history_ctx = "\n".join(f"{m['role']}: {m['content']}" for m in (history or [])[-6:])
-            return await _call_groq(_cloud_system(level, topic), f"{history_ctx}\nUser: {user_input}")
-        elif settings.anthropic_api_key:
-            history_ctx = "\n".join(f"{m['role']}: {m['content']}" for m in (history or [])[-6:])
-            return await _call_anthropic(_cloud_system(level, topic), f"{history_ctx}\nUser: {user_input}")
-        elif settings.openai_api_key:
-            history_ctx = "\n".join(f"{m['role']}: {m['content']}" for m in (history or [])[-6:])
-            return await _call_openai(_cloud_system(level, topic), f"{history_ctx}\nUser: {user_input}")
-        else:
+        provider = (settings.llm_provider or "ollama").lower()
+        if provider == "ollama":
             return await _call_ollama(_ollama_prompt(user_input, level, topic, history))
+        if provider == "groq":
+            return await _call_groq(cloud_sys, cloud_user)
+        if provider == "anthropic":
+            return await _call_anthropic(cloud_sys, cloud_user)
+        if provider == "openai":
+            return await _call_openai(cloud_sys, cloud_user)
+        # provider == "auto": cascade
+        if settings.groq_api_key:
+            return await _call_groq(cloud_sys, cloud_user)
+        if settings.anthropic_api_key:
+            return await _call_anthropic(cloud_sys, cloud_user)
+        if settings.openai_api_key:
+            return await _call_openai(cloud_sys, cloud_user)
+        return await _call_ollama(_ollama_prompt(user_input, level, topic, history))
     except Exception as e:
-        print(f"[AI Error] {e}")
+        print(f"[AI Error] {e!r}")
+        return fallback
+
+
+# ---- Streaming sensei (added for voice agent) ----
+
+from pathlib import Path as _Path
+
+_SENSEI_PROMPT_PATH = _Path(__file__).parent / "prompts" / "sensei_system_prompt.md"
+
+
+def _sensei_system(level: str, personality: str) -> str:
+    desc = {
+        "kawaii": "cheerful, encouraging, uses lots of positive emojis (in Tanglish only)",
+        "strict": "firm but fair, corrects every mistake, concise",
+        "shiba": "playful mascot who barks encouragement, keeps sentences very short",
+    }.get(personality, "friendly and encouraging")
+    template = _SENSEI_PROMPT_PATH.read_text(encoding="utf-8")
+    return (template
+            .replace("{level}", level)
+            .replace("{personality_desc}", desc)
+            .replace("{personality}", personality))
+
+
+async def stream_chat_sensei(
+    user_text: str,
+    level: str = "N4",
+    personality: str = "kawaii",
+    history: Optional[List] = None,
+) -> dict:
+    """
+    Non-streaming wrapper that returns the parsed sensei reply.
+    Ollama-first. Cloud fallback reuses _call_anthropic / _call_openai / _call_groq.
+    Returns: {"jp","reading","tanglish","correction"}.
+    """
+    history_ctx = ""
+    if history:
+        for m in history[-6:]:
+            history_ctx += f"{m['role']}: {m['content']}\n"
+    system = _sensei_system(level, personality)
+    user_message = f"{history_ctx}Student: {user_text}"
+
+    fallback = {
+        "jp": "ごめん、もう一度言って。",
+        "reading": "ごめん、もういちどいって。",
+        "tanglish": "Sensei konjam busy, innum oru vaati sollunga!",
+        "correction": None,
+    }
+    try:
+        provider = (settings.llm_provider or "ollama").lower()
+        if provider == "ollama":
+            raw = await _call_ollama(f"{system}\n\n{user_message}\nJSON:")
+        elif provider == "groq":
+            raw = await _call_groq(system, user_message)
+        elif provider == "anthropic":
+            raw = await _call_anthropic(system, user_message)
+        elif provider == "openai":
+            raw = await _call_openai(system, user_message)
+        else:  # "auto"
+            if settings.groq_api_key:
+                raw = await _call_groq(system, user_message)
+            elif settings.anthropic_api_key:
+                raw = await _call_anthropic(system, user_message)
+            elif settings.openai_api_key:
+                raw = await _call_openai(system, user_message)
+            else:
+                raw = await _call_ollama(f"{system}\n\n{user_message}\nJSON:")
+        return {
+            "jp": raw.get("jp", ""),
+            "reading": raw.get("reading", ""),
+            "tanglish": raw.get("tanglish", ""),
+            "correction": raw.get("correction"),
+        }
+    except Exception as e:
+        print(f"[stream_chat_sensei] fallback: {e!r}")
         return fallback
 
 

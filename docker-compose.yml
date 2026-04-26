@@ -45,6 +45,14 @@ services:
         condition: service_healthy
     command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 
+  voicevox:
+    image: voicevox/voicevox_engine:cpu-latest
+    container_name: jp_voicevox
+    restart: unless-stopped
+    ports:
+      - "50021:50021"
+    tty: true
+
   frontend:
     build:
       context: ./frontend

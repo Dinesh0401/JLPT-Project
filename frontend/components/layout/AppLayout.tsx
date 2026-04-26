@@ -37,7 +37,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
     }
   }, [isAuthenticated, loading, router]);
 
-  if (loading || !isAuthenticated) return null;
+  if (loading || (!isAuthenticated && pathname !== '/login')) return null;
 
   return (
     <div className="flex min-h-screen" style={{ position: 'relative', zIndex: 1 }}>

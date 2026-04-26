@@ -3,6 +3,7 @@
  */
 
 import axios, { AxiosInstance, InternalAxiosRequestConfig } from 'axios';
+import { supabase } from '@/lib/supabase';
 import type {
   AuthToken, User, VocabularyListResponse, VocabularyItem,
   GrammarListResponse, JLPTQuestion, ExamSubmission, ExamResult,
@@ -38,7 +39,7 @@ const api: AxiosInstance = axios.create({
   timeout: 30000,
 });
 
-api.interceptors.request.use((config: InternalAxiosRequestConfig) => {
+api.interceptors.request.use(async (config: InternalAxiosRequestConfig) => {
   if (typeof window !== 'undefined') {
     if (isPublicApiPath(config.url)) {
       if (config.headers?.Authorization) {
@@ -46,7 +47,11 @@ api.interceptors.request.use((config: InternalAxiosRequestConfig) => {
       }
       return config;
     }
-    const token = localStorage.getItem('jp_token');
+    let token = localStorage.getItem('jp_token');
+    if (!token && supabase) {
+      const { data } = await supabase.auth.getSession();
+      token = data.session?.access_token ?? null;
+    }
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
     }
@@ -56,14 +61,24 @@ api.interceptors.request.use((config: InternalAxiosRequestConfig) => {
 
 api.interceptors.response.use(
   (res) => res,
-  (err) => {
+  async (err) => {
     if (
       err.response?.status === 401 &&
       typeof window !== 'undefined' &&
       !isPublicApiPath(err.config?.url)
     ) {
       localStorage.removeItem('jp_token');
-      window.location.href = '/login';
+      // Only force-redirect when there is no Supabase session either.
+      // Otherwise the page-level guard (e.g. dashboard's auth gate) decides,
+      // which avoids a /login ↔ /dashboard bounce loop on transient 401s.
+      let hasSupabaseSession = false;
+      if (supabase) {
+        const { data } = await supabase.auth.getSession();
+        hasSupabaseSession = !!data.session;
+      }
+      if (!hasSupabaseSession && window.location.pathname !== '/login') {
+        window.location.href = '/login';
+      }
     }
     return Promise.reject(err);
   }

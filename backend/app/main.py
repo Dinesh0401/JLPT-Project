@@ -12,7 +12,7 @@ from app.database.session import engine
 from sqlalchemy.orm import Session
 
 from app.models import Base, CourseMaterial, ExamPaper, MaterialType, Vocabulary
-from app.api import auth, vocabulary, grammar, jlpt, conversation, pronunciation, progress, lms
+from app.api import auth, vocabulary, grammar, jlpt, conversation, pronunciation, progress, lms, voice_agent
 import json
 
 # Create tables on startup
@@ -121,6 +121,7 @@ app.include_router(conversation.router,   prefix="/conversation",   tags=["Conve
 app.include_router(pronunciation.router,  prefix="/pronunciation",  tags=["Pronunciation"])
 app.include_router(progress.router,       prefix="/progress",       tags=["Progress"])
 app.include_router(lms.router)
+app.include_router(voice_agent.router,    tags=["Voice Agent"])
 
 
 @app.get("/", tags=["Health"])

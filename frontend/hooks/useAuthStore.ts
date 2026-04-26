@@ -1,10 +1,13 @@
 /**
- * Zustand global auth store with Supabase integration.
- * Manages authentication state and syncs with Supabase.
+ * Zustand global auth store.
+ *
+ * Auth is currently disabled for local development — every visitor is treated
+ * as the same stub user so the app opens directly to the dashboard. The
+ * Supabase wiring is preserved so we can flip auth back on later by restoring
+ * the previous hydrate logic from git history.
  */
 
 import { create } from 'zustand';
-import { authApi } from '@/services/api';
 import type { User } from '@/types';
 
 interface AuthState {
@@ -16,51 +19,29 @@ interface AuthState {
   hydrate: () => Promise<void>;
 }
 
+const DEV_USER: User = {
+  id: 1,
+  name: 'Dev User',
+  email: 'dev@local',
+  jlpt_level: 'N5',
+  created_at: new Date().toISOString(),
+};
+
 export const useAuthStore = create<AuthState>((set) => ({
-  user: null,
-  isAuthenticated: false,
-  loading: true,
+  user: DEV_USER,
+  isAuthenticated: true,
+  loading: false,
 
   setAuth: (user) => {
     set({ user, isAuthenticated: true, loading: false });
   },
 
   logout: async () => {
-    try {
-      if (typeof window !== 'undefined') {
-        localStorage.removeItem('jp_token');
-      }
-      set({ user: null, isAuthenticated: false, loading: false });
-    } catch (error) {
-      console.error('Logout error:', error);
-    }
+    // No-op while auth is disabled. Restore Supabase signOut here when re-enabling.
+    set({ user: DEV_USER, isAuthenticated: true, loading: false });
   },
 
   hydrate: async () => {
-    try {
-      if (typeof window === 'undefined') {
-        set({ user: null, isAuthenticated: false, loading: false });
-        return;
-      }
-
-      const token = localStorage.getItem('jp_token');
-      if (!token) {
-        set({ user: null, isAuthenticated: false, loading: false });
-        return;
-      }
-
-      const me = await authApi.me();
-      set({
-        user: me,
-        isAuthenticated: true,
-        loading: false,
-      });
-    } catch (error) {
-      console.error('Hydration error:', error);
-      if (typeof window !== 'undefined') {
-        localStorage.removeItem('jp_token');
-      }
-      set({ user: null, isAuthenticated: false, loading: false });
-    }
+    set({ user: DEV_USER, isAuthenticated: true, loading: false });
   },
 }));
